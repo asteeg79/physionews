@@ -1,39 +1,5 @@
 [
   {
-    "titleHash": "0ed9fa828da3c5fdd4cff50a2c963be8",
-    "score": 0,
-    "topics": [],
-    "reason": "Optica investiert in den Nachwuchs ist eine allgemeine Meldung über Nachwuchsförderung, die keinen d",
-    "createdAt": "2026-10-29T17:40:24.246Z"
-  },
-  {
-    "titleHash": "6d0aa09eab7c9d0f0c173da1817fed51",
-    "score": 0,
-    "topics": [
-      "Veranstaltung"
-    ],
-    "reason": "Der Titel \"A wie Ablaufplanung: Alles steht und fällt mit einer guten Planung\" ist zu allgemein und ",
-    "createdAt": "2026-10-30T10:30:13.762Z"
-  },
-  {
-    "titleHash": "c27ddeabfc4e8043ff80f4c81917cec9",
-    "score": 4,
-    "topics": [
-      "Wirbelsäule",
-      "Rückenschmerz",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Meldung über Stützorthesen für den Rücken könnte für Physiotherapeut:innen relevant sein, wenn e",
-    "createdAt": "2026-10-30T10:30:13.762Z"
-  },
-  {
-    "titleHash": "3223a4137f793cb55e3a0922ea3eab06",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Festlegung des durchschnittlichen Zusatzbeitragssatzes durch das BMG ist eine rein gesundheitspo",
-    "createdAt": "2026-10-30T10:30:13.762Z"
-  },
-  {
     "titleHash": "9a9542550b02d54fd74b7fa28c72547f",
     "score": 0,
     "topics": [],
@@ -2222,5 +2188,15 @@
     ],
     "reason": "Ein Cochrane-Ticker mit der Jahreszahl 2026 deutet auf die Veröffentlichung neuer oder aktualisierte",
     "createdAt": "2026-11-28T12:29:25.322Z"
+  },
+  {
+    "titleHash": "edd71cbf04c78be4deb1154bed38f3e0",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Berufsverband"
+    ],
+    "reason": "Keine Änderung für die physiotherapeutische Praxis erkennbar. Ankündigung einer internen Verbandsver",
+    "createdAt": "2026-11-29T12:43:56.677Z"
   }
 ]
