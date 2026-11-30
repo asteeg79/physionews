@@ -1,41 +1,5 @@
 [
   {
-    "titleHash": "2588270364c47941973221f043a1f589",
-    "score": 5,
-    "topics": [
-      "Rückenschmerz",
-      "Studie",
-      "Fortbildung"
-    ],
-    "reason": "Die Meldung über einen Konsens-Workshop zu Forschungsbedarfen bei Rückenschmerzen ist für Physiother",
-    "createdAt": "2026-10-31T15:36:13.807Z"
-  },
-  {
-    "titleHash": "f6a0de1e1c15fee4a8a46c2da08f9a08",
-    "score": 1,
-    "topics": [
-      "Berufsverband"
-    ],
-    "reason": "Die Meldung über einen Podcast-Beitrag eines Verbandsvertreters ist nicht relevant, da sie keine Änd",
-    "createdAt": "2026-10-31T15:36:13.807Z"
-  },
-  {
-    "titleHash": "5c43fade39d01da25d54e6ec423b4329",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Meldung über einen Rabatt für Mitglieder bei einer Ausstellung ist nicht relevant, da sie keiner",
-    "createdAt": "2026-10-31T15:36:13.807Z"
-  },
-  {
-    "titleHash": "d15b8a17ddbfb39d12f602a96890eea6",
-    "score": 0,
-    "topics": [
-      "Fortbildung"
-    ],
-    "reason": "Die Meldung über neue Termine für ein KI-Projekt ist nicht relevant, da sie keine unmittelbare Änder",
-    "createdAt": "2026-10-31T15:36:13.807Z"
-  },
-  {
     "titleHash": "e819df382bc14a9ee06ffcbc9cf025bf",
     "score": 7,
     "topics": [
@@ -2176,5 +2140,16 @@
     "topics": [],
     "reason": "Ein Adventskalendergewinnspiel ist eine reine Marketing- und Unterhaltungsmaßnahme und hat keinerlei",
     "createdAt": "2026-11-30T11:24:23.107Z"
+  },
+  {
+    "titleHash": "921d5466ead35f9a1260a49517b65ca9",
+    "score": 9,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Zwei Jahre Blankoverordnung: Diese Meldung ist unmittelbar relevant, da sie sich direkt auf die Abre",
+    "createdAt": "2026-11-30T17:15:39.672Z"
   }
 ]
