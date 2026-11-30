@@ -1,53 +1,5 @@
 [
   {
-    "titleHash": "9a9542550b02d54fd74b7fa28c72547f",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Unterstützung einer europäischen Erklärung zu Hitze und Gesundheit durch Physio Deutschland hat ",
-    "createdAt": "2026-10-30T17:18:53.310Z"
-  },
-  {
-    "titleHash": "ad23682216cc36579054996185035860",
-    "score": 0,
-    "topics": [
-      "Berufsverband",
-      "Veranstaltung"
-    ],
-    "reason": "Eine Tagung der Geschäftsstellenleitungen von Physio Deutschland zur Mitgliederberatung ändert nicht",
-    "createdAt": "2026-10-30T17:18:53.310Z"
-  },
-  {
-    "titleHash": "29fd9068b0d1c9ba8b54d64de783910a",
-    "score": 10,
-    "topics": [
-      "Blankoverordnung",
-      "GKV-Vergütung",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Blankoverordnung und die versorgungsbezogene Pauschale sind zentrale Elemente der Abrechnung in ",
-    "createdAt": "2026-10-30T17:18:53.310Z"
-  },
-  {
-    "titleHash": "af71b323dcb99a870fcf43bff9784ab1",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der Austausch des VPT mit der CSU-Bundestagsfraktion ist relevant, da politische Gespräche auf Bunde",
-    "createdAt": "2026-10-30T17:18:53.310Z"
-  },
-  {
-    "titleHash": "5a86ab639e6ec825d35b79736f3cb13e",
-    "score": 0,
-    "topics": [
-      "Veranstaltung",
-      "Fortbildung"
-    ],
-    "reason": "Ankündigung einer Veranstaltung (Newsletter-Archiv) ohne konkreten Bezug zu Änderungen in der physio",
-    "createdAt": "2026-10-31T09:59:30.405Z"
-  },
-  {
     "titleHash": "2588270364c47941973221f043a1f589",
     "score": 5,
     "topics": [
@@ -2198,5 +2150,31 @@
     ],
     "reason": "Keine Änderung für die physiotherapeutische Praxis erkennbar. Ankündigung einer internen Verbandsver",
     "createdAt": "2026-11-29T12:43:56.677Z"
+  },
+  {
+    "titleHash": "a15064d40850b827222159210d8807ff",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Der SHV (Sport- und Heilgymnastik Verband) äußert sich zum Gesetzentwurf \"Heilberufe im Krankenhaus\"",
+    "createdAt": "2026-11-30T11:24:23.107Z"
+  },
+  {
+    "titleHash": "159c798c2cff56f2c02d13b68c78db87",
+    "score": 4,
+    "topics": [
+      "Fortbildung"
+    ],
+    "reason": "Die DGPTW (Deutsche Gesellschaft für Physiotherapie Wissenschaft) wird Mitglied der AWMF (Arbeitsgem",
+    "createdAt": "2026-11-30T11:24:23.107Z"
+  },
+  {
+    "titleHash": "aa39964da76d4d2e48ba50dcc0d8c6f8",
+    "score": 0,
+    "topics": [],
+    "reason": "Ein Adventskalendergewinnspiel ist eine reine Marketing- und Unterhaltungsmaßnahme und hat keinerlei",
+    "createdAt": "2026-11-30T11:24:23.107Z"
   }
 ]

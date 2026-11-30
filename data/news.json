@@ -1,94 +1,152 @@
 [
   {
-    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
+    "id": "9d8cb540d877c1310d8c0e79f1243f3cc03c81a92d614fe9d37a3d552ac6a2c1",
+    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
+    "title": "SHV zum HiB-Gesetzentwurf: Jetzt die Chancen nutzen",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
-    "imageUrl": null,
-    "publishedAt": "2026-11-29T12:43:46.312Z",
-    "fetchedAt": "2026-11-29T12:43:46.316Z",
-    "relevanceScore": 9,
+    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/shv-zum-hib-gesetzentwurf.html",
+    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/d/e/csm_241021_-_SHV_2b17e5c3c1.png",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "fetchedAt": "2026-11-30T11:24:07.488Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung. Dies ist unmi",
-    "isTopNews": true,
-    "topics": [
-      "Manuelle Therapie",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
-    "imageUrl": null,
-    "publishedAt": "2026-11-29T12:43:46.311Z",
-    "fetchedAt": "2026-11-29T12:43:46.316Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie",
+    "relevanceReason": "ai: Der SHV (Sport- und Heilgymnastik Verband) äußert sich zum Gesetzentwurf \"Heilberufe im Krankenhaus\"",
     "isTopNews": false,
     "topics": [
-      "Manuelle Therapie",
+      "Heilmittelversorgung",
       "Berufsverband"
     ],
     "lang": "de"
   },
   {
-    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
+    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
+    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2026-11-29T12:43:46.308Z",
-    "fetchedAt": "2026-11-29T12:43:46.316Z",
-    "relevanceScore": 8,
+    "publishedAt": "2026-11-30T11:24:15.674Z",
+    "fetchedAt": "2026-11-30T11:24:15.675Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Welche Behandlungskosten private Krankenversicherungen zahlen, ist relevant, da es die Abrechnung un",
+    "relevanceReason": "ai: Die Meldung, dass eine Abmahnung wegen Osteopathie auf die Physiotherapie übertragbar ist, hat direk",
     "isTopNews": false,
     "topics": [
-      "GKV-Vergütung"
+      "Manuelle Therapie",
+      "Fortbildung"
     ],
     "lang": "de"
   },
   {
-    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
+    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
+    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
     "imageUrl": null,
-    "publishedAt": "2026-11-29T12:43:46.307Z",
-    "fetchedAt": "2026-11-29T12:43:46.316Z",
-    "relevanceScore": 8,
+    "publishedAt": "2026-11-30T11:24:15.673Z",
+    "fetchedAt": "2026-11-30T11:24:15.675Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie ist relevant, da es um die ",
+    "relevanceReason": "ai: Die Meldung über die Kassenzulassung für Fachfremde in der Physiotherapie ist hochrelevant, da sie d",
     "isTopNews": false,
     "topics": [
+      "Berufsausbildung",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
     "imageUrl": null,
-    "publishedAt": "2026-11-29T12:43:46.303Z",
-    "fetchedAt": "2026-11-29T12:43:46.316Z",
+    "publishedAt": "2026-11-30T11:24:15.667Z",
+    "fetchedAt": "2026-11-30T11:24:15.675Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Ein Urteil eines Oberlandesgerichts zur Osteopathie kann für Physiotherapeut:innen relevant sein, in",
+    "isTopNews": false,
+    "topics": [
+      "Manuelle Therapie",
+      "Reha"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
+    "imageUrl": null,
+    "publishedAt": "2026-11-30T11:24:15.666Z",
+    "fetchedAt": "2026-11-30T11:24:15.675Z",
     "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag) sind unmittelbar ",
+    "relevanceReason": "ai: Die Meldung zur Absicherung bei Terminausfall und Behandlungspflicht betrifft direkt die organisator",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "GKV-Vergütung"
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-11-30T11:24:15.656Z",
+    "fetchedAt": "2026-11-30T11:24:15.675Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Meldung über die intensivere Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die A",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "72492fa57630f57aff8cc0502b0350fa14d8889b7690615b3267c89dd613cf0a",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Wenn es nachts knirscht und reibt",
+    "summary": "Die Bewertung der Physiotherapie in der aktuellen Buxismus-Leitlinie wurde um eine Stufe erhöht.",
+    "url": "https://physio.de/community/news/wenn-es-nachts-knirscht-und-reibt/99/12022/1",
+    "imageUrl": null,
+    "publishedAt": "2026-11-30T07:24:10.560Z",
+    "fetchedAt": "2026-11-30T11:24:10.564Z",
+    "relevanceScore": 4,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Der Titel ist zu unspezifisch. 'Wenn es nachts knirscht und reibt' könnte sich auf Gelenkbeschwerden",
+    "isTopNews": false,
+    "topics": [
+      "Wirbelsäule",
+      "Arthrose"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "1facaee4d76b104dcbec158ccc820c91b7f85f1aedb5f1036e3e4adee00db361",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "DGPTW wird Mitglied der AWMF",
+    "summary": "Ein großer Schritt für die Physiotherapie",
+    "url": "https://physio.de/community/news/dgptw-wird-mitglied-der-awmf/99/12080/1",
+    "imageUrl": null,
+    "publishedAt": "2026-11-29T23:24:10.558Z",
+    "fetchedAt": "2026-11-30T11:24:10.564Z",
+    "relevanceScore": 4,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die DGPTW (Deutsche Gesellschaft für Physiotherapie Wissenschaft) wird Mitglied der AWMF (Arbeitsgem",
+    "isTopNews": false,
+    "topics": [
+      "Fortbildung"
     ],
     "lang": "de"
   },
@@ -142,7 +200,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:shv | src:+3",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [],
     "lang": "de"
   },
@@ -191,22 +249,6 @@
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (accept): +strong:kg-zns,heilmittelversorgung",
     "isTopNews": true,
-    "topics": [],
-    "lang": "de"
-  },
-  {
-    "id": "5eccace5d8d869908f02df21f08f7888e3d948d25a243220b99ef1e59b2259cc",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Zwei Jahre Blankoverordnung",
-    "summary": "Zwei Berichte, zwei Sichtweisen – und viele offene Fragen",
-    "url": "https://physio.de/community/news/zwei-jahre-blankoverordnung/99/12076/1",
-    "imageUrl": null,
-    "publishedAt": "2026-11-26T12:52:16.390Z",
-    "fetchedAt": "2026-11-26T13:17:16.395Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "keyword",
-    "relevanceReason": "keyword (gray): +strong:blankoverordnung",
-    "isTopNews": false,
     "topics": [],
     "lang": "de"
   },
@@ -360,26 +402,6 @@
     "topics": [
       "Meta-Analyse",
       "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "9c3e0e26129ba6ead3650cfd509565187220f0d874eb221048da2acbb2cc80c3",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Instabiles Powerhouse",
-    "summary": "Ist der feste Bauch beim Pilates überbewertet?",
-    "url": "https://physio.de/community/news/instabiles-powerhouse/99/12071/1",
-    "imageUrl": null,
-    "publishedAt": "2026-11-24T12:43:41.792Z",
-    "fetchedAt": "2026-11-29T12:43:41.795Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der Begriff 'Instabiles Powerhouse' könnte sich auf Rumpfstabilität beziehen, was ein Thema in der P",
-    "isTopNews": false,
-    "topics": [
-      "Wirbelsäule",
-      "Bewegungstherapie",
-      "Reha"
     ],
     "lang": "de"
   },
