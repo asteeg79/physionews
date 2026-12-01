@@ -2202,5 +2202,26 @@
     ],
     "reason": "Die Verankerung der Physiotherapiewissenschaft ist ein wichtiger Schritt für die Professionalisierun",
     "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "e59dd169ed47b0a7b38eef95fd1b8712",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Fortbildung",
+      "Berufsverband"
+    ],
+    "reason": "Die Ankündigung einer Fachtagung, auch wenn sie sich an Physiotherapeuten richtet, ändert nichts an ",
+    "createdAt": "2026-12-01T13:14:55.196Z"
+  },
+  {
+    "titleHash": "50d37e24ab35e7f1f66ce98cbfdb434e",
+    "score": 0,
+    "topics": [
+      "Fortbildung",
+      "Veranstaltung"
+    ],
+    "reason": "Ein Adventskalender mit Gewinnspiel hat keinen direkten Bezug zur beruflichen Praxis von Physiothera",
+    "createdAt": "2026-12-01T13:14:55.196Z"
   }
 ]
