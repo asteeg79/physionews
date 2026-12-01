@@ -1,15 +1,5 @@
 [
   {
-    "titleHash": "e819df382bc14a9ee06ffcbc9cf025bf",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der IFK berichtet über eine Fachkräfteengpassanalyse, bei der die Physiotherapie als \"trauriger Spit",
-    "createdAt": "2026-10-31T19:36:11.535Z"
-  },
-  {
     "titleHash": "6692ac83f6b0fea7f2f4f88e49dd7835",
     "score": 0,
     "topics": [
@@ -2151,5 +2141,66 @@
     ],
     "reason": "Zwei Jahre Blankoverordnung: Diese Meldung ist unmittelbar relevant, da sie sich direkt auf die Abre",
     "createdAt": "2026-11-30T17:15:39.672Z"
+  },
+  {
+    "titleHash": "3a151a1c6f88807701f6f53f7c84a716",
+    "score": 5,
+    "topics": [
+      "Schulter",
+      "Bewegungstherapie"
+    ],
+    "reason": "Krafttraining ist ein wichtiger Bestandteil der physiotherapeutischen Behandlung vieler Indikationen",
+    "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "c48af99c9eae05396e586f3bba7edc56",
+    "score": 7,
+    "topics": [
+      "Geriatrie",
+      "Bewegungstherapie",
+      "Reha"
+    ],
+    "reason": "Das Thema Longevity und die Rolle der Physiotherapie darin sind für die zukünftige Ausrichtung der P",
+    "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "89e3fbe99bfe0153622f2c4e57fe74c1",
+    "score": 3,
+    "topics": [],
+    "reason": "Die Digitalisierung ist ein allgemeines Thema im Gesundheitswesen, aber ohne konkreten Bezug zu Ände",
+    "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "6afaae8ca2c3b3147ef6f24009cf1f4a",
+    "score": 8,
+    "topics": [
+      "Neurologie",
+      "Schlaganfall",
+      "Reha"
+    ],
+    "reason": "Diese qualitative Studie untersucht die Erfahrungen von Schlaganfallpatienten bei der Zielformulieru",
+    "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "c60b36bb975fd655546bf068d72a7ad4",
+    "score": 9,
+    "topics": [
+      "Neurologie",
+      "Bewegungstherapie",
+      "RCT"
+    ],
+    "reason": "Die Meldung beschreibt eine randomisierte kontrollierte Studie zur Wirksamkeit eines gemeindebasiert",
+    "createdAt": "2026-12-01T06:14:43.012Z"
+  },
+  {
+    "titleHash": "3e6bb357907436cb770d641ac638a08e",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Fortbildung",
+      "Studie"
+    ],
+    "reason": "Die Verankerung der Physiotherapiewissenschaft ist ein wichtiger Schritt für die Professionalisierun",
+    "createdAt": "2026-12-01T06:14:43.012Z"
   }
 ]
