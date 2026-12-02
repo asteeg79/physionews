@@ -2224,5 +2224,15 @@
     ],
     "reason": "Die Ankündigung neuer Preise durch die DGUV/SVLFG ab 2027 ist für Physiotherapeut:innen in der Praxi",
     "createdAt": "2026-12-01T17:53:00.741Z"
+  },
+  {
+    "titleHash": "36205978cd4fb5299a8563abab87da76",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Fortbildung"
+    ],
+    "reason": "Ankündigung einer Veranstaltung, auch wenn sie sich an Physiotherapeuten richtet, ist nicht relevant",
+    "createdAt": "2026-12-02T05:05:18.420Z"
   }
 ]
