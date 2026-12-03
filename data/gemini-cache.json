@@ -1,22 +1,5 @@
 [
   {
-    "titleHash": "98bdb4f911311dcc9b802e54b7ea9296",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der VDB macht sich für die Interessen von Physiotherapeuten stark und fordert eine Verhandlung der V",
-    "createdAt": "2026-11-02T17:17:54.203Z"
-  },
-  {
-    "titleHash": "99cccd45ec716d1a9f5f000ee06d689b",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Trauer um eine Person hat keinen direkten Einfluss auf die Arbeit, Abrechnung, Ausbildung oder d",
-    "createdAt": "2026-11-02T17:17:54.203Z"
-  },
-  {
     "titleHash": "eee52568c02e84191155b218c5aceab9",
     "score": 7,
     "topics": [
@@ -2287,5 +2270,23 @@
     ],
     "reason": "Teilnehmer gesucht für eine Studie zu KI in der Physiotherapie. Dies ist eine Ankündigung zur Teilna",
     "createdAt": "2026-12-02T15:38:20.853Z"
+  },
+  {
+    "titleHash": "f45c816a87b73130e1805a364a0e76f3",
+    "score": 9,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Der IFK hat einen eigenen Bericht zur Blankoverordnung vorgelegt. Dies ist ein wichtiges Thema für d",
+    "createdAt": "2026-12-03T05:44:45.025Z"
+  },
+  {
+    "titleHash": "aa11bf6e57930a476e541d1f4a038f0e",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel 'Die Therapie im Großen und Ganzen' ist zu allgemein und lässt keinen direkten Bezug zur A",
+    "createdAt": "2026-12-03T05:44:45.025Z"
   }
 ]

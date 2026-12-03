@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-03",
+    "tokensUsed": 2222,
+    "requestsMade": 2,
+    "updatedAt": "2026-12-03T05:44:46.454Z"
+  },
+  {
     "date": "2026-12-02",
     "tokensUsed": 4847,
     "requestsMade": 4,
@@ -172,11 +178,5 @@
     "tokensUsed": 3716,
     "requestsMade": 3,
     "updatedAt": "2026-11-04T18:56:14.692Z"
-  },
-  {
-    "date": "2026-11-03",
-    "tokensUsed": 5695,
-    "requestsMade": 5,
-    "updatedAt": "2026-11-03T18:43:12.395Z"
   }
 ]
