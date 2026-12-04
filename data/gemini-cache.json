@@ -1,71 +1,5 @@
 [
   {
-    "titleHash": "3234745c15a4b734b1d4f464d7e03aae",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel ist humorvoll, aber es gibt keinen direkten Bezug zur Arbeit, Abrechnung, Ausbildung oder ",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "b642f41022b57cfe588e4160d05fc26f",
-    "score": 4,
-    "topics": [
-      "Osteoporose",
-      "Geriatrie",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Änderung des DMP Osteoporose könnte mittelbar relevant sein, da Osteoporose ein Behandlungsfeld ",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "a31b4da41ac80c4261ed33d0b5944033",
-    "score": 9,
-    "topics": [
-      "Heilmittelversorgung",
-      "Blankoverordnung",
-      "GKV-Vergütung"
-    ],
-    "reason": "Die Heilmittel-Richtlinie ist unmittelbar relevant für die Abrechnung und die Versorgung von Patient",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "d85a536b0fe779e0ea99d25c9a7f3157",
-    "score": 0,
-    "topics": [],
-    "reason": "Diese Meldung betrifft die ambulante Psychotherapie und hat keinen direkten Bezug zur Arbeit von Phy",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "211be41da9387749aa4f99d34bb0e91b",
-    "score": 0,
-    "topics": [],
-    "reason": "Diese Meldung betrifft die Hebammengeleitete Geburtsbetreuung und hat keinen direkten Bezug zur Arbe",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "bfb39cf148f283ed93d3cae6b129ecfa",
-    "score": 0,
-    "topics": [
-      "Atemtherapie"
-    ],
-    "reason": "Diese Meldung betrifft die Lungenkrebs-Früherkennung und hat keinen direkten Bezug zur Arbeit von Ph",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "312f346e091605c9ba681ef6a93bfda4",
-    "score": 0,
-    "topics": [],
-    "reason": "Diese Meldung betrifft die Verordnung von außerklinischer Intensivpflege und hat keinen direkten Bez",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
-    "titleHash": "c2d47ee6c74dc55cd2e2351988084f2e",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Auswahl von Arbeitsthemen des G-BA und Innovationsausschusses ist zu allgemein und hat keinen un",
-    "createdAt": "2026-11-04T11:39:43.637Z"
-  },
-  {
     "titleHash": "78a6e6943cf73724dbd81a9928e5ab15",
     "score": 0,
     "topics": [
@@ -2357,5 +2291,31 @@
     ],
     "reason": "Die Meldung 'Barrieren abbauen, Teilhabe aufbauen' ist ein allgemeines gesundheitspolitisches Thema.",
     "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "590af2a5360999c54e639ab1657e8fed",
+    "score": 7,
+    "topics": [
+      "Praxisgründung",
+      "Berufsverband"
+    ],
+    "reason": "Die Nachfolgeregelung ist ein wichtiger Aspekt für die Sicherung der physiotherapeutischen Versorgun",
+    "createdAt": "2026-12-04T16:29:24.171Z"
+  },
+  {
+    "titleHash": "3d98d3da6fbc473efb9929b307c81813",
+    "score": 0,
+    "topics": [
+      "Veranstaltung"
+    ],
+    "reason": "Ein Online-Stammtisch ist eine reine Informations- und Diskussionsveranstaltung, die keine unmittelb",
+    "createdAt": "2026-12-04T16:29:24.171Z"
+  },
+  {
+    "titleHash": "4f7ecd23bcaa8d51b3ebc6aa02452f4c",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel 'Leichte Unterhaltung, schwere Muckis' ist zu unspezifisch und lässt keinen direkten Bezug",
+    "createdAt": "2026-12-04T16:29:24.171Z"
   }
 ]
