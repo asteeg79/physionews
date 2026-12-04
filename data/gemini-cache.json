@@ -1,37 +1,5 @@
 [
   {
-    "titleHash": "eee52568c02e84191155b218c5aceab9",
-    "score": 7,
-    "topics": [
-      "Lymphdrainage",
-      "Berufsverband",
-      "Studie"
-    ],
-    "reason": "Die Umfrage von Physio Deutschland (ZVK) zielt darauf ab, die Erfahrungen von Physiotherapeut:innen ",
-    "createdAt": "2026-11-03T08:48:11.799Z"
-  },
-  {
-    "titleHash": "ff5aae56443f5c2d1b371afc67076174",
-    "score": 5,
-    "topics": [
-      "Wirbelsäule",
-      "Bewegungstherapie",
-      "Studie"
-    ],
-    "reason": "Die Meldung über einjähriges Training gegen axiale Spondylarthritis ist zwar thematisch im Gesundhei",
-    "createdAt": "2026-11-03T08:48:11.799Z"
-  },
-  {
-    "titleHash": "58abedac42355c0f46324cdb97fd6d40",
-    "score": 0,
-    "topics": [
-      "Fuß & Sprunggelenk",
-      "Sportphysiotherapie"
-    ],
-    "reason": "Der Titel bezieht sich auf eine Verletzung eines Fußballspielers und hat keinen direkten Bezug zur A",
-    "createdAt": "2026-11-03T18:43:11.213Z"
-  },
-  {
     "titleHash": "3234745c15a4b734b1d4f464d7e03aae",
     "score": 0,
     "topics": [],
@@ -2288,5 +2256,106 @@
     "topics": [],
     "reason": "Der Titel 'Die Therapie im Großen und Ganzen' ist zu allgemein und lässt keinen direkten Bezug zur A",
     "createdAt": "2026-12-03T05:44:45.025Z"
+  },
+  {
+    "titleHash": "98bdb4f911311dcc9b802e54b7ea9296",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Die Meldung des VDB Physiotherapieverband NRW zur Verhandlungsbasis der Versorgung ist relevant, da ",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "f270f02ce28dbe91996651b563ca30a6",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Berufsverband"
+    ],
+    "reason": "Die Ankündigung eines Netzwerktreffens mit Rabatt für Mitglieder ist eine reine Veranstaltungsankünd",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "21e6a914c2bfd2a6ae169f3595457477",
+    "score": 7,
+    "topics": [
+      "Studie",
+      "Fortbildung",
+      "Berufsverband"
+    ],
+    "reason": "Das Forschungssymposium Physiotherapie mit dem Thema 'Wissenschaft als Motor für den Wandel' ist rel",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "6c261a5feb8484dbc2658f7cf057e279",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Berufsverband"
+    ],
+    "reason": "Die Ankündigung einer Veranstaltung ('Physiotherapie meets Orthopädie') im Januar ist eine reine Ver",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "30573e204884915cab4dd0030a9884ef",
+    "score": 4,
+    "topics": [
+      "Pädiatrie",
+      "Bewegungstherapie"
+    ],
+    "reason": "Die Meldung über Kinderphysiotherapie und die spielerische Herangehensweise ('Die Kinder merken gar ",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "cf948d508797218d0cc8e45aa95aec31",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Fortbildung"
+    ],
+    "reason": "Die Ankündigung einer neuen Folge eines Podcasts ist eine reine Veranstaltungsankündigung und ändert",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "454dd8360b7d177acdf0efa7e32977a2",
+    "score": 4,
+    "topics": [
+      "Systematic Review",
+      "Fortbildung"
+    ],
+    "reason": "Die Meldung über ein Webinar zu KI-Tools in systematischen Übersichtsarbeiten ist nur mittelbar rele",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "9fa4a76ad3897eab1586a654e69c333a",
+    "score": 4,
+    "topics": [
+      "Sportphysiotherapie",
+      "Sturzprävention",
+      "Bewegungstherapie"
+    ],
+    "reason": "Die Meldung zur Vorbereitung von Skifahrern ist nur mittelbar relevant. Sie betrifft zwar die Präven",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "0301c859839836c7d49101240b21036b",
+    "score": 0,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Meldung 'Mehr Praxis, weniger Schreibtisch' ist eine allgemeine Aussage ohne konkreten Bezug zur",
+    "createdAt": "2026-12-04T06:27:16.050Z"
+  },
+  {
+    "titleHash": "50fc773cea1c545eb6fc5417b3bdd024",
+    "score": 4,
+    "topics": [
+      "Reha",
+      "Bewegungstherapie"
+    ],
+    "reason": "Die Meldung 'Barrieren abbauen, Teilhabe aufbauen' ist ein allgemeines gesundheitspolitisches Thema.",
+    "createdAt": "2026-12-04T06:27:16.050Z"
   }
 ]
