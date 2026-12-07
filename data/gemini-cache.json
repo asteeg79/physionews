@@ -1,24 +1,5 @@
 [
   {
-    "titleHash": "df754a231f8f514b9f40da53cdab7d21",
-    "score": 4,
-    "topics": [
-      "Fuß & Sprunggelenk",
-      "Berufsverband"
-    ],
-    "reason": "Der Titel thematisiert Fußgesundheit aus der Perspektive des VPT Bundesverbandes. Obwohl Füße für di",
-    "createdAt": "2026-11-06T18:35:30.085Z"
-  },
-  {
-    "titleHash": "4db387c8b4f6a6e0765e4e3fb6a8f58e",
-    "score": 3,
-    "topics": [
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Meldung über Abrechnungsbetrug bei der KKH ist für Physiotherapeut:innen in der Praxis nicht unm",
-    "createdAt": "2026-11-07T10:44:32.247Z"
-  },
-  {
     "titleHash": "cae1852325003d04892e3cbf2bb7e34f",
     "score": 3,
     "topics": [
@@ -2307,5 +2288,32 @@
     ],
     "reason": "Die Wahl eines neuen Präsidenten beim Deutschen Olympischen Sportbund (DOSB) hat keinen direkten Ein",
     "createdAt": "2026-12-06T12:42:14.125Z"
+  },
+  {
+    "titleHash": "580b155b1cc65c0210917333719ce532",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Erhöhung der Zuzahlung für Patienten ab dem 1. Januar 2027 hat direkte Auswirkungen auf die fina",
+    "createdAt": "2026-12-07T14:20:38.394Z"
+  },
+  {
+    "titleHash": "8f848f8f78de4b52d61becb45bd82592",
+    "score": 0,
+    "topics": [],
+    "reason": "Ein Gastbeitrag von RHEINMARKETING (L. Gerndt/L. Lorenz) ohne spezifischen Bezug zu Änderungen in de",
+    "createdAt": "2026-12-07T14:20:38.394Z"
+  },
+  {
+    "titleHash": "3f0c8cb88a5526920b78740eadfb64c0",
+    "score": 5,
+    "topics": [
+      "Neurologie",
+      "Bewegungstherapie"
+    ],
+    "reason": "Die Untersuchung der Methode LSVT BIG unter der Lupe könnte für Physiotherapeut:innen, die mit neuro",
+    "createdAt": "2026-12-07T14:20:38.394Z"
   }
 ]
