@@ -1,27 +1,5 @@
 [
   {
-    "titleHash": "cae1852325003d04892e3cbf2bb7e34f",
-    "score": 3,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband",
-      "Fortbildung"
-    ],
-    "reason": "Der elektronische Heilberufsausweis (eHB) ist ein wichtiges Werkzeug für die digitale Zukunft im Ges",
-    "createdAt": "2026-11-08T10:48:54.617Z"
-  },
-  {
-    "titleHash": "8323d211a4f58f05aa705fb7993a6dfc",
-    "score": 2,
-    "topics": [
-      "Neurologie",
-      "Reha",
-      "Studie"
-    ],
-    "reason": "Der Anstieg der Fehlzeiten aufgrund psychischer Erkrankungen ist eine allgemeine gesundheitspolitisc",
-    "createdAt": "2026-11-08T10:48:54.617Z"
-  },
-  {
     "titleHash": "1e42aa47412ef1f1d501175b3062546c",
     "score": 7,
     "topics": [
@@ -2315,5 +2293,52 @@
     ],
     "reason": "Die Untersuchung der Methode LSVT BIG unter der Lupe könnte für Physiotherapeut:innen, die mit neuro",
     "createdAt": "2026-12-07T14:20:38.394Z"
+  },
+  {
+    "titleHash": "8b8b630fdea35b0592696c49b2eca62e",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Meldung ist relevant, da eine Änderung der Zuzahlung ab 2027 direkte Auswirkungen auf die Abrech",
+    "createdAt": "2026-12-08T17:18:08.542Z"
+  },
+  {
+    "titleHash": "47317e2d9e8c8779a2ddd77db9a89940",
+    "score": 7,
+    "topics": [
+      "Berufsausbildung",
+      "Fortbildung"
+    ],
+    "reason": "Die Meldung ist relevant, da sie sich mit dem Einsatz von KI in der Ausbildung von Physiotherapeut*i",
+    "createdAt": "2026-12-08T17:18:08.542Z"
+  },
+  {
+    "titleHash": "181ec21d1043981ad7b9ac8c0f94f58c",
+    "score": 0,
+    "topics": [],
+    "reason": "Die Meldung ist nicht relevant, da sie sich auf das 50-jährige Bestehen des WIdO (Wissenschaftliches",
+    "createdAt": "2026-12-08T17:18:08.542Z"
+  },
+  {
+    "titleHash": "aaf0a97972f051afac1bcf4335ffa52c",
+    "score": 4,
+    "topics": [
+      "Schulter",
+      "Studie"
+    ],
+    "reason": "Die Meldung ist nur bedingt relevant. Eine Online-Befragung zu Schulterschmerzen durch die Hochschul",
+    "createdAt": "2026-12-08T17:18:08.542Z"
+  },
+  {
+    "titleHash": "70b23173f21baa60674a48a27b801fde",
+    "score": 9,
+    "topics": [
+      "Direktzugang",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Meldung ist hochrelevant, da sie den Direktzugang thematisiert, was eine direkte Auswirkung auf ",
+    "createdAt": "2026-12-08T17:18:08.542Z"
   }
 ]
