@@ -1,96 +1,154 @@
 [
   {
-    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
+    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
+    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
     "imageUrl": null,
-    "publishedAt": "2026-12-08T17:18:03.464Z",
-    "fetchedAt": "2026-12-08T17:18:03.464Z",
-    "relevanceScore": 7,
+    "publishedAt": "2026-12-09T17:26:57.293Z",
+    "fetchedAt": "2026-12-09T17:26:57.299Z",
+    "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung, dass eine Abmahnung wegen Osteopathie auf die Physiotherapie übertragbar ist, hat direk",
-    "isTopNews": false,
+    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung. Dies ist unmi",
+    "isTopNews": true,
     "topics": [
       "Manuelle Therapie",
-      "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-08T17:18:03.463Z",
-    "fetchedAt": "2026-12-08T17:18:03.464Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung über die Kassenzulassung für Fachfremde in der Physiotherapie ist hochrelevant, da sie d",
-    "isTopNews": false,
-    "topics": [
-      "Berufsausbildung",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
+    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
+    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
     "imageUrl": null,
-    "publishedAt": "2026-12-08T17:18:03.456Z",
-    "fetchedAt": "2026-12-08T17:18:03.464Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-09T17:26:57.292Z",
+    "fetchedAt": "2026-12-09T17:26:57.299Z",
+    "relevanceScore": 8,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung zur Absicherung bei Terminausfall und Behandlungspflicht betrifft direkt die organisator",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung",
-      "Praxisgründung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-08T17:18:03.456Z",
-    "fetchedAt": "2026-12-08T17:18:03.464Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Ein Urteil eines Oberlandesgerichts zur Osteopathie kann für Physiotherapeut:innen relevant sein, in",
+    "relevanceReason": "ai: Das Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
-      "Reha"
+      "Berufsverband"
     ],
     "lang": "de"
   },
   {
-    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
     "imageUrl": null,
-    "publishedAt": "2026-12-08T17:18:03.454Z",
-    "fetchedAt": "2026-12-08T17:18:03.464Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-09T17:26:57.290Z",
+    "fetchedAt": "2026-12-09T17:26:57.299Z",
+    "relevanceScore": 8,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung über die intensivere Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die A",
+    "relevanceReason": "ai: Welche Behandlungskosten private Krankenversicherungen zahlen, ist relevant, da es die Abrechnung un",
     "isTopNews": false,
     "topics": [
+      "GKV-Vergütung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-09T17:26:57.289Z",
+    "fetchedAt": "2026-12-09T17:26:57.299Z",
+    "relevanceScore": 8,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie ist relevant, da es um die ",
+    "isTopNews": false,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-09T17:26:57.280Z",
+    "fetchedAt": "2026-12-09T17:26:57.299Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag) sind unmittelbar ",
+    "isTopNews": false,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "ac7c4433869b9b1a03a5bc78f8ebbcc727de508223083ddc3706c97fd1c5b9a5",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Kassen kündigen Blankoverordnung",
+    "summary": "Was heißt das für Therapeuten?",
+    "url": "https://physio.de/community/news/kassen-kuendigen-blankoverordnung/99/12101/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-09T15:26:53.108Z",
+    "fetchedAt": "2026-12-09T17:26:53.122Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Ankündigung der Krankenkassen, die Blankoverordnung zu kündigen, hat direkte Auswirkungen auf di",
+    "isTopNews": true,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "53b659a7a2e13e911036b05846fc71961e393904ed56dc56550161846e2aaddc",
+    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
+    "title": "Service für Mitglieder: Vergütungs- und Zuzahlungslisten und einiges mehr online verfügbar!",
+    "summary": null,
+    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/verguetungs-und-zuzahlungslisten-und-einiges-mehr-online-verfuegbar.html",
+    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/4/e/csm_261209_-_Downloads_392209cb56.png",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "fetchedAt": "2026-12-09T17:26:49.767Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Physio Deutschland (ZVK) stellt seinen Mitgliedern aktuelle Vergütungs- und Zuzahlungslisten zur Ver",
+    "isTopNews": false,
+    "topics": [
+      "Heilmittelversorgung",
       "GKV-Vergütung",
-      "Praxisgründung"
+      "Berufsverband"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "5eccace5d8d869908f02df21f08f7888e3d948d25a243220b99ef1e59b2259cc",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Zwei Jahre Blankoverordnung",
+    "summary": "Zwei Berichte, zwei Sichtweisen – und viele offene Fragen",
+    "url": "https://physio.de/community/news/zwei-jahre-blankoverordnung/99/12076/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-08T17:26:53.119Z",
+    "fetchedAt": "2026-12-09T17:26:53.122Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Zwei Jahre Blankoverordnung: Diese Meldung ist unmittelbar relevant, da sie sich direkt auf die Abre",
+    "isTopNews": false,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
     ],
     "lang": "de"
   },
@@ -106,7 +164,7 @@
     "relevanceScore": 9,
     "relevanceMethod": "ai",
     "relevanceReason": "ai: Die Meldung ist hochrelevant, da sie den Direktzugang thematisiert, was eine direkte Auswirkung auf ",
-    "isTopNews": true,
+    "isTopNews": false,
     "topics": [
       "Direktzugang",
       "Heilmittelversorgung"
@@ -210,26 +268,6 @@
     "lang": "de"
   },
   {
-    "id": "ba94d4bcbb39b4085c5238a1fa3499fb2ed064c8cdfbd36d6746ea7ff61ac24b",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Eine Gehhilfe, die mitdenkt",
-    "summary": "Absolvent der Hochschule Pforzheim entwickelt eine neuartige Gehhilfe mit Carbonfeder-Technik.",
-    "url": "https://physio.de/community/news/eine-gehhilfe-die-mitdenkt/99/12064/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-05T07:43:58.004Z",
-    "fetchedAt": "2026-12-05T12:43:58.007Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung beschreibt eine \"mitdenkende\" Gehhilfe. Obwohl Gehhilfen im physiotherapeutischen Kontex",
-    "isTopNews": false,
-    "topics": [
-      "Geriatrie",
-      "Reha",
-      "Studie"
-    ],
-    "lang": "de"
-  },
-  {
     "id": "0dec8ad6102d9b068d8335d8ed90c72a1a70b99d69b0771971204b607fe1e507",
     "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
     "title": "N wie Nachfolgebörse – den passenden Praxisnachfolger finden",
@@ -246,22 +284,6 @@
       "Praxisgründung",
       "Berufsverband"
     ],
-    "lang": "de"
-  },
-  {
-    "id": "ca61d393a4a5ae3e2b16d4454e799b803aeb1474a2f1807777dfff0126650a71",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "KG-ZNS bald ohne Bobath, PNF und Vojta möglich",
-    "summary": "Der G-BA beschließt eine umfassende Reform der neurologischen Heilmittelversorgung.",
-    "url": "https://physio.de/community/news/kg-zns-bald-ohne-bobath-pnf-und-vojta-moeglich/99/12081/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-03T14:20:30.513Z",
-    "fetchedAt": "2026-12-07T14:20:30.515Z",
-    "relevanceScore": 10,
-    "relevanceMethod": "keyword",
-    "relevanceReason": "keyword (accept): +strong:kg-zns,heilmittelversorgung",
-    "isTopNews": true,
-    "topics": [],
     "lang": "de"
   },
   {
@@ -1608,63 +1630,6 @@
     "topics": [
       "Heilmittelversorgung",
       "Berufsverband"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "707b937e183f72586256a91666cef3b9111e9cf2b90ca69cd0382a82ac89d096",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "Studie: Physiotherapie bei Brustkrebspatientinnen mit Lymphödem",
-    "summary": null,
-    "url": "https://www.ifk.de/artikel/studie-physiotherapie-bei-brustkrebspatientinnen-mit-lymphoedem",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Checkboxen_shutterstock_2578682585_web.jpg?itok=vQknDpXq",
-    "publishedAt": "2026-11-09T12:00:00.000Z",
-    "fetchedAt": "2026-11-09T12:14:27.730Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Studie zu einer spezifischen physiotherapeutischen Behandlungsmethode bei Brustkrebspatientinnen mit",
-    "isTopNews": false,
-    "topics": [
-      "Lymphdrainage",
-      "Studie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "59ae053c331dce64048ab207d432567eaab61102fb41cad98e63f98466c0c165",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "Studie: Physiotherapie bei Brustkrebspatientinnen mit Lymphödem",
-    "summary": null,
-    "url": "https://www.ifk.de/index%2ephp/artikel/studie-physiotherapie-bei-brustkrebspatientinnen-mit-lymphoedem",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Checkboxen_shutterstock_2578682585_web.jpg?itok=vQknDpXq",
-    "publishedAt": "2026-11-09T12:00:00.000Z",
-    "fetchedAt": "2026-11-26T13:17:13.926Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Studie zu einer spezifischen physiotherapeutischen Behandlungsmethode bei Brustkrebspatientinnen mit",
-    "isTopNews": false,
-    "topics": [
-      "Lymphdrainage",
-      "Studie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "85520217fe507cd7ea4af4bc0c6b75f3925d5a3786b730f9bcfd76e2d25d5f2b",
-    "sourceId": "eb73b5d8-4e69-4b4c-b3f4-14220292c84f",
-    "title": "Experiences of Patients with Chronic Non-specific Back Pain with Health Information on InstagramErfahrungen von Patient*innen mit chronischen, nicht spezifischen Rückenschmerzen mit Gesundheitsinformationen auf Instagram",
-    "summary": "Back pain is one of the most common health problems worldwide. Digital, internet-based interventions have proven effective, while social media is increasingly used as a source of health-related information. However, limited quality control and insufficient digital health literacy may pose risks. Despite this development, it remains unclear how patients with chronic nonspecific back pain perceive…",
-    "url": "http://dx.doi.org/10.1055/a-2946-6532",
-    "imageUrl": null,
-    "publishedAt": "2026-11-09T07:48:48.000Z",
-    "fetchedAt": "2026-11-10T11:54:12.453Z",
-    "relevanceScore": 5,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung beschreibt die Erfahrungen von Patient:innen mit Gesundheitsinformationen auf Instagram ",
-    "isTopNews": false,
-    "topics": [
-      "Rückenschmerz",
-      "Studie"
     ],
     "lang": "de"
   },

@@ -1,43 +1,5 @@
 [
   {
-    "titleHash": "1e42aa47412ef1f1d501175b3062546c",
-    "score": 7,
-    "topics": [
-      "Lymphdrainage",
-      "Studie"
-    ],
-    "reason": "Studie zu einer spezifischen physiotherapeutischen Behandlungsmethode bei Brustkrebspatientinnen mit",
-    "createdAt": "2026-11-09T12:14:33.789Z"
-  },
-  {
-    "titleHash": "63a1fa31293dcfb3f7d54d160858654c",
-    "score": 7,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
-    "reason": "Stellungnahme des Spitzenverbandes Heilmittelverbände (SHV) zu einem Gesetz über Daten und digitale ",
-    "createdAt": "2026-11-09T12:14:33.789Z"
-  },
-  {
-    "titleHash": "1a919d60968b9924d4c740d702638df2",
-    "score": 9,
-    "topics": [
-      "Direktzugang",
-      "Heilmittelversorgung",
-      "Blankoverordnung"
-    ],
-    "reason": "Gesetzentwurf, der Direktzugang und Abrechnungen im Bereich der Heilmittel neu regeln soll. Dies hat",
-    "createdAt": "2026-11-09T12:14:33.789Z"
-  },
-  {
-    "titleHash": "ee95d29ca4f38799d8ac54cb1d72c1e6",
-    "score": 0,
-    "topics": [],
-    "reason": "Eine bundesweite Impf-Aktionswoche betrifft primär die Impfpolitik und -durchführung und hat keinen ",
-    "createdAt": "2026-11-09T12:14:33.789Z"
-  },
-  {
     "titleHash": "e7fc93272f894a61cdd2c64040b959bc",
     "score": 0,
     "topics": [
@@ -2340,5 +2302,27 @@
     ],
     "reason": "Die Meldung ist hochrelevant, da sie den Direktzugang thematisiert, was eine direkte Auswirkung auf ",
     "createdAt": "2026-12-08T17:18:08.542Z"
+  },
+  {
+    "titleHash": "de82a3a5d69f68c21325dea0d69fe477",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung",
+      "Berufsverband"
+    ],
+    "reason": "Physio Deutschland (ZVK) stellt seinen Mitgliedern aktuelle Vergütungs- und Zuzahlungslisten zur Ver",
+    "createdAt": "2026-12-09T17:27:00.252Z"
+  },
+  {
+    "titleHash": "f903cf3b8afd9fb408ad5c14853c86a5",
+    "score": 9,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Ankündigung der Krankenkassen, die Blankoverordnung zu kündigen, hat direkte Auswirkungen auf di",
+    "createdAt": "2026-12-09T17:27:00.252Z"
   }
 ]
