@@ -2324,5 +2324,26 @@
     ],
     "reason": "Die Ankündigung der Krankenkassen, die Blankoverordnung zu kündigen, hat direkte Auswirkungen auf di",
     "createdAt": "2026-12-09T17:27:00.252Z"
+  },
+  {
+    "titleHash": "549c575096f0abd3b2c4b19a4da5d1d4",
+    "score": 9,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Meldung ist hochrelevant, da sie sich direkt mit der Blankoverordnung und dem Einsatz für weiter",
+    "createdAt": "2026-12-10T11:32:26.419Z"
+  },
+  {
+    "titleHash": "1e42aa47412ef1f1d501175b3062546c",
+    "score": 8,
+    "topics": [
+      "Studie",
+      "Lymphdrainage",
+      "Reha"
+    ],
+    "reason": "Die Meldung ist relevant, da sie eine Studie zu einer spezifischen physiotherapeutischen Anwendung (",
+    "createdAt": "2026-12-10T11:32:26.419Z"
   }
 ]
