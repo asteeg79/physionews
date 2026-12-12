@@ -1,96 +1,113 @@
 [
   {
-    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
+    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
+    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
     "imageUrl": null,
-    "publishedAt": "2026-12-11T20:14:20.010Z",
-    "fetchedAt": "2026-12-11T20:14:20.011Z",
-    "relevanceScore": 7,
+    "publishedAt": "2026-12-12T19:01:21.784Z",
+    "fetchedAt": "2026-12-12T19:01:21.787Z",
+    "relevanceScore": 8,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung, dass eine Abmahnung wegen Osteopathie auf die Physiotherapie übertragbar ist, hat direk",
+    "relevanceReason": "ai: Das Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
-      "Fortbildung"
+      "Berufsverband"
     ],
     "lang": "de"
   },
   {
-    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
+    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
+    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
     "imageUrl": null,
-    "publishedAt": "2026-12-11T20:14:20.009Z",
-    "fetchedAt": "2026-12-11T20:14:20.011Z",
-    "relevanceScore": 7,
+    "publishedAt": "2026-12-12T19:01:21.784Z",
+    "fetchedAt": "2026-12-12T19:01:21.787Z",
+    "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung über die Kassenzulassung für Fachfremde in der Physiotherapie ist hochrelevant, da sie d",
+    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung. Dies ist unmi",
     "isTopNews": false,
     "topics": [
-      "Berufsausbildung",
+      "Manuelle Therapie",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
+    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
+    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
     "imageUrl": null,
-    "publishedAt": "2026-12-11T20:14:20.004Z",
-    "fetchedAt": "2026-12-11T20:14:20.011Z",
-    "relevanceScore": 7,
+    "publishedAt": "2026-12-12T19:01:21.783Z",
+    "fetchedAt": "2026-12-12T19:01:21.787Z",
+    "relevanceScore": 8,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Ein Urteil eines Oberlandesgerichts zur Osteopathie kann für Physiotherapeut:innen relevant sein, in",
+    "relevanceReason": "ai: Welche Behandlungskosten private Krankenversicherungen zahlen, ist relevant, da es die Abrechnung un",
     "isTopNews": false,
     "topics": [
-      "Manuelle Therapie",
-      "Reha"
+      "GKV-Vergütung"
     ],
     "lang": "de"
   },
   {
-    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
+    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
+    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-11T20:14:20.003Z",
-    "fetchedAt": "2026-12-11T20:14:20.011Z",
+    "publishedAt": "2026-12-12T19:01:21.782Z",
+    "fetchedAt": "2026-12-12T19:01:21.787Z",
+    "relevanceScore": 8,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie ist relevant, da es um die ",
+    "isTopNews": false,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-12T19:01:21.777Z",
+    "fetchedAt": "2026-12-12T19:01:21.787Z",
     "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung zur Absicherung bei Terminausfall und Behandlungspflicht betrifft direkt die organisator",
+    "relevanceReason": "ai: Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag) sind unmittelbar ",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "Praxisgründung"
+      "GKV-Vergütung"
     ],
     "lang": "de"
   },
   {
-    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "id": "38a0f78f4a6d3004c4701d249c7daeb3441332839af0781d7735a3527118cf78",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Physiotherapieverbände setzen sich für weitere Indikationen ein",
+    "summary": "Die maßgeblichen Physiotherapieverbände setzen sich weiterhin gemeinsam dafür ein, die Blankoverordnung auf weitere Indikationen auszuweiten. Dazu stehen sie seit mehreren Monaten mit dem GKV-Spitzenverband in Verhandlungen.",
+    "url": "https://physio.de/community/news/physiotherapieverbaende-setzen-sich-fuer-weitere-indikationen-ein/99/12108/1",
     "imageUrl": null,
-    "publishedAt": "2026-12-11T20:14:20.002Z",
-    "fetchedAt": "2026-12-11T20:14:20.011Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-11T23:01:17.554Z",
+    "fetchedAt": "2026-12-12T19:01:17.557Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung über die intensivere Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die A",
+    "relevanceReason": "ai: Die Meldung betrifft die Berufspolitik der Physiotherapieverbände und deren Bemühungen, die Versorgu",
     "isTopNews": false,
     "topics": [
-      "GKV-Vergütung",
-      "Praxisgründung"
+      "Heilmittelversorgung",
+      "Berufsverband"
     ],
     "lang": "de"
   },
@@ -360,25 +377,6 @@
     "topics": [
       "Heilmittelversorgung",
       "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "47442313c75842aaa56e3724bdc665855f990266c9ca9bc8b9b956b89f37898f",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "LSVT BIG unter der Lupe",
-    "summary": "Was steckt hinter dem bekannten Parkinson-Konzept und wo liegen seine Grenzen?",
-    "url": "https://physio.de/community/news/lsvt-big-unter-der-lupe/99/12063/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-07T07:20:30.512Z",
-    "fetchedAt": "2026-12-07T14:20:30.515Z",
-    "relevanceScore": 5,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Untersuchung der Methode LSVT BIG unter der Lupe könnte für Physiotherapeut:innen, die mit neuro",
-    "isTopNews": false,
-    "topics": [
-      "Neurologie",
-      "Bewegungstherapie"
     ],
     "lang": "de"
   },
@@ -1557,44 +1555,6 @@
     "isTopNews": false,
     "topics": [
       "Bewegungstherapie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "0688ed8722b91620b2f469b5a6644c7bc846387ff3986e863c0b35891e5edcbe",
-    "sourceId": "080c8549-27aa-4c6f-be77-a748e9dd65c8",
-    "title": "Nach Nutzer-Befragung: EbM-Manuale bekommen ein Kapitel zu Künstlicher Intelligenz Mehr als zwei Drittel der Befragten wünschen sich, dass aktuelle Themen wie Künstliche Intelligenz in die deutschsprachigen Manuale zu den Methoden der Evidenzbasierten Medizin aufgenommen werden – auch wenn es dazu noch keine gesicherten Empfehlungen gibt: Das ist ein wesentliches Ergebnis der Umfrage, die die Cochrane Deutschland Stiftung im Frühjahr 2026 durchgeführt hat. 12 Nov 2026",
-    "summary": null,
-    "url": "https://www.cochrane.de/news/nach-nutzer-befragung-ebm-manuale-bekommen-ein-kapitel-zu-kuenstlicher-intelligenz",
-    "imageUrl": "https://www.cochrane.de/sites/cochrane.de/files/styles/grid_image/public/uploads/images/image/06-umfrage-evidenzstaerke-adobestock_76651526-bearbeitet_0.jpeg.webp?itok=ntfp89J_",
-    "publishedAt": "2026-11-12T14:46:46.000Z",
-    "fetchedAt": "2026-11-12T19:18:44.764Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Aufnahme von Künstlicher Intelligenz in die Manuale der Evidenzbasierten Medizin ist für Physiot",
-    "isTopNews": false,
-    "topics": [
-      "Leitlinie",
-      "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "632f82ce3e4ab7e18709a1877be0c4f1900cffdaae96ed45dc544cca8e5342f1",
-    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
-    "title": "Primärversorgung neu denken: SHV fordert stärkere Einbindung der Heilmittelberufe",
-    "summary": null,
-    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/primaerversorgung-neu-denken.html",
-    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/7/e/csm_251209_-_SHV_0bf573d56d.png",
-    "publishedAt": "2026-11-12T12:00:00.000Z",
-    "fetchedAt": "2026-11-12T11:56:31.109Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der VPT fordert eine stärkere Einbindung der Heilmittelberufe in die Primärversorgung. Dies könnte A",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
     ],
     "lang": "de"
   },

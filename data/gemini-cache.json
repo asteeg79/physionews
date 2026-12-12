@@ -1,14 +1,5 @@
 [
   {
-    "titleHash": "bc97d53b512eec44de03f3d670cec8b7",
-    "score": 0,
-    "topics": [
-      "Sportphysiotherapie"
-    ],
-    "reason": "Kein direkter Bezug zur physiotherapeutischen Praxis. Das Thema 'Runners High' ist zwar bewegungsbez",
-    "createdAt": "2026-11-12T11:56:38.977Z"
-  },
-  {
     "titleHash": "54df5aa7835a3cd81955c5826fc93227",
     "score": 4,
     "topics": [
@@ -2217,5 +2208,132 @@
     "topics": [],
     "reason": "Das Pflegeneuordnungsgesetz betrifft primär die Pflegeberufe und hat keine direkten Auswirkungen auf",
     "createdAt": "2026-12-11T20:14:24.060Z"
+  },
+  {
+    "titleHash": "dd4882e4cdf3f44322b5d60ed00de2e5",
+    "score": 0,
+    "topics": [
+      "Knie",
+      "Rückenschmerz"
+    ],
+    "reason": "Der Titel bezieht sich auf eine politische Person und eine Verletzung, aber nicht auf die physiother",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "166adf6ed649aed27ed0cea06e2ab779",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Die Meldung betrifft die Berufspolitik der Physiotherapieverbände und deren Bemühungen, die Versorgu",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "86481591089663d67674d5a9eaeeba0d",
+    "score": 4,
+    "topics": [
+      "Manuelle Therapie"
+    ],
+    "reason": "Der Titel ist sehr allgemein und spricht von 'Arbeiten an der Belastungsgrenze'. Ohne einen konkrete",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "c8b83f041b5a0ef129d6aca19d1e7a1f",
+    "score": 9,
+    "topics": [
+      "Knie",
+      "Bewegungstherapie",
+      "Studie"
+    ],
+    "reason": "Der Titel thematisiert eine spezifische physiotherapeutische Fragestellung nach einer Kreuzband-OP u",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "794eeb296b0bf9f4ce5b5a972f3cce36",
+    "score": 9,
+    "topics": [
+      "Hand & Ellenbogen",
+      "Manuelle Therapie",
+      "Bewegungstherapie"
+    ],
+    "reason": "Der Titel beschreibt eine spezifische Schmerzproblematik und eine therapeutische Methode (Myofaszial",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "510b0bbf1c3f1cd47de3d4a32770b727",
+    "score": 9,
+    "topics": [
+      "Knie",
+      "Bewegungstherapie",
+      "Reha"
+    ],
+    "reason": "Der Titel behandelt ein spezifisches Thema der Rehabilitation nach Knie-TEP und die Rolle von Unterg",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "0ece00898019d30172d451bb448b8cba",
+    "score": 9,
+    "topics": [
+      "Hand & Ellenbogen",
+      "Geriatrie",
+      "Bewegungstherapie"
+    ],
+    "reason": "Der Titel thematisiert die Handfunktion im Alter und wie diese 'in guten Händen' liegt, was einen di",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "4a10cdb09f65974c1e74702d12db5434",
+    "score": 4,
+    "topics": [
+      "Bewegungstherapie"
+    ],
+    "reason": "Obwohl es um Krafttraining geht, ist der Bezug zur physiotherapeutischen Praxis nicht unmittelbar ge",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "a3489b4bcd844073cd31acd131790414",
+    "score": 9,
+    "topics": [
+      "Atemtherapie"
+    ],
+    "reason": "Der Titel beschreibt ein spezifisches Verfahren der Atemtherapie (Phonation) und dessen Anwendung. D",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "d90852d7f461a7d91f1899fb16148fde",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Das Porträt einer Berufspolitikerin, die sich für die Einbeziehung von Versorgungsumsetzern in Entsc",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "e984ebf4ed65f994e8514578a102bff9",
+    "score": 4,
+    "topics": [
+      "Praxisgründung"
+    ],
+    "reason": "Der Titel beschreibt Herausforderungen für Leitungspersonen in der Physiotherapie, die eher organisa",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "d13a3d7fa6d56185eb2e3ac41cd5452e",
+    "score": 4,
+    "topics": [],
+    "reason": "Die Frage nach Regeln für Fixierungen ist ein rechtliches Thema, das zwar das Gesundheitswesen betri",
+    "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "79496e8eff9b0dd33c925991cd05dbc7",
+    "score": 4,
+    "topics": [
+      "Rückenschmerz",
+      "Studie"
+    ],
+    "reason": "Die Meldung beschreibt die Erfahrungen von Patient:innen mit Gesundheitsinformationen auf Instagram.",
+    "createdAt": "2026-12-12T19:01:27.542Z"
   }
 ]
