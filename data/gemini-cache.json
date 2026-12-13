@@ -1,22 +1,5 @@
 [
   {
-    "titleHash": "54df5aa7835a3cd81955c5826fc93227",
-    "score": 4,
-    "topics": [
-      "Leitlinie",
-      "Fortbildung"
-    ],
-    "reason": "Die Aufnahme von Künstlicher Intelligenz in die Manuale der Evidenzbasierten Medizin ist für Physiot",
-    "createdAt": "2026-11-12T19:18:52.910Z"
-  },
-  {
-    "titleHash": "f84f384aa205fad3fde66b71e27aa913",
-    "score": 0,
-    "topics": [],
-    "reason": "Die HIV/AIDS-Situation in Deutschland ist für die tägliche Arbeit von Physiotherapeuten in der Praxi",
-    "createdAt": "2026-11-12T19:18:52.910Z"
-  },
-  {
     "titleHash": "502c830417c97aafec1f6a09a4dfc44f",
     "score": 4,
     "topics": [
@@ -2335,5 +2318,12 @@
     ],
     "reason": "Die Meldung beschreibt die Erfahrungen von Patient:innen mit Gesundheitsinformationen auf Instagram.",
     "createdAt": "2026-12-12T19:01:27.542Z"
+  },
+  {
+    "titleHash": "9a3b95605d860395cefcf7fb9d059eec",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel ist zu allgemein und lässt keinen direkten Bezug zur physiotherapeutischen Praxis erkennen",
+    "createdAt": "2026-12-13T08:15:06.610Z"
   }
 ]
