@@ -1,83 +1,5 @@
 [
   {
-    "titleHash": "502c830417c97aafec1f6a09a4dfc44f",
-    "score": 4,
-    "topics": [
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Meldung betrifft die interprofessionelle Versorgung in Hausarztpraxen. Dies hat keinen direkten ",
-    "createdAt": "2026-11-13T11:39:29.203Z"
-  },
-  {
-    "titleHash": "5910e2d9680e4c8008cc43fbb0b2655f",
-    "score": 0,
-    "topics": [
-      "Veranstaltung",
-      "Fortbildung"
-    ],
-    "reason": "Die Meldung kündigt eine Veranstaltung an und beschreibt deren Erfolg. Sie ändert nichts an der Arbe",
-    "createdAt": "2026-11-13T11:39:29.203Z"
-  },
-  {
-    "titleHash": "7e8a1ea7004a3380e487cf2acc580bbf",
-    "score": 0,
-    "topics": [
-      "Cochrane-Review",
-      "Studie"
-    ],
-    "reason": "Die Meldung kündigt ein Webinar zu Methoden der Evidenzsynthese an. Dies ist eine methodische Fortbi",
-    "createdAt": "2026-11-13T11:39:29.203Z"
-  },
-  {
-    "titleHash": "cffa56a492d7625647fb16b36305ed43",
-    "score": 0,
-    "topics": [
-      "Leitlinie",
-      "Studie"
-    ],
-    "reason": "Die Meldung kündigt ein Webinar zu neuen Berichtsleitlinien für qualitative Evidenzsynthese an. Dies",
-    "createdAt": "2026-11-13T11:39:29.203Z"
-  },
-  {
-    "titleHash": "3b77859e5403cb0a85f9e36ab79f9582",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel ist nichtssagend und hat keinen erkennbaren Bezug zur Physiotherapiepraxis, Abrechnung, Au",
-    "createdAt": "2026-11-13T11:39:29.203Z"
-  },
-  {
-    "titleHash": "8d73e12b825101c11ad3cdb8b22f87b6",
-    "score": 6,
-    "topics": [
-      "Leitlinie",
-      "Studie",
-      "Osteoporose"
-    ],
-    "reason": "Die Leitlinie zur Bakteriophagentherapie bei komplizierten Knochen- und Implantatinfektionen könnte ",
-    "createdAt": "2026-11-14T11:00:54.992Z"
-  },
-  {
-    "titleHash": "4e2a6d6d7b433e55cbc727b5fe96d408",
-    "score": 0,
-    "topics": [
-      "Sportphysiotherapie",
-      "Veranstaltung"
-    ],
-    "reason": "Hyrox als neue Trendsportart ist für Physiotherapeut:innen in der Praxis nicht unmittelbar relevant,",
-    "createdAt": "2026-11-14T11:00:54.992Z"
-  },
-  {
-    "titleHash": "6f68bf877a9f3b217a22abad6fa9d69e",
-    "score": 9,
-    "topics": [
-      "Wirbelsäule",
-      "Osteoporose",
-      "Leitlinie"
-    ],
-    "reason": "Die neue Leitlinie zur Behandlung von Osteoporose-Frakturen bringt Klarheit bei Wirbelbrüchen und is",
-    "createdAt": "2026-11-14T17:23:14.999Z"
-  },
-  {
     "titleHash": "a89ca62e68c1920b95ba851552ab94de",
     "score": 0,
     "topics": [
@@ -2325,5 +2247,53 @@
     "topics": [],
     "reason": "Der Titel ist zu allgemein und lässt keinen direkten Bezug zur physiotherapeutischen Praxis erkennen",
     "createdAt": "2026-12-13T08:15:06.610Z"
+  },
+  {
+    "titleHash": "1af3b1fd0f15276188545c325e489563",
+    "score": 9,
+    "topics": [
+      "Heilmittelversorgung",
+      "Neurologie",
+      "Fortbildung"
+    ],
+    "reason": "Der GBA hat eine Änderung der Heilmittelrichtlinie für KG-ZNS und KG-ZNS Kinder beschlossen. Dies ha",
+    "createdAt": "2026-12-14T20:07:30.731Z"
+  },
+  {
+    "titleHash": "4e0c3e6a6ca63728622b53e0da1e5dd6",
+    "score": 0,
+    "topics": [
+      "Berufsverband"
+    ],
+    "reason": "Die Nennung von zwei Mitgliedern in einer Liste bedeutender Persönlichkeiten hat keine direkten Ausw",
+    "createdAt": "2026-12-14T20:07:30.731Z"
+  },
+  {
+    "titleHash": "032f3995da9e8c3c738bb6056020a6b5",
+    "score": 0,
+    "topics": [
+      "Veranstaltung"
+    ],
+    "reason": "Die Ankündigung einer neuen Ausgabe eines Verbandsmagazins ist keine relevante Information für die p",
+    "createdAt": "2026-12-14T20:07:30.731Z"
+  },
+  {
+    "titleHash": "54df5aa7835a3cd81955c5826fc93227",
+    "score": 4,
+    "topics": [
+      "Manuelle Therapie",
+      "Fortbildung"
+    ],
+    "reason": "Die Aufnahme von Künstlicher Intelligenz in Manuale der Evidenzbasierten Medizin ist ein mittelbarer",
+    "createdAt": "2026-12-14T20:07:30.731Z"
+  },
+  {
+    "titleHash": "528c0a9a7c3159114db0d3db502b6a8c",
+    "score": 0,
+    "topics": [
+      "Sturzprävention"
+    ],
+    "reason": "Ein Präventionsbericht, der als 'Farce' bezeichnet wird, hat keine direkte Relevanz für die physioth",
+    "createdAt": "2026-12-14T20:07:30.731Z"
   }
 ]
