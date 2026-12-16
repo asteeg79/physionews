@@ -1,51 +1,5 @@
 [
   {
-    "titleHash": "a89ca62e68c1920b95ba851552ab94de",
-    "score": 0,
-    "topics": [
-      "Berufsverband",
-      "Veranstaltung"
-    ],
-    "reason": "Die Meldung über das Engagement der DGSP auf europäischer Ebene in der EFSMA ist für die tägliche Ar",
-    "createdAt": "2026-11-15T18:03:33.879Z"
-  },
-  {
-    "titleHash": "91998b7fe54f06990efb52fb99a06c87",
-    "score": 4,
-    "topics": [
-      "Berufsverband",
-      "Fortbildung"
-    ],
-    "reason": "Die Aufnahme der DGPTW in die AWMF ist für die Berufspolitik relevant, aber nicht für die tägliche A",
-    "createdAt": "2026-11-16T12:09:13.347Z"
-  },
-  {
-    "titleHash": "6d59f6676dc2a3f3153a490b40601f45",
-    "score": 0,
-    "topics": [
-      "Veranstaltung",
-      "Fortbildung"
-    ],
-    "reason": "Die Ankündigung eines Physiotherapietags 2026 ist eine reine Veranstaltungsankündigung und ändert ni",
-    "createdAt": "2026-11-16T12:09:13.347Z"
-  },
-  {
-    "titleHash": "57468dd0f57f5cce24ce410ec1944063",
-    "score": 4,
-    "topics": [
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der Titel ist zu allgemein und lässt keinen direkten Bezug zur Arbeit, Abrechnung, Ausbildung oder d",
-    "createdAt": "2026-11-16T12:09:13.347Z"
-  },
-  {
-    "titleHash": "ba88e97099c9a284e32e258ae7ac0e52",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Meldung des RKI zu HIV und Virushepatitis unter Drogengebrauchern hat keinen direkten Bezug zur ",
-    "createdAt": "2026-11-16T12:09:13.347Z"
-  },
-  {
     "titleHash": "a74560cb6427b7a70d845fa6706ec459",
     "score": 5,
     "topics": [
@@ -2295,5 +2249,135 @@
     ],
     "reason": "Ein Präventionsbericht, der als 'Farce' bezeichnet wird, hat keine direkte Relevanz für die physioth",
     "createdAt": "2026-12-14T20:07:30.731Z"
+  },
+  {
+    "titleHash": "de4b5faf3ef74ae6ffe8b0641a709d7e",
+    "score": 0,
+    "topics": [
+      "Fortbildung"
+    ],
+    "reason": "Ankündigung einer Veranstaltung, auch wenn sie sich an Physiotherapeut:innen richtet, ist nicht rele",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "57d83e24f25d5ae0f08d9beddce7090c",
+    "score": 0,
+    "topics": [
+      "Fortbildung"
+    ],
+    "reason": "Thema Prävention ist zu allgemein und hat keinen direkten Bezug zur physiotherapeutischen Praxis im ",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "c563557a1ca352f1d0b5cf258bb38cea",
+    "score": 4,
+    "topics": [
+      "Arthrose",
+      "Osteoporose",
+      "Reha"
+    ],
+    "reason": "Rheuma ist ein indirekter Bezug, aber der Titel impliziert keine direkte Änderung für die physiother",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "502c830417c97aafec1f6a09a4dfc44f",
+    "score": 4,
+    "topics": [
+      "Heilmittelversorgung",
+      "Reha"
+    ],
+    "reason": "Interprofessionelle Versorgung ist ein allgemeines Gesundheitsthema, das keinen unmittelbaren Bezug ",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "be5cf80a91bb225353795d83e11b77eb",
+    "score": 0,
+    "topics": [
+      "Sturzprävention",
+      "Wirbelsäule"
+    ],
+    "reason": "Allgemeine Warnung vor Verletzungen an Silvester betrifft nicht spezifisch die physiotherapeutische ",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "6f68bf877a9f3b217a22abad6fa9d69e",
+    "score": 9,
+    "topics": [
+      "Wirbelsäule",
+      "Osteoporose",
+      "Leitlinie"
+    ],
+    "reason": "Eine neue Leitlinie zu Osteoporose-Frakturen hat direkten Einfluss auf das fachliche Wissen und die ",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "8d73e12b825101c11ad3cdb8b22f87b6",
+    "score": 4,
+    "topics": [
+      "Wirbelsäule",
+      "Studie"
+    ],
+    "reason": "Bakteriophagentherapie ist ein medizinisches Thema, das keinen direkten Bezug zur physiotherapeutisc",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "857a469def59f178a647e31247170e92",
+    "score": 0,
+    "topics": [
+      "Lymphdrainage",
+      "Veranstaltung"
+    ],
+    "reason": "Ankündigung einer Veranstaltung, auch wenn sie sich an Physiotherapeut:innen richtet, ist nicht rele",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "dfab9a2cd74317643e24a948ecbb62ca",
+    "score": 7,
+    "topics": [
+      "Leitlinie",
+      "Studie"
+    ],
+    "reason": "Die Anhebung des Niveaus von Leitlinien ist relevant, da sie das fachliche Wissen und die Behandlung",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "7654fb3876bddb1ece2113326403d056",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Aussage 'Die Schere geht weiter auseinander' deutet auf eine mögliche Veränderung der Vergütung ",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "f7c2ff98ed86b418d404e2f397c24ed5",
+    "score": 10,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Aussetzung der Blankoverordnung hat direkten Einfluss auf die Abrechnung und die Arbeit in der p",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "527076f922b0acfba8e4e4a911b433d0",
+    "score": 7,
+    "topics": [
+      "Praxisgründung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Selbstzahler in der Physiopraxis sind ein relevantes Thema für die Abrechnung und die Praxisorganisa",
+    "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "7f8ebf426ad567260cb7d85aa083802d",
+    "score": 0,
+    "topics": [
+      "GKV-Vergütung"
+    ],
+    "reason": "Ein Bericht einer Finanzkommission ist ein allgemeines Gesundheitsthema ohne direkten Bezug zur phys",
+    "createdAt": "2026-12-16T14:57:05.940Z"
   }
 ]

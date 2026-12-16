@@ -1,94 +1,173 @@
 [
   {
-    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
+    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
+    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-14T20:07:23.406Z",
-    "fetchedAt": "2026-12-14T20:07:23.409Z",
-    "relevanceScore": 8,
+    "publishedAt": "2026-12-16T14:56:58.602Z",
+    "fetchedAt": "2026-12-16T14:56:58.603Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie",
+    "relevanceReason": "ai: Die Meldung, dass eine Abmahnung wegen Osteopathie auf die Physiotherapie übertragbar ist, hat direk",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
-      "Berufsverband"
+      "Fortbildung"
     ],
     "lang": "de"
   },
   {
-    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
+    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
+    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
     "imageUrl": null,
-    "publishedAt": "2026-12-14T20:07:23.406Z",
-    "fetchedAt": "2026-12-14T20:07:23.409Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-16T14:56:58.601Z",
+    "fetchedAt": "2026-12-16T14:56:58.603Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung. Dies ist unmi",
-    "isTopNews": true,
+    "relevanceReason": "ai: Die Meldung über die Kassenzulassung für Fachfremde in der Physiotherapie ist hochrelevant, da sie d",
+    "isTopNews": false,
     "topics": [
-      "Manuelle Therapie",
+      "Berufsausbildung",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
+    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
+    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-14T20:07:23.405Z",
-    "fetchedAt": "2026-12-14T20:07:23.409Z",
-    "relevanceScore": 8,
+    "publishedAt": "2026-12-16T14:56:58.593Z",
+    "fetchedAt": "2026-12-16T14:56:58.603Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie ist relevant, da es um die ",
+    "relevanceReason": "ai: Ein Urteil eines Oberlandesgerichts zur Osteopathie kann für Physiotherapeut:innen relevant sein, in",
     "isTopNews": false,
     "topics": [
-      "Heilmittelversorgung"
+      "Manuelle Therapie",
+      "Reha"
     ],
     "lang": "de"
   },
   {
-    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
+    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
+    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
     "imageUrl": null,
-    "publishedAt": "2026-12-14T20:07:23.405Z",
-    "fetchedAt": "2026-12-14T20:07:23.409Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Welche Behandlungskosten private Krankenversicherungen zahlen, ist relevant, da es die Abrechnung un",
-    "isTopNews": false,
-    "topics": [
-      "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-14T20:07:23.402Z",
-    "fetchedAt": "2026-12-14T20:07:23.409Z",
+    "publishedAt": "2026-12-16T14:56:58.592Z",
+    "fetchedAt": "2026-12-16T14:56:58.603Z",
     "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag) sind unmittelbar ",
+    "relevanceReason": "ai: Die Meldung zur Absicherung bei Terminausfall und Behandlungspflicht betrifft direkt die organisator",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-16T14:56:58.591Z",
+    "fetchedAt": "2026-12-16T14:56:58.603Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Meldung über die intensivere Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die A",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "a0bc3c3eeb58e00dff3cfec5a6c5044b33e0e2894fcf24363b9a9698ddb7fd2a",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Die FinanzKommission Gesundheit will die Blankoverordnung aussetzen",
+    "summary": "Alles wichtige für Therapeuten aus dem II. Bericht der FinanzKommission Gesundheit (FKG)",
+    "url": "https://physio.de/community/news/die-finanzkommission-gesundheit-will-die-blankoverordnung-aussetzen/99/12109/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-16T14:52:54.613Z",
+    "fetchedAt": "2026-12-16T14:56:54.617Z",
+    "relevanceScore": 10,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Aussetzung der Blankoverordnung hat direkten Einfluss auf die Abrechnung und die Arbeit in der p",
+    "isTopNews": true,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung",
       "GKV-Vergütung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "4719f0ec76390f5d8063dd220f44b7a5e347c8071dab3909bfec8093b2df984a",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Leitlinien im-Niveau angehoben",
+    "summary": "Aus der S1-Leitlinie ist eine S2k-Leitlinie geworden",
+    "url": "https://physio.de/community/news/leitlinien-im-niveau-angehoben/99/12083/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-15T22:56:54.612Z",
+    "fetchedAt": "2026-12-16T14:56:54.617Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Anhebung des Niveaus von Leitlinien ist relevant, da sie das fachliche Wissen und die Behandlung",
+    "isTopNews": false,
+    "topics": [
+      "Leitlinie",
+      "Studie"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "14ba414ac51db3df7df4bd7302e95438893426f1e06cb87c203a20c81ac76b8e",
+    "sourceId": "0180c709-adbd-4156-bf43-6877ce280a2d",
+    "title": "Selbstzahler in der Physiopraxis:",
+    "summary": null,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjkwdnRRZnlDWmEtWUpGTGJxR0lMeHVIRHVpNHNQN2NCOGc5enNtSlR5ejRST3VvX09YYkpwZi1vc1B5d3ZPY0hFUzBrYjZmcV95bG9ZNmhwVnRwaWhaSWs2ZE4tRFVacGEtS2RaRnB5dTJ1SHFPaHFuS25KS2IxSA?oc=5",
+    "imageUrl": null,
+    "publishedAt": "2026-12-14T15:56:01.000Z",
+    "fetchedAt": "2026-12-16T14:56:55.125Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Selbstzahler in der Physiopraxis sind ein relevantes Thema für die Abrechnung und die Praxisorganisa",
+    "isTopNews": false,
+    "topics": [
+      "Praxisgründung",
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "380e28a031738d917fad3e2c385449038364f0b3dd2556c48f247237906680c9",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Die Schere geht weiter auseinander",
+    "summary": "Interessante Zahlen und Fakten zur Finanzentwicklung der GKV – vor allem auch in Hinblick auf Heilmittel und Blankoverordnung",
+    "url": "https://physio.de/community/news/die-schere-geht-weiter-auseinander/99/12105/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-14T14:56:54.613Z",
+    "fetchedAt": "2026-12-16T14:56:54.617Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Aussage 'Die Schere geht weiter auseinander' deutet auf eine mögliche Veränderung der Vergütung ",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung"
     ],
     "lang": "de"
   },
@@ -227,26 +306,6 @@
     "lang": "de"
   },
   {
-    "id": "ac7c4433869b9b1a03a5bc78f8ebbcc727de508223083ddc3706c97fd1c5b9a5",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Kassen kündigen Blankoverordnung",
-    "summary": "Was heißt das für Therapeuten?",
-    "url": "https://physio.de/community/news/kassen-kuendigen-blankoverordnung/99/12101/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-09T15:26:53.108Z",
-    "fetchedAt": "2026-12-09T17:26:53.122Z",
-    "relevanceScore": 9,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Ankündigung der Krankenkassen, die Blankoverordnung zu kündigen, hat direkte Auswirkungen auf di",
-    "isTopNews": true,
-    "topics": [
-      "Blankoverordnung",
-      "Heilmittelversorgung",
-      "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
     "id": "53b659a7a2e13e911036b05846fc71961e393904ed56dc56550161846e2aaddc",
     "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
     "title": "Service für Mitglieder: Vergütungs- und Zuzahlungslisten und einiges mehr online verfügbar!",
@@ -281,45 +340,6 @@
     "isTopNews": false,
     "topics": [
       "Blankoverordnung",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "5eccace5d8d869908f02df21f08f7888e3d948d25a243220b99ef1e59b2259cc",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Zwei Jahre Blankoverordnung",
-    "summary": "Zwei Berichte, zwei Sichtweisen – und viele offene Fragen",
-    "url": "https://physio.de/community/news/zwei-jahre-blankoverordnung/99/12076/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-08T17:26:53.119Z",
-    "fetchedAt": "2026-12-09T17:26:53.122Z",
-    "relevanceScore": 9,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Zwei Jahre Blankoverordnung: Diese Meldung ist unmittelbar relevant, da sie sich direkt auf die Abre",
-    "isTopNews": false,
-    "topics": [
-      "Blankoverordnung",
-      "Heilmittelversorgung",
-      "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "e3db4b53f231c5ac2c7368f6e7f1ed8008e50ad51aa5c3acd22e0fa91b81b4b0",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Dem Direktzugang geht es schlecht",
-    "summary": "Aktuelle Aussichten und Gefahren des geplanten Direktzuganges für Physiotherapeuten",
-    "url": "https://physio.de/community/news/dem-direktzugang-geht-es-schlecht/99/12100/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-08T16:40:00.414Z",
-    "fetchedAt": "2026-12-08T17:18:00.416Z",
-    "relevanceScore": 9,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung ist hochrelevant, da sie den Direktzugang thematisiert, was eine direkte Auswirkung auf ",
-    "isTopNews": false,
-    "topics": [
-      "Direktzugang",
       "Heilmittelversorgung"
     ],
     "lang": "de"
@@ -796,7 +816,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:physiotherap | src:+3",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [],
     "lang": "de"
   },
@@ -1501,63 +1521,6 @@
     "relevanceReason": "keyword (gray): src:+3",
     "isTopNews": false,
     "topics": [],
-    "lang": "de"
-  },
-  {
-    "id": "618b3f368f1804167f2493cc1c070de5fe865d359fdcf536ec3b5cbccf68cceb",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "Primärversorgung neu denken: SHV fordert stärkere Einbindung der Heilmittelberufe",
-    "summary": null,
-    "url": "https://www.ifk.de/artikel/primaerversorgung-neu-denken-shv-fordert-staerkere-einbindung-der-heilmittelberufe",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/SHV%20Logo_web.jpg?itok=5rIY2Xfk",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "fetchedAt": "2026-11-16T12:09:03.532Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der VPT fordert eine stärkere Einbindung der Heilmittelberufe in die Primärversorgung. Dies könnte A",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "566353edecf6e78222c6a446fc7720f6e4612a960d50bd1f8817200566dac08b",
-    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
-    "title": "Physio Deutschland gratuliert der DGPTW zur Aufnahme in die AWMF",
-    "summary": null,
-    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/physio-deutschland-gratuliert-der-dgptw.html",
-    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/a/1/csm_261116_-_DGPTW_b3c123f208.png",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "fetchedAt": "2026-11-16T12:09:05.926Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Aufnahme der DGPTW in die AWMF ist für die Berufspolitik relevant, aber nicht für die tägliche A",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "d76faa88c94eb62aaba23e4359b91b6b159fdc1a547623a055a9c36e0bc29d84",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "Primärversorgung neu denken: SHV fordert stärkere Einbindung der Heilmittelberufe",
-    "summary": null,
-    "url": "https://www.ifk.de/index%2ephp/artikel/primaerversorgung-neu-denken-shv-fordert-staerkere-einbindung-der-heilmittelberufe",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/SHV%20Logo_web.jpg?itok=5rIY2Xfk",
-    "publishedAt": "2026-11-16T12:00:00.000Z",
-    "fetchedAt": "2026-11-26T13:17:13.926Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der VPT fordert eine stärkere Einbindung der Heilmittelberufe in die Primärversorgung. Dies könnte A",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
     "lang": "de"
   },
   {
