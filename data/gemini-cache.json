@@ -1,15 +1,5 @@
 [
   {
-    "titleHash": "a74560cb6427b7a70d845fa6706ec459",
-    "score": 5,
-    "topics": [
-      "Bewegungstherapie",
-      "Reha"
-    ],
-    "reason": "Die Meldung bezieht sich auf eine spezifische Therapiemethode (m-CIMT). Da es sich um eine Modifikat",
-    "createdAt": "2026-11-17T08:09:47.766Z"
-  },
-  {
     "titleHash": "0e8269b10f94077e1babd7dac2398c49",
     "score": 5,
     "topics": [
@@ -2379,5 +2369,63 @@
     ],
     "reason": "Ein Bericht einer Finanzkommission ist ein allgemeines Gesundheitsthema ohne direkten Bezug zur phys",
     "createdAt": "2026-12-16T14:57:05.940Z"
+  },
+  {
+    "titleHash": "7b58bbad5d0b8a2225fd030636732930",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Der IFK fordert eine stärkere Einbindung der Heilmittelberufe in die Primärversorgung. Dies könnte z",
+    "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "7fe07e7cd2baf2b0726c0676541de847",
+    "score": 4,
+    "topics": [
+      "Berufsausbildung"
+    ],
+    "reason": "Die Umfrage des ZVK zum Berufseinstieg von Therapeut*innen ist für die allgemeine Praxis nicht unmit",
+    "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "11fac23329909536ea4e2517493bbe78",
+    "score": 4,
+    "topics": [
+      "Fortbildung"
+    ],
+    "reason": "Die Ankündigung neuer Kurstermine für PhysioKI und Upgrade-Kurse ist eine Veranstaltungsankündigung ",
+    "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "2183f62bd365a7286a830cfd3dc1d064",
+    "score": 2,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Aussage über die Ausgaben der AOK für Heilmittel bei Langzeit-Therapien ist eine statistische Er",
+    "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "9b2df41ed26776af68fc0c0b952f9560",
+    "score": 0,
+    "topics": [
+      "Veranstaltung"
+    ],
+    "reason": "Die Ankündigung des physioscience-Preises 2026 ist eine reine Veranstaltungsankündigung und hat kein",
+    "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "3a4dad1be07293c0d9b82071c40aa446",
+    "score": 9,
+    "topics": [
+      "Leitlinie",
+      "S3-Leitlinie",
+      "S2k-Leitlinie"
+    ],
+    "reason": "Die Anhebung von Leitlinien im Niveau ist eine direkte Änderung des fachlichen Wissens und der Behan",
+    "createdAt": "2026-12-17T09:18:50.471Z"
   }
 ]
