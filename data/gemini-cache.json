@@ -2427,5 +2427,25 @@
     ],
     "reason": "Die Anhebung von Leitlinien im Niveau ist eine direkte Änderung des fachlichen Wissens und der Behan",
     "createdAt": "2026-12-17T09:18:50.471Z"
+  },
+  {
+    "titleHash": "d0b999475ddc861048dc4823f5068e60",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Fortbildung"
+    ],
+    "reason": "Die Meldung über das 40-jährige Jubiläum einer Gesundheitsakademie hat keinen direkten Einfluss auf ",
+    "createdAt": "2026-12-17T10:36:48.446Z"
+  },
+  {
+    "titleHash": "094e427d8b394e95f7b8ee04aa842649",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Diese Meldung ist relevant, da sie sich auf die Abrechnung von Heilmitteln bezieht, indem sie die Ko",
+    "createdAt": "2026-12-17T10:36:48.446Z"
   }
 ]
