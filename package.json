@@ -50,16 +50,16 @@
   },
   "overrides": {
     "@serwist/next": {
-      "semver": "7.8.6"
+      "semver": "~7.8.6"
     },
     "@babel/core": {
-      "semver": "6.3.2"
+      "semver": "~6.3.2"
     },
     "@babel/helper-compilation-targets": {
-      "semver": "6.3.2"
+      "semver": "~6.3.2"
     },
     "@babel/helper-create-class-features-plugin": {
-      "semver": "6.3.2"
+      "semver": "~6.3.2"
     },
     "@ts-morph/common": {
       "minimatch": "^11.0.10"
