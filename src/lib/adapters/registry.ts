@@ -38,7 +38,6 @@ const adapters: SourceAdapter[] = [
   // Generic-Fallback für Quellen, die noch keinen spezifischen Adapter haben
   new GenericHtmlAdapter('html:generic'),
   new GenericHtmlAdapter('html:thiemeNewsletter'),
-  new GenericHtmlAdapter('html:physiotherapeutenDe'),
 ];
 
 const registry = new Map<string, SourceAdapter>(

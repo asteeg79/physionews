@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import * as cheerio from 'cheerio';
@@ -7,7 +7,7 @@ import { makeSource } from '../helpers';
 
 import { IfkAdapter } from '../../src/lib/adapters/html/ifk';
 import { BmgAdapter } from '../../src/lib/adapters/html/bmg';
-import { RkiAdapter } from '../../src/lib/adapters/html/rki';
+import { RKI_USER_AGENT, RkiAdapter } from '../../src/lib/adapters/html/rki';
 import { CochraneAdapter } from '../../src/lib/adapters/html/cochrane';
 import { PhysioDeutschlandAdapter } from '../../src/lib/adapters/html/physio-deutschland';
 import { VdbNrwAdapter } from '../../src/lib/adapters/html/vdb-nrw';
@@ -49,6 +49,22 @@ describe('Quellen-spezifische HTML-Adapter (Fixture-basiert)', () => {
     const items = loadAndParse('rki.html', 'https://www.rki.de/DE/Aktuelles/Neuigkeiten-und-Presse/Meldungen-PM/meldungen-pressemitteilungen-node.html', new RkiAdapter() as never);
     expect(items.length).toBeGreaterThanOrEqual(10);
     expect(items.every((i) => i.url.includes('/Meldungen-PM/'))).toBe(true);
+  });
+
+  it('RkiAdapter ruft mit ehrlichem User-Agent ab (rki.de sperrt Chrome 120)', async () => {
+    let headers: Record<string, string> = {};
+    vi.stubGlobal('fetch', async (_url: string, init: RequestInit) => {
+      headers = init.headers as Record<string, string>;
+      return new Response(readFileSync(join(FIX, 'rki.html'), 'utf8'), { status: 200 });
+    });
+    try {
+      const items = await new RkiAdapter().fetch(makeSource({ url: 'https://www.rki.de/DE/Aktuelles/Neuigkeiten-und-Presse/Meldungen-PM/meldungen-pressemitteilungen-node.html' }));
+      expect(headers['User-Agent']).toBe(RKI_USER_AGENT);
+      expect(headers['Accept-Language']).toContain('de-DE');
+      expect(items.length).toBeGreaterThanOrEqual(10);
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('CochraneAdapter extrahiert Cochrane-Drupal-Views mit Daten', () => {
