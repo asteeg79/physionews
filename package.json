@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
-    "@serwist/next": "^9.5.11",
+    "@serwist/next": "^9.6.0",
     "cheerio": "^1.2.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -49,16 +49,17 @@
     "vitest": "^4.1.7"
   },
   "overrides": {
-    "@serwist/build": {
-      "zod": "4.6.7",
-      "glob": "14.0.4"
-    },
     "@serwist/next": {
-      "zod": "4.6.7",
-      "glob": "14.0.4"
+      "semver": "~7.8.6"
     },
-    "@serwist/webpack-plugin": {
-      "zod": "4.6.7"
+    "@babel/core": {
+      "semver": "~6.3.2"
+    },
+    "@babel/helper-compilation-targets": {
+      "semver": "~6.3.2"
+    },
+    "@babel/helper-create-class-features-plugin": {
+      "semver": "~6.3.2"
     },
     "@ts-morph/common": {
       "minimatch": "^11.0.10"
