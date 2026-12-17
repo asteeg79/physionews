@@ -41,9 +41,6 @@ const DEFAULT_SOURCES: SeedSource[] = [
   { name: 'Physio.de Newsletter-Archiv', url: 'https://physio.de/community/news/archiv/99', adapterType: 'html:physioDe', category: 'evidenz', iconName: 'newspaper' },
   { name: 'Thieme physioscience (RSS)', url: 'https://www.thieme-connect.de/rss/thieme/en/10.1055-s-00000128.xml', adapterType: 'rss', category: 'evidenz', iconName: 'book-open' },
   { name: 'Thieme Journal KG/Manuelle Therapie', url: 'https://www.thieme-connect.de/rss/thieme/de/10.1055-s-00000162.xml', adapterType: 'rss', category: 'evidenz', iconName: 'book-open' },
-  { name: 'physiotherapeuten.de — Wirbelsäule', url: 'https://physiotherapeuten.de/themen/orthopaedie-chirurgie/orthopaedie-chirurgie_wirbelsaeule/', adapterType: 'html:physiotherapeutenDe', category: 'evidenz', iconName: 'activity' },
-  { name: 'physiotherapeuten.de — untere Extremität', url: 'https://physiotherapeuten.de/themen/orthopaedie-chirurgie/orthopaedie-chirurgie_untere-extremitaet/', adapterType: 'html:physiotherapeutenDe', category: 'evidenz', iconName: 'activity' },
-  { name: 'physiotherapeuten.de — obere Extremität', url: 'https://physiotherapeuten.de/themen/orthopaedie-chirurgie/orthopaedie-chirurgie_obere-extremitaet/', adapterType: 'html:physiotherapeutenDe', category: 'evidenz', iconName: 'activity' },
   { name: 'Cochrane Deutschland — News', url: 'https://www.cochrane.de/news', adapterType: 'html:cochrane', category: 'evidenz', iconName: 'microscope' },
   { name: 'DGSP — News', url: 'https://www.dgsp.de/news/', adapterType: 'html:dgsp', category: 'evidenz', iconName: 'dumbbell' },
 
