@@ -1,49 +1,5 @@
 [
   {
-    "titleHash": "0e8269b10f94077e1babd7dac2398c49",
-    "score": 5,
-    "topics": [
-      "Geriatrie",
-      "Bewegungstherapie",
-      "Studie"
-    ],
-    "reason": "Die Meldung thematisiert die Bedeutung von Muskeln im Alter und die Rolle der Physiotherapie im Kont",
-    "createdAt": "2026-11-17T12:34:05.621Z"
-  },
-  {
-    "titleHash": "b747dd5fa37ecdb45c5856131e3a005f",
-    "score": 7,
-    "topics": [
-      "Geriatrie",
-      "Bewegungstherapie",
-      "Studie"
-    ],
-    "reason": "Die Meldung gibt Empfehlungen zur Darstellung von randomisierten Studien zu körperlichem Training be",
-    "createdAt": "2026-11-17T12:34:05.621Z"
-  },
-  {
-    "titleHash": "10c1a9e24c1b484127f7ca9f8608dc8e",
-    "score": 10,
-    "topics": [
-      "Wirbelsäule",
-      "Pädiatrie",
-      "Systematic Review"
-    ],
-    "reason": "Die Meldung ist eine systematische Übersichtsarbeit mit Meta-Analyse zur Wirksamkeit von skoliosespe",
-    "createdAt": "2026-11-17T12:34:05.621Z"
-  },
-  {
-    "titleHash": "09104fd7deab98598d29f3ade7c021bc",
-    "score": 3,
-    "topics": [
-      "Bewegungstherapie",
-      "Sturzprävention",
-      "Veranstaltung"
-    ],
-    "reason": "Die Meldung thematisiert das Angebot für ganzjähriges Training im Freien aus deutscher Perspektive. ",
-    "createdAt": "2026-11-17T12:34:05.621Z"
-  },
-  {
     "titleHash": "19e1dfb24ec644e39d88f5098f8ab96c",
     "score": 0,
     "topics": [],
@@ -2447,5 +2403,21 @@
     ],
     "reason": "Diese Meldung ist relevant, da sie sich auf die Abrechnung von Heilmitteln bezieht, indem sie die Ko",
     "createdAt": "2026-12-17T10:36:48.446Z"
+  },
+  {
+    "titleHash": "e85ab98954b0c50ca2d80eb51bd4ed41",
+    "score": 0,
+    "topics": [],
+    "reason": "Die Meldung betrifft die Ambulante spezialärztliche Versorgung (ASV) und deren Ausweitung auf bestim",
+    "createdAt": "2026-12-17T15:01:50.239Z"
+  },
+  {
+    "titleHash": "e5d3a1d0cb2f9a3f8680a059134293ae",
+    "score": 4,
+    "topics": [
+      "Reha"
+    ],
+    "reason": "Die Festlegung des G-BA zur Teilarbeitsunfähigkeit ab 2028 ist eine gesundheitspolitische Neuerung. ",
+    "createdAt": "2026-12-17T15:01:50.239Z"
   }
 ]
