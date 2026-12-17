@@ -453,8 +453,22 @@ export abstract class HtmlScraperAdapter implements SourceAdapter {
    * Block wäre das erste gefundene Datum womöglich das eines anderen Beitrags.
    * Diese Grenze begrenzt zugleich die Suche nach oben — sobald der Block zu
    * groß wird, liefert er nichts mehr.
+   *
+   * Vorab läuft ein Durchgang nur über ausgezeichnete Daten, solange der
+   * Block noch klein genug ist, um zum Treffer zu gehören. Sonst gewinnt ein
+   * Datum aus dem Linktext („Stammtisch am 01.10.2026") gegen das
+   * `<time datetime>` eine Ebene höher — sobald es nicht mehr in der Zukunft
+   * liegt und die Plausibilitätsprüfung es nicht mehr aussortiert.
    */
   protected extractDate($scope: cheerio.Cheerio): Date | null {
+    let block = $scope;
+    for (let depth = 0; depth < MAX_DATE_ANCESTOR_DEPTH && block.length > 0; depth++) {
+      if (collectTextUpTo(block[0] as unknown as TextNode, MAX_DATE_SCAN_CHARS) === null) break;
+      const marked = this.markedDateIn(block);
+      if (marked) return marked;
+      block = block.parent();
+    }
+
     let node = $scope;
     for (let depth = 0; depth < MAX_DATE_ANCESTOR_DEPTH && node.length > 0; depth++) {
       // dateFromScope liefert nur plausible Daten (parseDate prüft das),
@@ -474,19 +488,25 @@ export abstract class HtmlScraperAdapter implements SourceAdapter {
    * `date`/`datum` in der Klasse → freier Text des Blocks.
    */
   private dateFromScope($scope: cheerio.Cheerio): Date | null {
+    const marked = this.markedDateIn($scope);
+    if (marked) return marked;
+
+    const text = collectTextUpTo($scope[0] as unknown as TextNode, MAX_DATE_SCAN_CHARS);
+    return text === null ? null : this.parseDate(text);
+  }
+
+  /** Ausgezeichnetes Datum in einem Block: `<time datetime>` → Text des `<time>` → Datumsklasse. */
+  private markedDateIn($scope: cheerio.Cheerio): Date | null {
     // `find('time')` einmal ausführen statt zweimal denselben Teilbaum zu
     // durchlaufen — ohne <time> lieferte der erste Ausdruck nur null.
     const times = $scope.find('time');
-    const direct =
+    return (
       this.parseDate(times.attr('datetime')) ??
       this.parseDate(times.first().text()) ??
       this.parseDate(
         $scope.find('[class*="date"], [class*="datum"], [class*="published"]').first().text()
-      );
-    if (direct) return direct;
-
-    const text = collectTextUpTo($scope[0] as unknown as TextNode, MAX_DATE_SCAN_CHARS);
-    return text === null ? null : this.parseDate(text);
+      )
+    );
   }
 
   /**

@@ -91,6 +91,8 @@ describe('Datumserkennung', () => {
   it('erfindet kein Datum aus einer Überschrift mit Jahreszahl', () => {
     // new Date('… Stammtisch am 01.10.2026') lieferte früher den 9. Januar 2026:
     // V8s Fallback-Parser klaubt aus beliebiger Prosa ein Datum zusammen.
+    // Seit dem 01.10.2026 ist das Datum der Überschrift zudem plausibel und
+    // darf das <time datetime> des umgebenden <article> trotzdem nicht schlagen.
     const heading = '<a href="/presse/pressemitteilungen/1234/">VPT NRW Online Stammtisch am 01.10.2026</a>';
     const item = parseOne(`<article><time datetime="2026-09-08">egal</time>${heading}</article>`);
     expect(item.publishedAt.toISOString().slice(0, 10)).toBe('2026-09-08');
