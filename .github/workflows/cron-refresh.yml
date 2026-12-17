@@ -48,6 +48,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # Den aktuellen Stand des Branches, nicht den Commit beim Auslösen:
+          # Ein Lauf, der in der concurrency-Gruppe gewartet hat, arbeitete
+          # sonst auf altem Stand und lief beim Push in Konflikte
+          # (17.12.2026, zwei Läufe um 09:18).
+          ref: ${{ github.ref_name }}
 
       - name: Setup Node
         uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
@@ -93,8 +99,21 @@ jobs:
           # Zwischen Pipeline-Start und Push kann die App selbst etwas
           # committet haben (Einstellungen, Quellen, Push-Anmeldung).
           # Rebase holt das ab, statt den Push scheitern zu lassen.
+          # Ein Konflikt in data/ ist nicht automatisch lösbar: abbrechen und
+          # rot melden. Früher schluckte `|| true` ihn, der Rebase blieb
+          # hängen, `git push` meldete „Everything up-to-date“ — und der Lauf
+          # war grün, obwohl seine Daten verworfen waren.
           for attempt in 1 2 3; do
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            if ! git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                git rebase --abort
+                echo "::error::Konflikt beim Rebase auf ${GITHUB_REF_NAME}: data/ wurde während des Laufs geändert. Die Daten dieses Laufs sind verworfen; der nächste Lauf holt sie nach."
+                exit 1
+              fi
+              echo "Pull fehlgeschlagen — neuer Versuch in 5 s …"
+              sleep 5
+              continue
+            fi
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then
               echo "Push erfolgreich (Versuch $attempt)."
               exit 0
