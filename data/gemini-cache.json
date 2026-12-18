@@ -1,12 +1,5 @@
 [
   {
-    "titleHash": "19e1dfb24ec644e39d88f5098f8ab96c",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Stärkung der Gesundheitskompetenz der Bevölkerung ist ein allgemeines gesundheitspolitisches Zie",
-    "createdAt": "2026-11-18T12:22:12.930Z"
-  },
-  {
     "titleHash": "4dd172a3b9793f658642d1add3d26c4e",
     "score": 0,
     "topics": [
@@ -2625,5 +2618,77 @@
     ],
     "reason": "Ein Erratum zu einem Forschungssymposium ist keine relevante Meldung für die tägliche Praxis von Phy",
     "createdAt": "2026-12-18T10:07:37.755Z"
+  },
+  {
+    "titleHash": "bbbcb4bb943116f1f840fe7c0fef4315",
+    "score": 5,
+    "topics": [
+      "Praxisgründung"
+    ],
+    "reason": "Der Titel suggeriert eine Auseinandersetzung mit der Praxisabgabe, was für Praxisinhaber relevant se",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "7d4c80a0411240fc157f5135eeac68d1",
+    "score": 4,
+    "topics": [],
+    "reason": "Der Titel ist zu allgemein und lässt keinen direkten Bezug zur physiotherapeutischen Praxis erkennen",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "ffee0c21aefecff778e7afdef78867ea",
+    "score": 4,
+    "topics": [],
+    "reason": "Der Titel ist zu vage und lässt keinen direkten Bezug zur physiotherapeutischen Praxis erkennen. \"In",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "a42425f028f4f6353fa19c3953adcb1b",
+    "score": 7,
+    "topics": [
+      "Berufsausbildung"
+    ],
+    "reason": "Eine Diskussion über den Physiotherapie-Unterricht im Jahr 2030 deutet auf mögliche Änderungen in de",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "e80bea5be6321cacc528ce71f2ddef3e",
+    "score": 6,
+    "topics": [
+      "Geriatrie",
+      "Sturzprävention"
+    ],
+    "reason": "Präventionshausbesuche bei älteren Menschen könnten einen Bezug zur Geriatrie und Sturzprävention ha",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "fb9d0e4fc1a8f912b0473c3284e0c8fb",
+    "score": 5,
+    "topics": [
+      "Rückenschmerz"
+    ],
+    "reason": "Der Titel \"Schmerzfrei ist nicht belastbar\" könnte auf physiotherapeutische Konzepte hindeuten, ist ",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "8fef230d55cd4191ade536e48d72dbe5",
+    "score": 0,
+    "topics": [],
+    "reason": "Das Medizinregistergesetz betrifft die allgemeine Gesundheitsverwaltung und hat keinen direkten Bezu",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "ae42579a86aada68b3c938082f42cb02",
+    "score": 0,
+    "topics": [],
+    "reason": "Festzuschüsse zum Zahnersatz sind ein Thema der Zahnmedizin und haben keinen Bezug zur Physiotherapi",
+    "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "40ad2e5f8b5ee400db2370d5ea08c8f1",
+    "score": 0,
+    "topics": [],
+    "reason": "Kieferorthopädische Behandlungen sind ein Thema der Zahnmedizin und haben keinen Bezug zur Physiothe",
+    "createdAt": "2026-12-18T16:58:56.550Z"
   }
 ]
