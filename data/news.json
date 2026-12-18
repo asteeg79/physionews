@@ -1,94 +1,115 @@
 [
   {
-    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
+    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
+    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-17T17:22:42.149Z",
-    "fetchedAt": "2026-12-17T17:22:42.153Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-18T10:07:24.567Z",
+    "fetchedAt": "2026-12-18T10:07:24.568Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung. Dies ist unmi",
+    "relevanceReason": "ai: Die Meldung, dass eine Abmahnung wegen Osteopathie auf die Physiotherapie übertragbar ist, hat direk",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
+      "Fortbildung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-18T10:07:24.565Z",
+    "fetchedAt": "2026-12-18T10:07:24.568Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Meldung über die Kassenzulassung für Fachfremde in der Physiotherapie ist hochrelevant, da sie d",
+    "isTopNews": false,
+    "topics": [
+      "Berufsausbildung",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
+    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
+    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-17T17:22:42.148Z",
-    "fetchedAt": "2026-12-17T17:22:42.153Z",
-    "relevanceScore": 8,
+    "publishedAt": "2026-12-18T10:07:24.559Z",
+    "fetchedAt": "2026-12-18T10:07:24.568Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie",
+    "relevanceReason": "ai: Ein Urteil eines Oberlandesgerichts zur Osteopathie kann für Physiotherapeut:innen relevant sein, in",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
-      "Berufsverband"
+      "Reha"
     ],
     "lang": "de"
   },
   {
-    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
+    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
+    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
     "imageUrl": null,
-    "publishedAt": "2026-12-17T17:22:42.145Z",
-    "fetchedAt": "2026-12-17T17:22:42.153Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Welche Behandlungskosten private Krankenversicherungen zahlen, ist relevant, da es die Abrechnung un",
-    "isTopNews": false,
-    "topics": [
-      "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-17T17:22:42.144Z",
-    "fetchedAt": "2026-12-17T17:22:42.153Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie ist relevant, da es um die ",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-17T17:22:42.139Z",
-    "fetchedAt": "2026-12-17T17:22:42.153Z",
+    "publishedAt": "2026-12-18T10:07:24.558Z",
+    "fetchedAt": "2026-12-18T10:07:24.568Z",
     "relevanceScore": 9,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag) sind unmittelbar ",
+    "relevanceReason": "ai: Die Meldung zur Absicherung bei Terminausfall und Behandlungspflicht betrifft direkt die organisator",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "GKV-Vergütung"
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-18T10:07:24.556Z",
+    "fetchedAt": "2026-12-18T10:07:24.568Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Meldung über die intensivere Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die A",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "5b02d2da6f5af2ea4d45df29f7a029b0c7733d4564e7d7b8c93dc480ca5322a4",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Die innere Schmerzuhr",
+    "summary": "Die Tageszeit beeinflusst das Schmerzerleben.",
+    "url": "https://physio.de/community/news/die-innere-schmerzuhr/99/12070/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-17T23:07:22.544Z",
+    "fetchedAt": "2026-12-18T10:07:22.559Z",
+    "relevanceScore": 4,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Der Titel 'Die innere Schmerzuhr' könnte einen Bezug zur Schmerztherapie haben, was ein Feld der Phy",
+    "isTopNews": false,
+    "topics": [
+      "Rückenschmerz",
+      "Bewegungstherapie"
     ],
     "lang": "de"
   },
@@ -284,26 +305,6 @@
     "lang": "de"
   },
   {
-    "id": "ac7c4433869b9b1a03a5bc78f8ebbcc727de508223083ddc3706c97fd1c5b9a5",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Kassen kündigen Blankoverordnung",
-    "summary": "Was heißt das für Therapeuten?",
-    "url": "https://physio.de/community/news/kassen-kuendigen-blankoverordnung/99/12101/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-14T09:18:45.028Z",
-    "fetchedAt": "2026-12-17T09:18:45.030Z",
-    "relevanceScore": 9,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Ankündigung der Krankenkassen, die Blankoverordnung zu kündigen, hat direkte Auswirkungen auf di",
-    "isTopNews": false,
-    "topics": [
-      "Blankoverordnung",
-      "Heilmittelversorgung",
-      "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
     "id": "7122feab83d1c5c96ff1cef62fc36f3acd02e164e0fc8e6110dbf469e4bcd437",
     "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
     "title": "Blankoverordnung: Physiotherapieverbände setzen sich für weitere Indikationen ein",
@@ -411,6 +412,25 @@
     "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Infobild_AdobeStock_60332255_web_1.jpg?itok=N1kFQ-q4",
     "publishedAt": "2026-12-09T12:00:00.000Z",
     "fetchedAt": "2026-12-10T11:32:12.378Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Meldung ist hochrelevant, da sie sich direkt mit der Blankoverordnung und dem Einsatz für weiter",
+    "isTopNews": false,
+    "topics": [
+      "Blankoverordnung",
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "62e11e900ce1e71ddea4cb83b59b552e03d4ef9d4343f4fcf6cc1a2e00e84175",
+    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
+    "title": "Blankoverordnung: Physiotherapieverbände setzen sich für weitere Indikationen ein",
+    "summary": null,
+    "url": "https://www.ifk.de/index%2ephp/artikel/blankoverordnung-physiotherapieverbaende-setzen-sich-fuer-weitere-indikationen-ein",
+    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Infobild_AdobeStock_60332255_web_1.jpg?itok=N1kFQ-q4",
+    "publishedAt": "2026-12-09T12:00:00.000Z",
+    "fetchedAt": "2026-12-18T10:07:19.827Z",
     "relevanceScore": 9,
     "relevanceMethod": "ai",
     "relevanceReason": "ai: Die Meldung ist hochrelevant, da sie sich direkt mit der Blankoverordnung und dem Einsatz für weiter",
@@ -976,7 +996,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:physiotherap | src:+3",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [],
     "lang": "de"
   },
@@ -992,7 +1012,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:kg-zns | src:+3",
-    "isTopNews": true,
+    "isTopNews": false,
     "topics": [],
     "lang": "de"
   },

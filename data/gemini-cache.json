@@ -2578,5 +2578,52 @@
     ],
     "reason": "Die Frage nach Reha für Frauen nach der Geburt durch den VPT wirft die Relevanz von physiotherapeuti",
     "createdAt": "2026-12-17T17:22:45.377Z"
+  },
+  {
+    "titleHash": "b46bdee3027d26161e40c05b4b4deeaa",
+    "score": 2,
+    "topics": [
+      "Berufsverband",
+      "Fortbildung"
+    ],
+    "reason": "Die Meldung bezieht sich auf die Gesundheitspolitik und Verbandsarbeit von Physio Deutschland. Es wi",
+    "createdAt": "2026-12-18T10:07:37.755Z"
+  },
+  {
+    "titleHash": "d3c974ea0d468515f6efff04cbc571f7",
+    "score": 2,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Meldung thematisiert die Gesundheitspolitik und die Einbringung von Lösungen für die Versorgung ",
+    "createdAt": "2026-12-18T10:07:37.755Z"
+  },
+  {
+    "titleHash": "a07e477e2db047b808b58ad15bf9a662",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel 'Zwischen Mutterglück und Medaillentraum' ist zu allgemein und lässt keinen direkten Bezug",
+    "createdAt": "2026-12-18T10:07:37.755Z"
+  },
+  {
+    "titleHash": "525e3b8fac149f288e6820744fb2cfd4",
+    "score": 4,
+    "topics": [
+      "Rückenschmerz",
+      "Bewegungstherapie"
+    ],
+    "reason": "Der Titel 'Die innere Schmerzuhr' könnte einen Bezug zur Schmerztherapie haben, was ein Feld der Phy",
+    "createdAt": "2026-12-18T10:07:37.755Z"
+  },
+  {
+    "titleHash": "bd518adf29e7ec8b1b374ef27b44d827",
+    "score": 0,
+    "topics": [
+      "Fortbildung",
+      "Veranstaltung"
+    ],
+    "reason": "Ein Erratum zu einem Forschungssymposium ist keine relevante Meldung für die tägliche Praxis von Phy",
+    "createdAt": "2026-12-18T10:07:37.755Z"
   }
 ]
