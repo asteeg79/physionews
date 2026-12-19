@@ -1905,5 +1905,575 @@
     "topics": [],
     "reason": "Der Titel ist zu vage. Ohne weitere Informationen ist nicht klar, ob es sich um ein Programm handelt",
     "createdAt": "2026-12-19T09:42:26.759Z"
+  },
+  {
+    "titleHash": "7566b92b42fd4c08b0badad12fe043bb",
+    "score": 7,
+    "topics": [
+      "Berufsausbildung"
+    ],
+    "reason": "Neue Weiterbildungsregelungen in der Physiotherapie",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "0de67fb4fb5f3f0498bb8f43a3445c09",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "reason": "Notfallreform 2026 – Kurzinfo für die Physiotherapie in NRW",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "062e92cd983afd47db8add2c10775063",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "reason": "Heilmittelversorgung nicht kaputtsparen!",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "03152cd438713d9dc2d7c8ee189aaaae",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Heilmittelverbände warnen vor Fehlsteuerung im Heilmittelbereich",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "7c720e6f2cb24fe688072f8e4b232578",
+    "score": 0,
+    "topics": [
+      "Bewegungstherapie"
+    ],
+    "reason": "Ajambow: Bewegung neu erleben - an Land und im Wasser",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "22f7ad8df5c6182f7ad09c222c84871e",
+    "score": 4,
+    "topics": [
+      "Rückenschmerz"
+    ],
+    "reason": "Tu deinem Rücken etwas Gutes",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "d4fa1aa274e2775bf1d6ec5f386cc951",
+    "score": 4,
+    "topics": [
+      "Manuelle Therapie"
+    ],
+    "reason": "Hands-off vs. Hands-on",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "70e9147660faadde3de8fbe60a2b1ce2",
+    "score": 7,
+    "topics": [
+      "Berufsverband"
+    ],
+    "reason": "BSG weist Revision der Berufsverbände zurück",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "dd538bdfd1685c6625e6efb96419ac5c",
+    "score": 9,
+    "topics": [
+      "GKV-Vergütung"
+    ],
+    "reason": "Vergütungsverhandlungen: Vergütung steigt um 2,49 %",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "f7206916cfccdfd975117e0c214efc77",
+    "score": 4,
+    "topics": [],
+    "reason": "Internationale Studienergebnisse",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "7786cde7758f4eeaab6c72ad406a5365",
+    "score": 4,
+    "topics": [
+      "Reha"
+    ],
+    "reason": "Exploration of Patients’ Perspective on Telerehabilitation in Physiotherapy: What are Potential Faci",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "2b4538e1bcce5c325a6f883f9a344369",
+    "score": 4,
+    "topics": [],
+    "reason": "Notwendige Angaben eines Arbeitsvertrages",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "a729f505a08bdeacd066a2a98fb2cd1a",
+    "score": 4,
+    "topics": [],
+    "reason": "Fahrten zum ersten Patienten sind bereits Arbeitszeit",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "ef940bf0ca83bebc82c96e9ad578a8da",
+    "score": 4,
+    "topics": [],
+    "reason": "\"Minusstunden\" sind häufig nicht zulässig",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "d89bc987bc19852aa627a2e8b16d5e80",
+    "score": 4,
+    "topics": [],
+    "reason": "Kündigungsfristen von Arbeitsverhältnissen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "33aad898930bf77577ba61ce19ae0945",
+    "score": 7,
+    "topics": [],
+    "reason": "Alles über die Ausfallgebühr in Praxen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "450eb43003deacd42779ce592edf5619",
+    "score": 4,
+    "topics": [],
+    "reason": "Praxen unter Generalverdacht?",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "cffbfb2ddd63974479d9a71919d34a11",
+    "score": 4,
+    "topics": [],
+    "reason": "Osteopathie 2026 - Was ist erlaubt?",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "3a410802cf39056ab919586939c8ac1f",
+    "score": 4,
+    "topics": [
+      "Berufsausbildung"
+    ],
+    "reason": "In den Knast durch Praktikanten - 60 wichtige Sekunden für Ihren Beruf",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "f83c0b62e047ff68696836c424bd0b01",
+    "score": 4,
+    "topics": [],
+    "reason": "Durchsuchung bei Arbeitnehmern - 60 wichtige Sekunden für Ihren Beruf",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "3648408beba6035f755c9b755481a440",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung"
+    ],
+    "reason": "KEINE Vergütung trotz Behandlung? #RechtsanwaltAlt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "27068fcf4c938a874cc1f9acf3f05bc3",
+    "score": 4,
+    "topics": [],
+    "reason": "BETRUG im Gesundheitswesen 2024 - Teil 5",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "d4291793736fe7eae7a0f7873fcceae7",
+    "score": 4,
+    "topics": [],
+    "reason": "BETRUG im Gesundheitswesen 2024 - Teil 4",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "c823b5ff581a7c6d90fbd72e6cd6a67c",
+    "score": 7,
+    "topics": [],
+    "reason": "Bundessozialgericht muss wieder über Freie Mitarbeiterschaft bei Therapeuten entscheiden",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "132f859854bfc9e0a8237d884d73d487",
+    "score": 4,
+    "topics": [
+      "Praxisgründung"
+    ],
+    "reason": "Praxiskauf und Praxisverkauf - Whitepaper",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "86cd4701fc2765e5c54577be34447f76",
+    "score": 7,
+    "topics": [],
+    "reason": "Verklagt: SVLFG zahlt wieder zu spät und verursacht Kosten",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "84f589bfbb1e9ba36532c2cb93a0166b",
+    "score": 7,
+    "topics": [],
+    "reason": "STREIT um 322.258,90 € - Techniker Krankenkasse muss Kosten zahlen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "a969e5bcff58d3217a3baea253781dc6",
+    "score": 7,
+    "topics": [],
+    "reason": "Mehr als 10.000,00 €! Techniker verliert Gerichtsverfahren wegen Fehler der DAVASO!",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "0a8722155f5869bafe40565cc0691c7a",
+    "score": 7,
+    "topics": [],
+    "reason": "Landgericht Aschaffenburg entscheidet zugunsten von Physiotherapeut",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "689cb9f79251ecc4e017ac03229c54f6",
+    "score": 7,
+    "topics": [],
+    "reason": "Amtsgericht Speyer verurteilt Patienten wegen Ausfallgebühr",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "a806907b712068dffd87293ab025835d",
+    "score": 7,
+    "topics": [],
+    "reason": "Barmer durch Sozialgericht Hildesheim verurteilt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "dcedf33cd17991fedfca9b9706ae2821",
+    "score": 7,
+    "topics": [
+      "Berufsausbildung"
+    ],
+    "reason": "Erfolgreiche Untätigkeitsklage eines Physio-Schülers gegen Stadt Herne",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "7a4e03b244e67d8ae9211c19ef330a3b",
+    "score": 7,
+    "topics": [],
+    "reason": "Physiotherapeuten gewinnen gegen Patientin vor Amtsgericht Solingen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "5a03a44db278aac744e74ca342abd368",
+    "score": 7,
+    "topics": [],
+    "reason": "BIG direkt gesund muss nach Gerichtsverfahren Kosten übernehmen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "6ef194bcbf96db3db1abd4a4810fd0ce",
+    "score": 7,
+    "topics": [],
+    "reason": "Erfolg einer Physiotherapeutin vor dem Sozialgericht Würzburg gegen Barmer",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "3fb5b3cbd9a3f819918ce6a44e553cb1",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung"
+    ],
+    "reason": "Wichtiges Urteil zu üblichen Preisen in der Physiotherapie",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "788bed3d17a7dc423b145f153a4f364b",
+    "score": 7,
+    "topics": [],
+    "reason": "Erfolg gegen die BGW vor dem Sozialgericht Berlin",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "20db7deb6e23fb691243463933e3ad5e",
+    "score": 7,
+    "topics": [],
+    "reason": "Techniker Krankenkasse muss auch nach Klage eines Physiotherapeuten zahlen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "9a464d6b0f2b31b459340326dfdc464b",
+    "score": 7,
+    "topics": [],
+    "reason": "Privatpatient gewinnt vor dem Landgericht gegen private Krankenversicherung (LKH)",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "2c629f1b9b81c8cd9c67f062e466071d",
+    "score": 7,
+    "topics": [],
+    "reason": "Patientin wird durch Amtsgericht Brühl wegen Ausfallgebühr verurteilt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "341c4413194bcfcfe0d34a5901e7fb22",
+    "score": 7,
+    "topics": [],
+    "reason": "Podologin siegt vor Gericht wegen Ausfallhonorar",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "cdfe39dceb3603f9786fb369c72a596b",
+    "score": 7,
+    "topics": [],
+    "reason": "Therapeutin siegt gegen BKK24",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "d1e1338ccc9a988a6617dd2026221828",
+    "score": 4,
+    "topics": [],
+    "reason": "Podologin hat Anspruch auf sektorale Heilpraktikererlaubnis",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "7570f1ab5ca192022376704853da087c",
+    "score": 7,
+    "topics": [
+      "Reha"
+    ],
+    "reason": "Deutsche Rentenversicherung wird wegen T-RENA erfolgreich verklagt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "6a287057be2039ee22b6e5ebfd502fd2",
+    "score": 7,
+    "topics": [],
+    "reason": "Klagewelle wegen Hausbesuchspauschale hat begonnen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "3e26bfe85ae1b6a334184cc8ae4bfc4c",
+    "score": 7,
+    "topics": [],
+    "reason": "Ausfallgebühr wird durch Behandlungsvertrag abgesichert",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "6193a8e25576623678896727f2b27df7",
+    "score": 9,
+    "topics": [],
+    "reason": "Endlich Grundsatzentscheidung: Physiotherapeuten haben Anspruch auf Verzugskostenpauschale!",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "a011d18dcc446b57f02442bb3a1cd186",
+    "score": 7,
+    "topics": [],
+    "reason": "Physiotherapeut siegt in umfangreichem Rechtsstreit vor Landgericht Darmstadt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "6d5c79f36a16b86cc2d1df32f1b8b635",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "reason": "ARGE Heilmittelzulassung wird wegen Untätigkeit verurteilt",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "1672aed14b7f877cd472252bb3a87a1d",
+    "score": 7,
+    "topics": [],
+    "reason": "Ausfallgebühr: Gericht entscheidet zugunsten der Praxis",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "e6762b740b6fc14daf38805ba0c8bc36",
+    "score": 7,
+    "topics": [],
+    "reason": "Keine Anrechnung der Verzugskostenpauschale auf Rechtsanwaltskosten im gerichtlichen Verfahren",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "9154e923f5d0e4ee96ba4180bd808f3e",
+    "score": 7,
+    "topics": [],
+    "reason": "Techniker Krankenkasse muss auch nach Klage eines Physiotherapeuten zahlen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "52d1a06ef6ad6741d0eebf4c39c66794",
+    "score": 7,
+    "topics": [],
+    "reason": "IKK classic muss schon wieder nach Gerichtsverfahren zahlen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "ea7d7ea46a83b7be58e12c9b8278d98c",
+    "score": 7,
+    "topics": [],
+    "reason": "Schon wieder verliert IKK classic Rechtsstreit gegen Abrechnungsstelle Mittelrhein",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "4d9e35b2026930be1ed70c07ee5d0ac0",
+    "score": 4,
+    "topics": [],
+    "reason": "Physiotherapeutische Praxen müssen in der Regel keine Zahlungen an GEMA erbringen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "59daa346a658ed36af82803f6c8694d4",
+    "score": 7,
+    "topics": [],
+    "reason": "Klagewelle gegen IKK classic führt zu Erfolg",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "c8745272b74c203f3cf778cb9b89e418",
+    "score": 7,
+    "topics": [],
+    "reason": "Nächste Klatsche für die IKK classic und Trennung vom Abrechnungszentrum Emmendingen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "7ed9993c8331e7021c8300806f7d9df7",
+    "score": 7,
+    "topics": [],
+    "reason": "IKK classic verliert in weiterem Gerichtsverfahren vor dem Sozialgericht Heilbronn",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "ffd10c4cdc31bc97278869cc6d5e4511",
+    "score": 7,
+    "topics": [],
+    "reason": "Barmer muss nach fünf Gerichtsverfahren Verzugskostenpauschale und Zinsen zahlen",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "4d30b777ef0acfe7dfd5c8ac3b951ed5",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Die BAHN-BKK muss einer Physiotherapeutin die Kosten für eine Behandlung erstatten, die von der Kran",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "4c7fbab8006a5fb7296c52c874a2daf2",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Die IKK classic wurde vom Sozialgericht Bayreuth in einem Rechtsstreit zur Kostenerstattung für phys",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "3ac0b54e24746401f17ff982f978da07",
+    "score": 7,
+    "topics": [
+      "Manuelle Therapie",
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Das Urteil des Sozialgerichts besagt, dass die klassische Massagetherapie nicht pauschal auf 10 Einh",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "18f7b50066fcc4611739c73629a33dd2",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung",
+      "Berufsverband"
+    ],
+    "reason": "Ein Physiotherapeut hat die DAK erfolgreich wegen Behandlungskosten und Verzugspauschale verklagt. D",
+    "createdAt": "2026-12-19T19:24:05.278Z"
+  },
+  {
+    "titleHash": "12c96f184ababffc71ae064756bfb4c1",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Ein Therapeut hat einen langwierigen Prozess gegen die Bayerische Beamtenkrankenkasse AG gewonnen. D",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "32c5bd4c61c0ca71b95d4b42f4332ce6",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Reha",
+      "Berufsverband"
+    ],
+    "reason": "Ein Physiotherapeut hat nach einem langen Verfahren gegen die Deutsche Rentenversicherung vor dem La",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "7bdd50b38a641e9a25c9524778e5845b",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die mhplus Krankenkasse hat in mehreren Verfahren gegen eine physiotherapeutische Praxis verloren. D",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "249bf4d2b48eb10208f58238d7762a91",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die IKK classic hat vor dem Sozialgericht Stuttgart verloren, und es gibt Probleme beim Abrechnungsz",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "e1e00d6daac96f67b91c9a0285d9ae52",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die IKK classic hat vor Gericht verloren, da das Abrechnungszentrum Emmendingen zu spät zahlte. Dies",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "131c06a777802a6f854860e7dc4cca39",
+    "score": 4,
+    "topics": [
+      "Praxisgründung"
+    ],
+    "reason": "Neue Regelungen zur Arbeitszeiterfassung sind für Physiotherapeuten relevant, da sie die Organisatio",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "000f70307b95efc2742ea6ecf2b9c892",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die Meldung, dass Mitarbeiter für die Abrechnung gemeldet werden müssen, ist für Physiotherapeuten i",
+    "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "9e4b63aa64d75ea4de02d0c9978aea0c",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Die AOK startet offenbar eine neue Regresswelle gegen Physiotherapeuten. Dies hat direkte Auswirkung",
+    "createdAt": "2026-12-19T19:24:07.418Z"
   }
 ]
