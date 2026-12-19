@@ -2690,5 +2690,21 @@
     "topics": [],
     "reason": "Kieferorthopädische Behandlungen sind ein Thema der Zahnmedizin und haben keinen Bezug zur Physiothe",
     "createdAt": "2026-12-18T16:58:56.550Z"
+  },
+  {
+    "titleHash": "d93fa1f195c3f821df9a792015039d5c",
+    "score": 0,
+    "topics": [
+      "Veranstaltung"
+    ],
+    "reason": "Die Ankündigung einer Veranstaltung, auch wenn sie sich an Heilmittelerbringer richtet, ist nicht re",
+    "createdAt": "2026-12-19T09:42:26.759Z"
+  },
+  {
+    "titleHash": "ef51a699a44e4efa2b1364a39642ac5c",
+    "score": 4,
+    "topics": [],
+    "reason": "Der Titel ist zu vage. Ohne weitere Informationen ist nicht klar, ob es sich um ein Programm handelt",
+    "createdAt": "2026-12-19T09:42:26.759Z"
   }
 ]
