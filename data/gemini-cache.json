@@ -2475,5 +2475,60 @@
     ],
     "reason": "Die AOK startet offenbar eine neue Regresswelle gegen Physiotherapeuten. Dies hat direkte Auswirkung",
     "createdAt": "2026-12-19T19:24:07.418Z"
+  },
+  {
+    "titleHash": "907178859782ed9cc0a86271ac039756",
+    "score": 9,
+    "topics": [
+      "Heilmittelversorgung",
+      "Blankoverordnung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Der Artikel von RA Benjamin Alt informiert über den Bundesrahmenvertrag für Physiotherapie im Jahr 2",
+    "createdAt": "2026-12-20T09:47:24.865Z"
+  },
+  {
+    "titleHash": "d994ab2a8db92c2e0a1516844eb3d6d1",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Fortbildung",
+      "Praxisgründung"
+    ],
+    "reason": "Der Artikel thematisiert die Nutzung nicht zugelassener Geräte in der Physiotherapie. Dies ist relev",
+    "createdAt": "2026-12-20T09:47:24.865Z"
+  },
+  {
+    "titleHash": "121cf0b55cdd8577a4823b031d9eee36",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung",
+      "Fortbildung"
+    ],
+    "reason": "Die Frage, welche Behandlungskosten private Krankenversicherungen übernehmen, ist für Physiotherapeu",
+    "createdAt": "2026-12-20T09:47:24.865Z"
+  },
+  {
+    "titleHash": "fecabe232b685f4963d709ac38096821",
+    "score": 8,
+    "topics": [
+      "Manuelle Therapie",
+      "Berufsausbildung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Das Urteil des Bundessozialgerichts bezüglich der Zulassungserweiterung für Manuelle Therapie hat di",
+    "createdAt": "2026-12-20T09:47:24.865Z"
+  },
+  {
+    "titleHash": "3fde7337837e037bf526e34cae07802d",
+    "score": 8,
+    "topics": [
+      "Manuelle Therapie",
+      "Fortbildung",
+      "Leitlinie"
+    ],
+    "reason": "Das Oberlandesgericht Frankfurt am Main erlaubt die CranioSacrale Therapie auf Verordnung. Dies ist ",
+    "createdAt": "2026-12-20T09:47:24.865Z"
   }
 ]
