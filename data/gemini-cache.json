@@ -1,42 +1,5 @@
 [
   {
-    "titleHash": "2f4b254ffac00c01329128473b642fef",
-    "score": 0,
-    "topics": [
-      "Fortbildung"
-    ],
-    "reason": "Die Umfrage zum Einsatz von Generativer KI in der Physiotherapie ist für die Praxis nicht relevant, ",
-    "createdAt": "2026-11-20T17:35:15.031Z"
-  },
-  {
-    "titleHash": "4170a142a6b0dcbb045ce447f482de0f",
-    "score": 0,
-    "topics": [
-      "Veranstaltung"
-    ],
-    "reason": "Die Ankündigung einer neuen Episode des VPT-Podcasts „Haltung, bitte!“ ist nicht relevant, da sie le",
-    "createdAt": "2026-11-20T17:35:15.031Z"
-  },
-  {
-    "titleHash": "a6c03896d90beed2fdbcd46ed529a8cd",
-    "score": 4,
-    "topics": [
-      "Heilmittelversorgung"
-    ],
-    "reason": "Die Meldung über die Physiotherapie in der Gesundheitsregion KölnBonn e.V. ist nur mittelbar relevan",
-    "createdAt": "2026-11-20T17:35:15.031Z"
-  },
-  {
-    "titleHash": "feb4991148d9ea6061bc46f11fcd0f1e",
-    "score": 7,
-    "topics": [
-      "Studie",
-      "Leitlinie"
-    ],
-    "reason": "Die Forderung nach weniger, aber besserer Forschung in der Physiotherapie ist klar relevant, da sie ",
-    "createdAt": "2026-11-20T17:35:15.031Z"
-  },
-  {
     "titleHash": "68f5237f25fc839b9f88c1ba3c3b0cc8",
     "score": 4,
     "topics": [
@@ -2399,5 +2362,37 @@
     ],
     "reason": "Das Oberlandesgericht Frankfurt am Main erlaubt die CranioSacrale Therapie auf Verordnung. Dies ist ",
     "createdAt": "2026-12-20T09:47:24.865Z"
+  },
+  {
+    "titleHash": "0e4f87ff3aeff54477b4a6a81997c185",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Der Titel deutet auf eine Reform des langfristigen Heilmittelbedarfs und des besonderen Verordnungsb",
+    "createdAt": "2026-12-20T19:40:32.422Z"
+  },
+  {
+    "titleHash": "dc5ec8a4dd1c1076690e6b3212157ca7",
+    "score": 4,
+    "topics": [
+      "Wirbelsäule",
+      "Schulter",
+      "Knie"
+    ],
+    "reason": "Der Titel bezieht sich auf die Orthopädie und deren Entwicklung. Obwohl Physiotherapie eng mit der O",
+    "createdAt": "2026-12-20T19:40:32.422Z"
+  },
+  {
+    "titleHash": "b3200858bd1837762916595f4824f515",
+    "score": 7,
+    "topics": [
+      "Leitlinie",
+      "Systematic Review",
+      "Berufsverband"
+    ],
+    "reason": "Die Meldung thematisiert die mögliche Nicht-Weiterfinanzierung der Cochrane Deutschland Stiftung und",
+    "createdAt": "2026-12-20T19:40:32.422Z"
   }
 ]
