@@ -2394,5 +2394,94 @@
     ],
     "reason": "Die Meldung thematisiert die mögliche Nicht-Weiterfinanzierung der Cochrane Deutschland Stiftung und",
     "createdAt": "2026-12-20T19:40:32.422Z"
+  },
+  {
+    "titleHash": "4a728934bdacec79b20795af421a25eb",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Der IFK diskutiert das Physiotherapieberufereformgesetz und dessen Auswirkungen auf die eigenverantw",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "0406aa32d681e1efa2b649135085db43",
+    "score": 2,
+    "topics": [
+      "Heilmittelversorgung",
+      "Reha"
+    ],
+    "reason": "Die Meldung über die Heilmittelausgaben der AOK für Langzeittherapien ist eine allgemeine statistisc",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "6a5556f27333a93730482850c71c6ae4",
+    "score": 2,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung"
+    ],
+    "reason": "Der WIdO-Heilmittelbericht 2026 ist eine statistische Erhebung, die keine unmittelbaren Änderungen f",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "feb4991148d9ea6061bc46f11fcd0f1e",
+    "score": 7,
+    "topics": [
+      "Studie",
+      "Fortbildung"
+    ],
+    "reason": "Die Forderung nach besserer Forschung in der Physiotherapie ist relevant, da sie potenziell zu neuen",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "a50980e895281b5591daf4852188369a",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
+    ],
+    "reason": "Die verstärkte Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die Abrechnungspraxis u",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "ec38748e77ad61d69df461cbaca39487",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Praxisgründung"
+    ],
+    "reason": "Die Absicherung bei Terminausfall und Behandlungspflicht betrifft die organisatorischen und rechtlic",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "a42c10241dd77b97900f3b532aa3a12f",
+    "score": 4,
+    "topics": [
+      "Manuelle Therapie"
+    ],
+    "reason": "Ein Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie hat nur dann einen Bezug zur Physiother",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "ffe8c51c640a2cff09c928ed14cc2ec8",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Kassenzulassung für Fachfremde in der Physiotherapie ist eine wichtige berufspolitische und rech",
+    "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "54ba201b82c44cf2ccb09612767ea249",
+    "score": 7,
+    "topics": [
+      "Manuelle Therapie",
+      "Praxisgründung"
+    ],
+    "reason": "Die Übertragbarkeit einer Abmahnung wegen Osteopathie auf die Physiotherapie ist relevant, da sie di",
+    "createdAt": "2026-12-21T11:17:17.903Z"
   }
 ]

@@ -1,101 +1,114 @@
 [
   {
-    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
+    "id": "14e8e1e2953192e65fb6049bee3059b6a0d8359f8314ae5656d004f3b0be24cd",
+    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
+    "title": "Physiotherapieberufereformgesetz – echte Reform oder verpasste Chance? Der IFK zur eigenverantwortlichen Durchführung heilkundlicher Maßnahmen",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-20T19:40:22.287Z",
-    "fetchedAt": "2026-12-20T19:40:22.291Z",
-    "relevanceScore": 8,
+    "url": "https://www.ifk.de/artikel/physiotherapieberufereformgesetz-echte-reform-oder-verpasste-chance-der-ifk-zur",
+    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Paragraph_shutterstock_2302384937_IM_0.jpg?itok=Sp-jz_BW",
+    "publishedAt": "2026-12-21T12:00:00.000Z",
+    "fetchedAt": "2026-12-21T11:17:03.624Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt die CranioSacrale Therapie auf Verordnung. Dies ist ",
+    "relevanceReason": "ai: Der IFK diskutiert das Physiotherapieberufereformgesetz und dessen Auswirkungen auf die eigenverantw",
     "isTopNews": false,
     "topics": [
-      "Manuelle Therapie",
-      "Fortbildung",
-      "Leitlinie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-20T19:40:22.286Z",
-    "fetchedAt": "2026-12-20T19:40:22.291Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Urteil des Bundessozialgerichts bezüglich der Zulassungserweiterung für Manuelle Therapie hat di",
-    "isTopNews": false,
-    "topics": [
-      "Manuelle Therapie",
-      "Berufsausbildung",
+      "Berufsverband",
       "Heilmittelversorgung"
     ],
     "lang": "de"
   },
   {
-    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
+    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
+    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2026-12-20T19:40:22.285Z",
-    "fetchedAt": "2026-12-20T19:40:22.291Z",
+    "publishedAt": "2026-12-21T11:17:06.790Z",
+    "fetchedAt": "2026-12-21T11:17:06.790Z",
     "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Frage, welche Behandlungskosten private Krankenversicherungen übernehmen, ist für Physiotherapeu",
+    "relevanceReason": "ai: Die Übertragbarkeit einer Abmahnung wegen Osteopathie auf die Physiotherapie ist relevant, da sie di",
     "isTopNews": false,
     "topics": [
-      "GKV-Vergütung",
-      "Heilmittelversorgung",
-      "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-20T19:40:22.284Z",
-    "fetchedAt": "2026-12-20T19:40:22.291Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der Artikel thematisiert die Nutzung nicht zugelassener Geräte in der Physiotherapie. Dies ist relev",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Fortbildung",
+      "Manuelle Therapie",
       "Praxisgründung"
     ],
     "lang": "de"
   },
   {
-    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
     "imageUrl": null,
-    "publishedAt": "2026-12-20T19:40:22.280Z",
-    "fetchedAt": "2026-12-20T19:40:22.291Z",
-    "relevanceScore": 9,
+    "publishedAt": "2026-12-21T11:17:06.788Z",
+    "fetchedAt": "2026-12-21T11:17:06.790Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der Artikel von RA Benjamin Alt informiert über den Bundesrahmenvertrag für Physiotherapie im Jahr 2",
+    "relevanceReason": "ai: Die Kassenzulassung für Fachfremde in der Physiotherapie ist eine wichtige berufspolitische und rech",
+    "isTopNews": false,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-21T11:17:06.783Z",
+    "fetchedAt": "2026-12-21T11:17:06.790Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Absicherung bei Terminausfall und Behandlungspflicht betrifft die organisatorischen und rechtlic",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "Blankoverordnung",
-      "GKV-Vergütung"
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-21T11:17:06.783Z",
+    "fetchedAt": "2026-12-21T11:17:06.790Z",
+    "relevanceScore": 4,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Ein Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie hat nur dann einen Bezug zur Physiother",
+    "isTopNews": false,
+    "topics": [
+      "Manuelle Therapie"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-21T11:17:06.780Z",
+    "fetchedAt": "2026-12-21T11:17:06.790Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die verstärkte Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die Abrechnungspraxis u",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
     ],
     "lang": "de"
   },
@@ -1234,7 +1247,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:kg-zns | src:+3",
-    "isTopNews": true,
+    "isTopNews": false,
     "topics": [],
     "lang": "de"
   },
@@ -1397,7 +1410,7 @@
     "relevanceScore": 9,
     "relevanceMethod": "ai",
     "relevanceReason": "ai: Die Vergütung für Physiotherapie steigt um 2,83 Prozent. Dies hat direkte Auswirkungen auf die Einna",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [
       "GKV-Vergütung",
       "Heilmittelversorgung"
