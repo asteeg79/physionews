@@ -1,47 +1,5 @@
 [
   {
-    "titleHash": "68f5237f25fc839b9f88c1ba3c3b0cc8",
-    "score": 4,
-    "topics": [
-      "Lymphdrainage",
-      "Fortbildung"
-    ],
-    "reason": "Der Titel suggeriert einen Austausch über die Weiterentwicklung der Lymphologie. Ohne weitere Detail",
-    "createdAt": "2026-11-21T11:51:43.278Z"
-  },
-  {
-    "titleHash": "71e7234253f242b1148a80d2a72d116c",
-    "score": 4,
-    "topics": [
-      "Wirbelsäule",
-      "Arthrose"
-    ],
-    "reason": "Der Titel ist zu unspezifisch. 'Wenn es nachts knirscht und reibt' könnte sich auf Gelenkbeschwerden",
-    "createdAt": "2026-11-21T11:51:43.278Z"
-  },
-  {
-    "titleHash": "ca9faa33fa592434fd015a5ef9a8c2ba",
-    "score": 6,
-    "topics": [
-      "Bewegungstherapie",
-      "Reha",
-      "Studie"
-    ],
-    "reason": "Die Meldung beschreibt eine Pilotstudie zu apparativ unterstütztem Bewegungstraining in der Frühreha",
-    "createdAt": "2026-11-21T18:20:32.950Z"
-  },
-  {
-    "titleHash": "865f2338a4efb4f9fe4f52b0eb6da5f2",
-    "score": 7,
-    "topics": [
-      "Neurologie",
-      "Bewegungstherapie",
-      "Studie"
-    ],
-    "reason": "Die Meldung befasst sich mit der Wirksamkeit von Bewegungstherapie bei peripherer Fazialisparese. Di",
-    "createdAt": "2026-11-21T18:20:32.950Z"
-  },
-  {
     "titleHash": "0c91bcf289c796548944c9eda9f08a96",
     "score": 0,
     "topics": [],
@@ -2483,5 +2441,82 @@
     ],
     "reason": "Die Übertragbarkeit einer Abmahnung wegen Osteopathie auf die Physiotherapie ist relevant, da sie di",
     "createdAt": "2026-12-21T11:17:17.903Z"
+  },
+  {
+    "titleHash": "ac1b8046cfb20503165e81fd1b82bf07",
+    "score": 7,
+    "topics": [
+      "Studie",
+      "Bewegungstherapie",
+      "Fortbildung"
+    ],
+    "reason": "Physio Deutschland sucht Praxen für die PrioPEG-Studie zur Weiterentwicklung der Gruppentherapie. Di",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "1c323c40ac27106f98f2853a89959903",
+    "score": 8,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung",
+      "Berufsverband"
+    ],
+    "reason": "Der Heilmittel-Report 2026 fordert politische Entscheidungen für Therapieberufe und kritisiert Koste",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "2027a728a1ad5da22af5fe571cc0ee6f",
+    "score": 4,
+    "topics": [
+      "Berufsverband",
+      "Veranstaltung"
+    ],
+    "reason": "Physio Deutschland nimmt am Austausch auf europäischer Ebene in Brüssel teil. Dies ist eine allgemei",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "63a1fa31293dcfb3f7d54d160858654c",
+    "score": 4,
+    "topics": [
+      "Heilmittelversorgung"
+    ],
+    "reason": "Stellungnahme des SHV zum Gesetz für Daten und digitale Innovation im Gesundheitswesen. Der Bezug zu",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "0a70d84326dfeeda75f7df9d0bc93529",
+    "score": 8,
+    "topics": [
+      "Berufsausbildung",
+      "Berufsverband"
+    ],
+    "reason": "Der Entwurf für ein neues Berufsgesetz wird als wichtiger Schritt mit Lücken bewertet. Dies betrifft",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "b837c005eebf7acb8944184ca9830c6a",
+    "score": 4,
+    "topics": [
+      "Systematic Review",
+      "Cochrane-Review"
+    ],
+    "reason": "Cochrane-Methodenforschende werden als meistzitierte Forschende genannt. Dies bezieht sich auf die M",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "d2a92bb738bac024b5ce40e683c947a8",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel 'Bereit für den großen Wurf' ist zu allgemein und lässt keinen direkten Bezug zur physioth",
+    "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "84c13c64d9f247cec4a906656f7253c8",
+    "score": 0,
+    "topics": [
+      "Veranstaltung"
+    ],
+    "reason": "Weihnachtsgrüße vom DGSP-Präsidenten sind eine reine Verbandsmeldung ohne Bezug zur physiotherapeuti",
+    "createdAt": "2026-12-21T19:06:24.328Z"
   }
 ]
