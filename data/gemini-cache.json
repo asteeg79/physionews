@@ -2518,5 +2518,27 @@
     ],
     "reason": "Weihnachtsgrüße vom DGSP-Präsidenten sind eine reine Verbandsmeldung ohne Bezug zur physiotherapeuti",
     "createdAt": "2026-12-21T19:06:24.328Z"
+  },
+  {
+    "titleHash": "ca9faa33fa592434fd015a5ef9a8c2ba",
+    "score": 7,
+    "topics": [
+      "Bewegungstherapie",
+      "Reha",
+      "Studie"
+    ],
+    "reason": "Die Pilotstudie untersucht die Wirksamkeit von apparativ unterstütztem Bewegungstraining in der Früh",
+    "createdAt": "2026-12-21T19:06:53.442Z"
+  },
+  {
+    "titleHash": "865f2338a4efb4f9fe4f52b0eb6da5f2",
+    "score": 7,
+    "topics": [
+      "Bewegungstherapie",
+      "Neurologie",
+      "Studie"
+    ],
+    "reason": "Die Studie zur Wirksamkeit von Bewegungstherapie bei Fazialisparese ist relevant, da sie das fachlic",
+    "createdAt": "2026-12-21T19:06:53.442Z"
   }
 ]
