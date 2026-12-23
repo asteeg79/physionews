@@ -1,5 +1,105 @@
 [
   {
+    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-23T18:18:34.702Z",
+    "fetchedAt": "2026-12-23T18:18:34.707Z",
+    "relevanceScore": 8,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt die CranioSacrale Therapie auf Verordnung. Dies ist ",
+    "isTopNews": false,
+    "topics": [
+      "Manuelle Therapie",
+      "Fortbildung",
+      "Leitlinie"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-23T18:18:34.701Z",
+    "fetchedAt": "2026-12-23T18:18:34.707Z",
+    "relevanceScore": 8,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Das Urteil des Bundessozialgerichts bezüglich der Zulassungserweiterung für Manuelle Therapie hat di",
+    "isTopNews": false,
+    "topics": [
+      "Manuelle Therapie",
+      "Berufsausbildung",
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-23T18:18:34.699Z",
+    "fetchedAt": "2026-12-23T18:18:34.707Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Frage, welche Behandlungskosten private Krankenversicherungen übernehmen, ist für Physiotherapeu",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung",
+      "Fortbildung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-23T18:18:34.697Z",
+    "fetchedAt": "2026-12-23T18:18:34.707Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Der Artikel thematisiert die Nutzung nicht zugelassener Geräte in der Physiotherapie. Dies ist relev",
+    "isTopNews": false,
+    "topics": [
+      "Berufsverband",
+      "Fortbildung",
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "imageUrl": null,
+    "publishedAt": "2026-12-23T18:18:34.687Z",
+    "fetchedAt": "2026-12-23T18:18:34.707Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Der Artikel von RA Benjamin Alt informiert über den Bundesrahmenvertrag für Physiotherapie im Jahr 2",
+    "isTopNews": false,
+    "topics": [
+      "Heilmittelversorgung",
+      "Blankoverordnung",
+      "GKV-Vergütung"
+    ],
+    "lang": "de"
+  },
+  {
     "id": "57b2256ab14419154f5e7c4c83cc553c0c0efe54da6406bfc018dbeb9cf20bb3",
     "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
     "title": "Treffpunkt Wissenschaft: Sarkopenie – mehr als Muskelschwund: Was kann Physiotherapie bewirken?",
@@ -19,96 +119,21 @@
     "lang": "de"
   },
   {
-    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
+    "id": "c1a3b78976d6068dec71ca534d23641cb4c5b59677b0b4ecf5ec3c622da31136",
+    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
+    "title": "Fehlerhafte Heilmittelreporte: Korrekturen erreichen die Öffentlichkeit zu selten",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-23T11:00:18.078Z",
-    "fetchedAt": "2026-12-23T11:00:18.079Z",
+    "url": "https://www.ifk.de/artikel/fehlerhafte-heilmittelreporte-korrekturen-erreichen-die-oeffentlichkeit-zu-selten",
+    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Krankenversicherung_shutterstock_2683805073_IM.jpg?itok=neTCNEK2",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "fetchedAt": "2026-12-23T18:18:31.093Z",
     "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Übertragbarkeit einer Abmahnung wegen Osteopathie auf die Physiotherapie ist relevant, da sie di",
-    "isTopNews": false,
-    "topics": [
-      "Manuelle Therapie",
-      "Praxisgründung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-23T11:00:18.076Z",
-    "fetchedAt": "2026-12-23T11:00:18.079Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Kassenzulassung für Fachfremde in der Physiotherapie ist eine wichtige berufspolitische und rech",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-23T11:00:18.068Z",
-    "fetchedAt": "2026-12-23T11:00:18.079Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Ein Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie hat nur dann einen Bezug zur Physiother",
-    "isTopNews": false,
-    "topics": [
-      "Manuelle Therapie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-23T11:00:18.067Z",
-    "fetchedAt": "2026-12-23T11:00:18.079Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Absicherung bei Terminausfall und Behandlungspflicht betrifft die organisatorischen und rechtlic",
+    "relevanceReason": "ai: Der IFK weist auf ein Problem bei der Korrektur von Heilmittelreporten hin, was die Transparenz und ",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "Praxisgründung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-23T11:00:18.064Z",
-    "fetchedAt": "2026-12-23T11:00:18.079Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die verstärkte Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die Abrechnungspraxis u",
-    "isTopNews": false,
-    "topics": [
-      "GKV-Vergütung",
-      "Praxisgründung"
+      "Berufsverband"
     ],
     "lang": "de"
   },
@@ -162,7 +187,7 @@
     "relevanceScore": 8,
     "relevanceMethod": "ai",
     "relevanceReason": "ai: Der Entwurf für ein neues Berufsgesetz wird als wichtiger Schritt mit Lücken bewertet. Dies betrifft",
-    "isTopNews": true,
+    "isTopNews": false,
     "topics": [
       "Berufsausbildung",
       "Berufsverband"
@@ -333,6 +358,26 @@
     "lang": "de"
   },
   {
+    "id": "4f33dc0795f1730e0878a07ce468f0c22f32b1a4140a770b21276b1cd85a4825",
+    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
+    "title": "Leitlinien im Niveau angehoben",
+    "summary": "Aus der S1-Leitlinie ist eine S2k-Leitlinie geworden",
+    "url": "https://physio.de/community/news/leitlinien-im-niveau-angehoben/99/12083/1",
+    "imageUrl": null,
+    "publishedAt": "2026-12-16T18:18:33.385Z",
+    "fetchedAt": "2026-12-23T18:18:33.394Z",
+    "relevanceScore": 9,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Anhebung von Leitlinien im Niveau ist eine direkte Änderung des fachlichen Wissens und der Behan",
+    "isTopNews": false,
+    "topics": [
+      "Leitlinie",
+      "S3-Leitlinie",
+      "S2k-Leitlinie"
+    ],
+    "lang": "de"
+  },
+  {
     "id": "a0bc3c3eeb58e00dff3cfec5a6c5044b33e0e2894fcf24363b9a9698ddb7fd2a",
     "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
     "title": "Die FinanzKommission Gesundheit will die Blankoverordnung aussetzen",
@@ -387,25 +432,6 @@
       "Blankoverordnung",
       "Heilmittelversorgung",
       "GKV-Vergütung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "380e28a031738d917fad3e2c385449038364f0b3dd2556c48f247237906680c9",
-    "sourceId": "e5b1501e-a27c-44c2-bd62-82f55e8a35b5",
-    "title": "Die Schere geht weiter auseinander",
-    "summary": "Interessante Zahlen und Fakten zur Finanzentwicklung der GKV – vor allem auch in Hinblick auf Heilmittel und Blankoverordnung",
-    "url": "https://physio.de/community/news/die-schere-geht-weiter-auseinander/99/12105/1",
-    "imageUrl": null,
-    "publishedAt": "2026-12-16T11:00:17.064Z",
-    "fetchedAt": "2026-12-23T11:00:17.072Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Aussage 'Die Schere geht weiter auseinander' deutet auf eine mögliche Veränderung der Vergütung ",
-    "isTopNews": false,
-    "topics": [
-      "GKV-Vergütung",
-      "Heilmittelversorgung"
     ],
     "lang": "de"
   },
@@ -1225,7 +1251,7 @@
     "relevanceScore": 10,
     "relevanceMethod": "keyword",
     "relevanceReason": "keyword (gray): +strong:physiotherap | src:+3",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [],
     "lang": "de"
   },
@@ -1511,25 +1537,6 @@
       "GKV-Vergütung",
       "Heilmittelversorgung",
       "Berufsverband"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "a9fafb7f2a2e04d97fc55dd1c80959f1a9e9881a3f61054a60e7b08041c96cd5",
-    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
-    "title": "Treffpunkt Führungskräfte: Digitalisierung in der Physiotherapie – Neue Regeln, neue Chancen: Was jetzt kommt – und wie ihr eure Praxis vorbereitet",
-    "summary": null,
-    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/tpf-dezember.html",
-    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/e/3/csm_261124_-_TPF_3606da0185.png",
-    "publishedAt": "2026-11-23T12:00:00.000Z",
-    "fetchedAt": "2026-11-23T13:45:33.983Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Digitalisierung in der Physiotherapie birgt neue Regeln und Chancen, die sich direkt auf die Vor",
-    "isTopNews": false,
-    "topics": [
-      "Heilmittelversorgung",
-      "Fortbildung"
     ],
     "lang": "de"
   },

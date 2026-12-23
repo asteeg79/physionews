@@ -1,66 +1,5 @@
 [
   {
-    "titleHash": "bc0394c69b4c16f2430b19ed1ae4c9e7",
-    "score": 7,
-    "topics": [
-      "Heilmittelversorgung",
-      "Fortbildung"
-    ],
-    "reason": "Die Digitalisierung in der Physiotherapie birgt neue Regeln und Chancen, die sich direkt auf die Vor",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
-    "titleHash": "64fd8277deb1bc409b7f157adbd01ad2",
-    "score": 0,
-    "topics": [
-      "Wirbelsäule",
-      "Fortbildung"
-    ],
-    "reason": "Ein Podcast über Haltung ist für Physiotherapeuten nicht unmittelbar relevant, da er keine konkreten",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
-    "titleHash": "253f6d89a06d2dfbda497ea45479c77b",
-    "score": 5,
-    "topics": [
-      "Geriatrie",
-      "Sturzprävention",
-      "Bewegungstherapie"
-    ],
-    "reason": "Die Meldung thematisiert Sturzprävention bei älteren Menschen, was ein relevantes Thema für die Phys",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
-    "titleHash": "b73ef5802a390b829b9d3f918a6154f1",
-    "score": 0,
-    "topics": [
-      "Sportphysiotherapie",
-      "Veranstaltung"
-    ],
-    "reason": "Ein Rückblick auf einen Kongress für Sportmedizin ist nicht unmittelbar relevant für die tägliche Pr",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
-    "titleHash": "fc01377c6a198f8fd0867e9f7951a735",
-    "score": 4,
-    "topics": [
-      "Wirbelsäule",
-      "Bewegungstherapie",
-      "Reha"
-    ],
-    "reason": "Der Begriff 'Instabiles Powerhouse' könnte sich auf Rumpfstabilität beziehen, was ein Thema in der P",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
-    "titleHash": "eb90f4e616162d6ad146ac14e489f924",
-    "score": 0,
-    "topics": [
-      "Studie"
-    ],
-    "reason": "Eine Datenbank zu Krebs­erkrankungen hat keinen direkten Bezug zur Arbeit, Abrechnung, Ausbildung od",
-    "createdAt": "2026-11-23T13:45:41.769Z"
-  },
-  {
     "titleHash": "fae6c20712d66c257a0b262029b382b6",
     "score": 9,
     "topics": [
@@ -2578,5 +2517,15 @@
     "topics": [],
     "reason": "Die Meldung ist nicht relevant für Physiotherapeut:innen in der Praxis. Das Thema Feuerwerk hat kein",
     "createdAt": "2026-12-23T11:00:19.989Z"
+  },
+  {
+    "titleHash": "5197c6fc728c63b1097d9428629abc7a",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "Berufsverband"
+    ],
+    "reason": "Der IFK weist auf ein Problem bei der Korrektur von Heilmittelreporten hin, was die Transparenz und ",
+    "createdAt": "2026-12-23T18:18:43.574Z"
   }
 ]
