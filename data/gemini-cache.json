@@ -1,39 +1,5 @@
 [
   {
-    "titleHash": "0c91bcf289c796548944c9eda9f08a96",
-    "score": 0,
-    "topics": [],
-    "reason": "Die Meldung bezieht sich auf eine allgemeine Wetterlage und hat keinen direkten Bezug zur physiother",
-    "createdAt": "2026-11-22T20:30:08.855Z"
-  },
-  {
-    "titleHash": "7b45a379ae8910f289a152840925eaec",
-    "score": 4,
-    "topics": [
-      "Bewegungstherapie"
-    ],
-    "reason": "Die Meldung thematisiert Diabetes, was indirekt mit Physiotherapie zu tun hat (Bewegungstherapie bei",
-    "createdAt": "2026-11-22T20:30:08.855Z"
-  },
-  {
-    "titleHash": "d99f22aa5c2e658a5d3f55c4252c1e39",
-    "score": 0,
-    "topics": [
-      "Veranstaltung"
-    ],
-    "reason": "Die Meldung ist eine Ankündigung einer Zeitschrift und keine inhaltliche Information, die die physio",
-    "createdAt": "2026-11-22T20:30:08.855Z"
-  },
-  {
-    "titleHash": "ef13482b4f43c1ddf527b0a5988c17a6",
-    "score": 4,
-    "topics": [
-      "Bewegungstherapie"
-    ],
-    "reason": "Die Meldung erwähnt ein Therapiegerät, das die Effizienz steigern soll. Ohne weitere Details zur kon",
-    "createdAt": "2026-11-22T20:30:08.855Z"
-  },
-  {
     "titleHash": "bc0394c69b4c16f2430b19ed1ae4c9e7",
     "score": 7,
     "topics": [
@@ -2595,5 +2561,22 @@
     "topics": [],
     "reason": "Nachhaltigkeit im Gesundheitswesen ist ein breites Thema. Ohne einen direkten und konkreten Bezug zu",
     "createdAt": "2026-12-22T18:24:14.357Z"
+  },
+  {
+    "titleHash": "4f44d5d47def1708550d3c0e86cc13fd",
+    "score": 7,
+    "topics": [
+      "Bewegungstherapie",
+      "Studie"
+    ],
+    "reason": "Die Meldung ist relevant, da sie sich mit Sarkopenie beschäftigt, einer Erkrankung, die direkte Ausw",
+    "createdAt": "2026-12-23T11:00:19.989Z"
+  },
+  {
+    "titleHash": "2f0243aa82694d4427d5ebf4e6f8ceb3",
+    "score": 0,
+    "topics": [],
+    "reason": "Die Meldung ist nicht relevant für Physiotherapeut:innen in der Praxis. Das Thema Feuerwerk hat kein",
+    "createdAt": "2026-12-23T11:00:19.989Z"
   }
 ]
