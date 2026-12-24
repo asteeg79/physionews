@@ -2527,5 +2527,15 @@
     ],
     "reason": "Der IFK weist auf ein Problem bei der Korrektur von Heilmittelreporten hin, was die Transparenz und ",
     "createdAt": "2026-12-23T18:18:43.574Z"
+  },
+  {
+    "titleHash": "253f6d89a06d2dfbda497ea45479c77b",
+    "score": 4,
+    "topics": [
+      "Geriatrie",
+      "Sturzprävention"
+    ],
+    "reason": "Die Meldung thematisiert Sturzprävention bei älteren Menschen, was für Physiotherapeut:innen relevan",
+    "createdAt": "2026-12-24T11:00:07.250Z"
   }
 ]
