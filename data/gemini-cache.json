@@ -2470,5 +2470,46 @@
     ],
     "reason": "Die Meldung thematisiert Sturzprävention bei älteren Menschen, was für Physiotherapeut:innen relevan",
     "createdAt": "2026-12-24T11:00:07.250Z"
+  },
+  {
+    "titleHash": "6df4b5a7d04f211a504ceed950e863a0",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Berufsausbildung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Das Physiotherapieberufereformgesetz ist eine wichtige Reform, die entscheidende Lücken aufweist. De",
+    "createdAt": "2026-12-25T11:11:14.348Z"
+  },
+  {
+    "titleHash": "fae6c20712d66c257a0b262029b382b6",
+    "score": 9,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Vergütung für Physiotherapie steigt um 2,83 Prozent. Dies hat direkte Auswirkungen auf die Abrec",
+    "createdAt": "2026-12-25T11:11:14.348Z"
+  },
+  {
+    "titleHash": "8e0391eb1e9645f792d1b60a3c8116bb",
+    "score": 7,
+    "topics": [
+      "GKV-Vergütung",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Die Vergütung für Physiotherapie steigt 2027 um 2,83 Prozent. Dies ist eine relevante Information fü",
+    "createdAt": "2026-12-25T11:11:14.348Z"
+  },
+  {
+    "titleHash": "22b414119428cb9930f115e54f47263f",
+    "score": 4,
+    "topics": [
+      "Studie",
+      "Fortbildung"
+    ],
+    "reason": "Die deutsche Übersetzung, interkulturelle Anpassung und psychometrische Prüfung der Dutch Blended Ph",
+    "createdAt": "2026-12-25T11:11:14.348Z"
   }
 ]
