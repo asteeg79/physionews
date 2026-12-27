@@ -2439,5 +2439,26 @@
     ],
     "reason": "Die deutsche Übersetzung, interkulturelle Anpassung und psychometrische Prüfung der Dutch Blended Ph",
     "createdAt": "2026-12-25T11:11:14.348Z"
+  },
+  {
+    "titleHash": "12bf57b5d6a62daf9214d78e1d3660b8",
+    "score": 7,
+    "topics": [
+      "Heilmittelversorgung",
+      "GKV-Vergütung",
+      "Berufsverband"
+    ],
+    "reason": "Die Meldung ist relevant, da sie sich mit der Installation der Telematikinfrastruktur (TI) und der K",
+    "createdAt": "2026-12-27T17:33:21.502Z"
+  },
+  {
+    "titleHash": "e8c937130b0140f735f8a23ee74bc4a6",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Bewegungstherapie"
+    ],
+    "reason": "Die Meldung ist nicht relevant. 'Treffpunkt Wissenschaft' und 'Menschen in Bewegung bringen' sind al",
+    "createdAt": "2026-12-27T17:33:21.502Z"
   }
 ]
