@@ -1,139 +1,5 @@
 [
   {
-    "titleHash": "cfa835a57d21a0c1c9d73ddef7ba37d4",
-    "score": 7,
-    "topics": [
-      "Direktzugang",
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der SHV fordert einen echten Direktzugang und Bürokratieabbau, was direkte Auswirkungen auf die Arbe",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "565c2a66f09152284465539ee21eba81",
-    "score": 0,
-    "topics": [
-      "Bewegungstherapie"
-    ],
-    "reason": "Der Titel 'Bewegung braucht Begegnung' ist zu allgemein und lässt keinen direkten Bezug zur praktisc",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "90aa009f2b4a0130d9a55540a7fe68c3",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Große Erwartungen, kleiner Sprung' ist metaphorisch und bietet keinen konkreten Bezug zur",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "ff66a5ff89679839158e5dd9960b2da8",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Der Knackpunkt liegt im Kopf' ist zu unspezifisch und lässt keinen direkten Bezug zur phy",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "e457dc647c871e6d3442f69d9b4ad908",
-    "score": 7,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
-    "reason": "Die Forderung nach mehr Therapiezeit und weniger Bürokratie adressiert direkt die Arbeitsbedingungen",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "d7aa6a234bc590eb78bfa54e42c5dae8",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Physiotherapie neu gedacht' ist zu vage und gibt keinen Hinweis darauf, ob sich konkrete ",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "c22f99773c2a9f83cd80ae5327e74052",
-    "score": 4,
-    "topics": [
-      "Rückenschmerz"
-    ],
-    "reason": "Der Titel 'Den Schmerz im Nacken' könnte relevant sein, wenn er spezifische physiotherapeutische Beh",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "d053d7a00431a57054d1ba62ae56517c",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Sauerstoff für unterwegs' deutet auf medizinische Geräte oder Hilfsmittel hin, ohne direk",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "dfd8826e6ac57242df095e303107bf15",
-    "score": 0,
-    "topics": [
-      "Atemtherapie"
-    ],
-    "reason": "Der Titel 'Keine Luft oder keine Lust?' ist zu allgemein und lässt keinen direkten Bezug zur physiot",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "38c408704528e0e3a8689e758d88f409",
-    "score": 0,
-    "topics": [
-      "Fortbildung"
-    ],
-    "reason": "Der Titel 'Bandprobe - pt Zeitschrift für Physiotherapeuten' ist eine Ankündigung einer Zeitschrift ",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "fd581335b4302c19b26f0c7c40de920f",
-    "score": 4,
-    "topics": [
-      "Sportphysiotherapie",
-      "Reha",
-      "Studie"
-    ],
-    "reason": "HIIT bei Prostatakrebs könnte für Physiotherapeut:innen im Bereich Sportphysiotherapie oder Reha rel",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "330ef9f0a274ff56450b1e4737ef6d60",
-    "score": 4,
-    "topics": [
-      "Sportphysiotherapie",
-      "Reha"
-    ],
-    "reason": "Die Frage nach der Wirkung von Kreatin könnte für Physiotherapeut:innen im Bereich Sportphysiotherap",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "1bce5e4361193f8861703c518d5dc815",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Wenn zwei Wege zum Ziel führen' ist zu allgemein und lässt keinen direkten Bezug zur phys",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "b1a7c9e9207f0303618a3432b9fe403a",
-    "score": 7,
-    "topics": [
-      "Fortbildung",
-      "Berufsverband"
-    ],
-    "reason": "Die Betonung von 'Weiterbildung statt Weiter-so' deutet auf notwendige Anpassungen in der Fortbildun",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
-    "titleHash": "6b16bd1692941c5748c44f040d70a2d0",
-    "score": 9,
-    "topics": [
-      "Cochrane-Review",
-      "Studie",
-      "Leitlinie"
-    ],
-    "reason": "Ein Cochrane-Ticker mit der Jahreszahl 2026 deutet auf die Veröffentlichung neuer oder aktualisierte",
-    "createdAt": "2026-11-28T12:29:25.322Z"
-  },
-  {
     "titleHash": "edd71cbf04c78be4deb1154bed38f3e0",
     "score": 0,
     "topics": [
@@ -2460,5 +2326,15 @@
     ],
     "reason": "Die Meldung ist nicht relevant. 'Treffpunkt Wissenschaft' und 'Menschen in Bewegung bringen' sind al",
     "createdAt": "2026-12-27T17:33:21.502Z"
+  },
+  {
+    "titleHash": "52bc441da97b5a04839d86b99c4b1350",
+    "score": 7,
+    "topics": [
+      "Sportphysiotherapie",
+      "Fortbildung"
+    ],
+    "reason": "Die Meldung deutet auf eine Weiterentwicklung des fachlichen Profils der Sportphysiotherapie hin, wa",
+    "createdAt": "2026-12-28T12:35:43.310Z"
   }
 ]
