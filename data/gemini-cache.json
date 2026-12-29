@@ -1,15 +1,5 @@
 [
   {
-    "titleHash": "edd71cbf04c78be4deb1154bed38f3e0",
-    "score": 0,
-    "topics": [
-      "Veranstaltung",
-      "Berufsverband"
-    ],
-    "reason": "Keine Änderung für die physiotherapeutische Praxis erkennbar. Ankündigung einer internen Verbandsver",
-    "createdAt": "2026-11-29T12:43:56.677Z"
-  },
-  {
     "titleHash": "a15064d40850b827222159210d8807ff",
     "score": 7,
     "topics": [
@@ -2347,5 +2337,12 @@
     ],
     "reason": "Die neue S3-Leitlinie zum Lymphödem bietet spezifische Inhalte, die direkt für die tägliche Arbeit v",
     "createdAt": "2026-12-29T11:47:05.336Z"
+  },
+  {
+    "titleHash": "8a8e1bce32244ae173afab6e5d94ebf7",
+    "score": 0,
+    "topics": [],
+    "reason": "Kein direkter Bezug zur physiotherapeutischen Praxis. Es handelt sich um eine Personalmeldung eines ",
+    "createdAt": "2026-12-29T19:17:21.563Z"
   }
 ]
