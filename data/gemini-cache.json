@@ -2344,5 +2344,15 @@
     "topics": [],
     "reason": "Kein direkter Bezug zur physiotherapeutischen Praxis. Es handelt sich um eine Personalmeldung eines ",
     "createdAt": "2026-12-29T19:17:21.563Z"
+  },
+  {
+    "titleHash": "0148d06cf49fc78ba97bfc317c7a8199",
+    "score": 0,
+    "topics": [
+      "Veranstaltung",
+      "Fortbildung"
+    ],
+    "reason": " Ankündigung einer Veranstaltung, auch wenn sie sich an Physiotherapeuten richtet, ist nicht relevan",
+    "createdAt": "2026-12-30T11:23:13.613Z"
   }
 ]
