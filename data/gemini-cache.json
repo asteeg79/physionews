@@ -1,42 +1,5 @@
 [
   {
-    "titleHash": "a15064d40850b827222159210d8807ff",
-    "score": 7,
-    "topics": [
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
-    "reason": "Der SHV (Sport- und Heilgymnastik Verband) äußert sich zum Gesetzentwurf \"Heilberufe im Krankenhaus\"",
-    "createdAt": "2026-11-30T11:24:23.107Z"
-  },
-  {
-    "titleHash": "159c798c2cff56f2c02d13b68c78db87",
-    "score": 4,
-    "topics": [
-      "Fortbildung"
-    ],
-    "reason": "Die DGPTW (Deutsche Gesellschaft für Physiotherapie Wissenschaft) wird Mitglied der AWMF (Arbeitsgem",
-    "createdAt": "2026-11-30T11:24:23.107Z"
-  },
-  {
-    "titleHash": "aa39964da76d4d2e48ba50dcc0d8c6f8",
-    "score": 0,
-    "topics": [],
-    "reason": "Ein Adventskalendergewinnspiel ist eine reine Marketing- und Unterhaltungsmaßnahme und hat keinerlei",
-    "createdAt": "2026-11-30T11:24:23.107Z"
-  },
-  {
-    "titleHash": "921d5466ead35f9a1260a49517b65ca9",
-    "score": 9,
-    "topics": [
-      "Blankoverordnung",
-      "Heilmittelversorgung",
-      "GKV-Vergütung"
-    ],
-    "reason": "Zwei Jahre Blankoverordnung: Diese Meldung ist unmittelbar relevant, da sie sich direkt auf die Abre",
-    "createdAt": "2026-11-30T17:15:39.672Z"
-  },
-  {
     "titleHash": "3a151a1c6f88807701f6f53f7c84a716",
     "score": 5,
     "topics": [
@@ -2354,5 +2317,15 @@
     ],
     "reason": " Ankündigung einer Veranstaltung, auch wenn sie sich an Physiotherapeuten richtet, ist nicht relevan",
     "createdAt": "2026-12-30T11:23:13.613Z"
+  },
+  {
+    "titleHash": "9d258e4707b6d71fa98ff1e5e55e0cfe",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Der VPT fordert eine stärkere Einbindung der Physiotherapie in die Gesundheitsreform. Dies könnte Au",
+    "createdAt": "2026-12-30T18:47:18.705Z"
   }
 ]
