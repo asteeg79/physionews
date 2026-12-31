@@ -1,66 +1,5 @@
 [
   {
-    "titleHash": "3a151a1c6f88807701f6f53f7c84a716",
-    "score": 5,
-    "topics": [
-      "Schulter",
-      "Bewegungstherapie"
-    ],
-    "reason": "Krafttraining ist ein wichtiger Bestandteil der physiotherapeutischen Behandlung vieler Indikationen",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
-    "titleHash": "c48af99c9eae05396e586f3bba7edc56",
-    "score": 7,
-    "topics": [
-      "Geriatrie",
-      "Bewegungstherapie",
-      "Reha"
-    ],
-    "reason": "Das Thema Longevity und die Rolle der Physiotherapie darin sind für die zukünftige Ausrichtung der P",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
-    "titleHash": "89e3fbe99bfe0153622f2c4e57fe74c1",
-    "score": 3,
-    "topics": [],
-    "reason": "Die Digitalisierung ist ein allgemeines Thema im Gesundheitswesen, aber ohne konkreten Bezug zu Ände",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
-    "titleHash": "6afaae8ca2c3b3147ef6f24009cf1f4a",
-    "score": 8,
-    "topics": [
-      "Neurologie",
-      "Schlaganfall",
-      "Reha"
-    ],
-    "reason": "Diese qualitative Studie untersucht die Erfahrungen von Schlaganfallpatienten bei der Zielformulieru",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
-    "titleHash": "c60b36bb975fd655546bf068d72a7ad4",
-    "score": 9,
-    "topics": [
-      "Neurologie",
-      "Bewegungstherapie",
-      "RCT"
-    ],
-    "reason": "Die Meldung beschreibt eine randomisierte kontrollierte Studie zur Wirksamkeit eines gemeindebasiert",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
-    "titleHash": "3e6bb357907436cb770d641ac638a08e",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Fortbildung",
-      "Studie"
-    ],
-    "reason": "Die Verankerung der Physiotherapiewissenschaft ist ein wichtiger Schritt für die Professionalisierun",
-    "createdAt": "2026-12-01T06:14:43.012Z"
-  },
-  {
     "titleHash": "e59dd169ed47b0a7b38eef95fd1b8712",
     "score": 0,
     "topics": [
@@ -2327,5 +2266,22 @@
     ],
     "reason": "Der VPT fordert eine stärkere Einbindung der Physiotherapie in die Gesundheitsreform. Dies könnte Au",
     "createdAt": "2026-12-30T18:47:18.705Z"
+  },
+  {
+    "titleHash": "a15064d40850b827222159210d8807ff",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Der IFK (Interessenverband für Heilmittel-Therapeuten) äußert sich zum Gesetzentwurf \"Gesundheitsber",
+    "createdAt": "2026-12-31T11:41:59.614Z"
+  },
+  {
+    "titleHash": "88c0dc05f1fc777d4cd6c55fbdd2a543",
+    "score": 0,
+    "topics": [],
+    "reason": "Ein Nachruf auf einen Arzt hat keinen direkten Einfluss auf die tägliche Arbeit, die Abrechnung, die",
+    "createdAt": "2026-12-31T11:41:59.614Z"
   }
 ]
