@@ -19,6 +19,7 @@ import { Plus, X, Loader2 } from 'lucide-react';
 import { CATEGORY_LABELS } from '@/lib/categories';
 import type { ClientSource } from './types';
 import type { VisibleCategory } from '@/lib/categories';
+import { writeFetch } from '@/lib/write-fetch';
 
 export interface AddSourceDialogProps {
   onClose: () => void;
@@ -38,7 +39,7 @@ export function AddSourceDialog({ onClose, onAdded }: Readonly<AddSourceDialogPr
     }
     setSubmitting(true);
     try {
-      const res = await fetch('/api/sources', {
+      const res = await writeFetch('/api/sources', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

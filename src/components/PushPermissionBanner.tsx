@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { Bell, X } from 'lucide-react';
 import { toast } from 'sonner';
 import { isStandalone, supportsPush, urlBase64ToUint8Array } from '@/lib/pwa-status';
+import { writeFetch } from '@/lib/write-fetch';
 
 const DISMISS_KEY = 'physionews-push-dismissed-at';
 const DISMISS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 Tage
@@ -49,7 +50,7 @@ export function PushPermissionBanner() {
         ),
       });
 
-      const res = await fetch('/api/push/subscribe', {
+      const res = await writeFetch('/api/push/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(sub.toJSON()),

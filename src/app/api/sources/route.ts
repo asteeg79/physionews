@@ -5,6 +5,7 @@ import type { NewsCategory } from '@/data/types';
 import { detectFeed } from '@/lib/feed-detect';
 import { ALL_CATEGORIES } from '@/lib/categories';
 import { writeErrorResponse } from '@/lib/write-guard';
+import { requireWriteKey } from '@/lib/write-auth';
 
 export const dynamic = 'force-dynamic';
 
@@ -21,6 +22,8 @@ const addSchema = z.object({
 });
 
 export async function POST(req: NextRequest) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   let body: unknown;
   try {
     body = await req.json();

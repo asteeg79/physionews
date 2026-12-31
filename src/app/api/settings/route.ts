@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { getSettings, updateSettings } from '@/data/settings';
 import { MIN_RELEVANCE_THRESHOLD } from '@/data/news';
 import { writeErrorResponse } from '@/lib/write-guard';
+import { requireWriteKey } from '@/lib/write-auth';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,6 +34,8 @@ const patchSchema = z
   );
 
 export async function PATCH(req: NextRequest) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   let body: unknown;
   try {
     body = await req.json();

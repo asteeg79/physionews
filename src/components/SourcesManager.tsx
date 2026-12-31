@@ -23,6 +23,7 @@ import { SourceRow } from './sources/SourceRow';
 import { AddSourceDialog } from './sources/AddSourceDialog';
 import type { ClientSource } from './sources/types';
 import { VISIBLE_CATEGORIES, CATEGORY_LABELS, isVisibleCategory } from '@/lib/categories';
+import { writeFetch } from '@/lib/write-fetch';
 
 export interface SourcesManagerProps {
   initialSources: ClientSource[];
@@ -38,7 +39,7 @@ export function SourcesManager({ initialSources }: Readonly<SourcesManagerProps>
     const prev = sources;
     setSources((s) => s.map((src) => (src.id === id ? { ...src, ...changes } : src)));
     try {
-      const res = await fetch(`/api/sources/${id}`, {
+      const res = await writeFetch(`/api/sources/${id}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(changes),
@@ -56,7 +57,7 @@ export function SourcesManager({ initialSources }: Readonly<SourcesManagerProps>
     const prev = sources;
     setSources((s) => s.filter((src) => src.id !== id));
     try {
-      const res = await fetch(`/api/sources/${id}`, { method: 'DELETE' });
+      const res = await writeFetch(`/api/sources/${id}`, { method: 'DELETE' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       toast.success('Quelle gelöscht');
       router.refresh();
