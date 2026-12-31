@@ -1,7 +1,8 @@
 **PhysioNews: Vertrauensgrenzen (ASVS V4 Zugriffskontrolle)**
 
-- Das Repo ist öffentlich, die App läuft unter https://physionews.vercel.app und ist als private Single-User-App gedacht (README, Datenschutz). Die App hat keine Anmeldung.
-- Schreibende API-Routen (`/api/sources`, `/api/sources/[id]`, `/api/settings`, `/api/cache/clear`, `/api/push/test`, `/api/refresh-on-demand`) committen über `GITHUB_TOKEN` ins Repo, verschicken Push oder starten die Pipeline. Sie prüfen heute keine Anmeldung: bekannte offene Lücke, kein akzeptiertes Risiko. Jede **neue** schreibende Route ohne Schutz ist ein Fund, ebenso eine Änderung, die eine bestehende erweitert (mehr Daten, mehr Wirkung) ohne Schutz.
+- Das Repo ist öffentlich, die App läuft unter https://physionews.vercel.app und ist als private Single-User-App gedacht (README, Datenschutz). Lesen geht ohne Anmeldung, Schreiben nur mit dem Schreib-Passwort.
+- Schreibende API-Routen (`/api/sources`, `/api/sources/[id]`, `/api/settings`, `/api/cache/clear`, `/api/push/*`, `/api/refresh-on-demand`) committen über `GITHUB_TOKEN` ins Repo, verschicken Push oder starten die Pipeline. Jede beginnt mit `requireWriteKey(req)` (`src/lib/write-auth.ts`: Header `x-write-key`, zeitkonstanter Vergleich mit `WRITE_KEY`, ohne gesetztes `WRITE_KEY` ist nichts gültig); der Guard-Test `tests/lib/write-auth.test.ts` prüft das. Eine schreibende Route ohne diese Prüfung, eine Prüfung nach Seiteneffekten oder ein Weg, der bei fehlendem `WRITE_KEY` offen ist, ist ein Fund.
+- Das Schreib-Passwort liegt im Client nur in localStorage (`src/lib/write-fetch.ts`); es darf nie in Logs, URLs, Fehlermeldungen oder Antworten auftauchen.
 - `/api/refresh-on-demand` hat ein Rate-Limit je IP (`lib/rate-limit.ts`, 1 je 5 Minuten); es darf nicht umgehbar werden.
 
 **PhysioNews: Abrufe fremder Seiten (ASVS V12, OWASP A10 SSRF)**

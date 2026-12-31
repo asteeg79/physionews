@@ -10,6 +10,7 @@
  * `dispatched` statt einer Anzahl neuer Items.
  *
  * Schutzmaßnahmen:
+ *  - Schreib-Passwort (WRITE_KEY), weil die Route einen Workflow anstößt
  *  - Rate-Limit 1× pro 5 Minuten pro IP
  *  - Refresh-Fenster und Mindest-Intervall aus den Einstellungen
  */
@@ -18,11 +19,14 @@ import { dispatchWorkflow } from '@/data/github';
 import { getBerlinHour } from '@/lib/timezone';
 import { rateLimit, clientIpFrom } from '@/lib/rate-limit';
 import { writeErrorResponse } from '@/lib/write-guard';
+import { requireWriteKey } from '@/lib/write-auth';
 
 /** Dateiname des Pipeline-Workflows in .github/workflows/. */
 const PIPELINE_WORKFLOW = 'cron-refresh.yml';
 
 export async function POST(req: Request) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   const ip = clientIpFrom(req.headers);
   const limit = rateLimit(`refresh:${ip}`, { limit: 1, windowSeconds: 300 });
   if (!limit.allowed) {

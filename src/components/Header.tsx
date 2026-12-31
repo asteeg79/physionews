@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
 import { Logo } from './Logo';
 import { SearchBar } from './SearchBar';
+import { writeFetch } from '@/lib/write-fetch';
 
 export function Header() {
   const router = useRouter();
@@ -15,7 +16,7 @@ export function Header() {
   async function handleRefresh() {
     setRefreshing(true);
     try {
-      const res = await fetch('/api/refresh-on-demand', { method: 'POST' });
+      const res = await writeFetch('/api/refresh-on-demand', { method: 'POST' });
       const body = (await res.json()) as {
         ok?: boolean;
         totalNew?: number;

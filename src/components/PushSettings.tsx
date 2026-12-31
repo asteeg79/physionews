@@ -16,6 +16,7 @@ import { Bell, BellOff, Send, AlertCircle } from 'lucide-react';
 import { toast } from 'sonner';
 import { isStandalone, supportsPush, isIos, urlBase64ToUint8Array } from '@/lib/pwa-status';
 import { InfoCard } from './settings/InfoCard';
+import { writeFetch } from '@/lib/write-fetch';
 
 type PushState = 'unsupported' | 'needs-pwa' | 'denied' | 'default' | 'granted';
 
@@ -57,7 +58,7 @@ export function PushSettings() {
           process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY ?? ''
         ),
       });
-      const res = await fetch('/api/push/subscribe', {
+      const res = await writeFetch('/api/push/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(sub.toJSON()),
@@ -79,7 +80,7 @@ export function PushSettings() {
       const reg = await navigator.serviceWorker.ready;
       const sub = await reg.pushManager.getSubscription();
       if (sub) {
-        await fetch('/api/push/unsubscribe', {
+        await writeFetch('/api/push/unsubscribe', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ endpoint: sub.endpoint }),
@@ -101,7 +102,7 @@ export function PushSettings() {
   const handleTest = async () => {
     setBusy(true);
     try {
-      const res = await fetch('/api/push/test', { method: 'POST' });
+      const res = await writeFetch('/api/push/test', { method: 'POST' });
       if (!res.ok) {
         const body = (await res.json().catch(() => ({}))) as { reason?: string };
         if (body.reason === 'no-subscriptions') {

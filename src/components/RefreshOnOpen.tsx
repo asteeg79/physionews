@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { writeFetch } from '@/lib/write-fetch';
 
 const LAST_TRIGGER_KEY = 'physionews-last-refresh-trigger';
 const MIN_CLIENT_INTERVAL_MS = 5 * 60 * 1000; // 5 Minuten Mindestabstand zwischen Triggern
@@ -27,7 +28,9 @@ export function RefreshOnOpen() {
 
       fetching.current = true;
       try {
-        await fetch('/api/refresh-on-demand', { method: 'POST' });
+        // Im Hintergrund nie nach dem Schreib-Passwort fragen; ohne Passwort kein Anstoß.
+        const res = await writeFetch('/api/refresh-on-demand', { method: 'POST' }, { ask: false });
+        if (!res) return;
         localStorage.setItem(LAST_TRIGGER_KEY, String(Date.now()));
       } catch (err) {
         console.warn('[RefreshOnOpen] Fehler:', err);

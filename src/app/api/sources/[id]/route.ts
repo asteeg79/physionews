@@ -2,6 +2,7 @@ import { NextRequest } from 'next/server';
 import { z } from 'zod';
 import { deleteSource, updateSource } from '@/data/sources';
 import { writeErrorResponse } from '@/lib/write-guard';
+import { requireWriteKey } from '@/lib/write-auth';
 
 const patchSchema = z.object({
   isEnabled: z.boolean().optional(),
@@ -13,6 +14,8 @@ export async function PATCH(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   const { id } = await params;
   let body: unknown;
   try {
@@ -38,9 +41,11 @@ export async function PATCH(
 }
 
 export async function DELETE(
-  _req: NextRequest,
+  req: NextRequest,
   { params }: { params: Promise<{ id: string }> }
 ) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   const { id } = await params;
   try {
     await deleteSource(id);

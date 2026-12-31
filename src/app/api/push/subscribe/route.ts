@@ -2,6 +2,7 @@ import { NextRequest } from 'next/server';
 import { z } from 'zod';
 import { upsertPushSubscription } from '@/data/push-subscriptions';
 import { writeErrorResponse } from '@/lib/write-guard';
+import { requireWriteKey } from '@/lib/write-auth';
 
 const subscriptionSchema = z.object({
   endpoint: z.string().url(),
@@ -12,6 +13,8 @@ const subscriptionSchema = z.object({
 });
 
 export async function POST(req: NextRequest) {
+  const denied = requireWriteKey(req);
+  if (denied) return denied;
   let body: unknown;
   try {
     body = await req.json();

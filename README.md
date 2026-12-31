@@ -254,6 +254,8 @@ src/
 │   ├── rate-limit.ts             In-Memory-Bucket pro IP
 │   ├── read-state.ts             Lesestand im localStorage (pro Gerät)
 │   ├── write-guard.ts            503 mit klarer Meldung, wenn Schreibzugriff fehlt
+│   ├── write-auth.ts             Schreib-Passwort (WRITE_KEY) für alle schreibenden Routen
+│   ├── write-fetch.ts            Client: fragt das Passwort einmal ab und schickt es mit
 │   ├── cron-window.ts            Berlin-Hour-Window-Check (shared)
 │   ├── pwa-status.ts             isStandalone/isIos/supportsPush
 │   ├── theme.ts                  Hell/Dunkel/System Persistence
@@ -347,9 +349,12 @@ cp .env.example .env.local
 | `PUSH_STORE_KEY` | `openssl rand -hex 32` | GitHub Actions, Vercel (identisch!) |
 | `GITHUB_TOKEN` | Fine-grained PAT, s. Schritt 3 | Vercel |
 | `GITHUB_REPO` | z. B. `asteeg79/physionews` | Vercel |
+| `WRITE_KEY` | `openssl rand -base64 24`, das Schreib-Passwort | Vercel |
 
 Lokal reicht für die reine Ansicht eine leere `.env.local` — ohne
-`GITHUB_TOKEN` schreibt die App direkt ins Dateisystem.
+`GITHUB_TOKEN` schreibt die App direkt ins Dateisystem. Änderungen (Quellen,
+Einstellungen, Push) nimmt sie nur mit gesetztem `WRITE_KEY` an; die App fragt
+beim ersten Speichern nach diesem Passwort und merkt es sich auf dem Gerät.
 
 ### 5. Datendateien anlegen
 
@@ -390,7 +395,7 @@ npm run dev
 2. Vercel → Import Repository.
 3. **Vercel-GitHub-App** im Repo aktivieren (`https://github.com/apps/vercel` → Configure → Repository-Access). Ohne sie deployt der Push der Pipeline nicht, und die Daten bleiben stehen.
 4. **Vercel Environment-Variables** (Production + Preview + Development):
-   `GITHUB_TOKEN`, `GITHUB_REPO`, `PUSH_STORE_KEY`, `VAPID_SUBJECT`,
+   `GITHUB_TOKEN`, `GITHUB_REPO`, `PUSH_STORE_KEY`, `WRITE_KEY`, `VAPID_SUBJECT`,
    `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `NEXT_PUBLIC_VAPID_PUBLIC_KEY`.
    Vercel setzt `VERCEL`, `VERCEL_GIT_COMMIT_SHA` und `VERCEL_GIT_COMMIT_REF` selbst —
    an `VERCEL` erkennt die App, dass sie über die GitHub-API schreiben muss.

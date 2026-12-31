@@ -32,6 +32,7 @@ import { FieldGroup } from './settings/FieldGroup';
 import { Toggle } from './settings/Toggle';
 import { ActionButton } from './settings/ActionButton';
 import { markAllRead as markAllReadLocally } from '@/lib/read-state';
+import { writeFetch } from '@/lib/write-fetch';
 
 export interface Settings {
   refreshIntervalHours: number;
@@ -90,7 +91,7 @@ export function SettingsForm({ initialSettings }: Readonly<{ initialSettings: Se
     const prev = settings;
     setSettings({ ...settings, ...changes });
     try {
-      const res = await fetch('/api/settings', {
+      const res = await writeFetch('/api/settings', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(changes),
@@ -111,7 +112,7 @@ export function SettingsForm({ initialSettings }: Readonly<{ initialSettings: Se
   const refreshNow = () => {
     startTransition(async () => {
       try {
-        const res = await fetch('/api/refresh-on-demand', { method: 'POST' });
+        const res = await writeFetch('/api/refresh-on-demand', { method: 'POST' });
         const body = (await res.json()) as {
           ok?: boolean;
           dispatched?: boolean;
@@ -152,7 +153,8 @@ export function SettingsForm({ initialSettings }: Readonly<{ initialSettings: Se
     }
     startTransition(async () => {
       try {
-        const res = await fetch('/api/cache/clear', { method: 'POST' });
+        const res = await writeFetch('/api/cache/clear', { method: 'POST' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const body = (await res.json()) as { deleted: number };
         toast.success(`${body.deleted} Beiträge gelöscht`);
         router.refresh();
