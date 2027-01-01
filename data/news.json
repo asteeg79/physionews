@@ -1,101 +1,95 @@
 [
   {
-    "id": "015680ae243844af510d3ec7928987d47752a0bfdc0ea77734a978f21248a220",
+    "id": "e255d45c8604d9dc3f921cc20659a69868552c9a6acd0c1810c35bafa54fa0a4",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Bundessozialgericht erklärt, wieso der Masseur keine Zulassungserweiterung für Manuelle Therapie mehr erhält",
+    "title": "Abmahnung wegen Osteopathie ist übertragbar auf Physiotherapie",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/bundessozialgericht-erkl%C3%A4rt-wieso-masseur-keine-zulassungserweiterung-f%C3%BCr-manuelle-therapie-mehr-erh%C3%A4lt/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/abmahnung-wegen-osteopathie-%C3%BCbertragbar-auf-physiotherapie/",
     "imageUrl": null,
-    "publishedAt": "2027-01-01T11:55:48.064Z",
-    "fetchedAt": "2027-01-01T11:55:48.069Z",
-    "relevanceScore": 8,
+    "publishedAt": "2027-01-01T19:10:53.157Z",
+    "fetchedAt": "2027-01-01T19:10:53.159Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Urteil des Bundessozialgerichts bezüglich der Zulassungserweiterung für Manuelle Therapie hat di",
-    "isTopNews": true,
-    "topics": [
-      "Manuelle Therapie",
-      "Berufsausbildung",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "6ab2f895479c89627cfe210afcc05be3443fb7f70c5c60cb4771352dfabc10f3",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Oberlandesgericht Frankfurt am Main erlaubt CranioSacrale Therapie auf Verordnung",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/oberlandesgericht-frankfurt-am-main-erlaubt-craniosacrale-therapie-auf-verordnung/",
-    "imageUrl": null,
-    "publishedAt": "2027-01-01T11:55:48.064Z",
-    "fetchedAt": "2027-01-01T11:55:48.069Z",
-    "relevanceScore": 8,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Oberlandesgericht Frankfurt am Main erlaubt die CranioSacrale Therapie auf Verordnung. Dies ist ",
+    "relevanceReason": "ai: Die Übertragbarkeit einer Abmahnung wegen Osteopathie auf die Physiotherapie ist relevant, da sie di",
     "isTopNews": false,
     "topics": [
       "Manuelle Therapie",
-      "Fortbildung",
-      "Leitlinie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "9017efadb9c8004ae089f1ee66c71453d540517dcbdf44e502bdbf7add5d2899",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Welche Behandlungskosten müssen private Krankenversicherungen zahlen?",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/welche-behandlungskosten-m%C3%BCssen-private-krankenversicherungen-zahlen/",
-    "imageUrl": null,
-    "publishedAt": "2027-01-01T11:55:48.062Z",
-    "fetchedAt": "2027-01-01T11:55:48.069Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Frage, welche Behandlungskosten private Krankenversicherungen übernehmen, ist für Physiotherapeu",
-    "isTopNews": false,
-    "topics": [
-      "GKV-Vergütung",
-      "Heilmittelversorgung",
-      "Fortbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "bfe9d72eecc6db23ce78bc29e4540893c4adc6dbfe2a9d5a1c202e7135216035",
-    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Vorsicht bei der Nutzung nicht zugelassener Geräte in der Physiotherapie",
-    "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/vorsicht-bei-der-nutzung-nicht-zugelassener-ger%C3%A4te-in-der-physiotherapie/",
-    "imageUrl": null,
-    "publishedAt": "2027-01-01T11:55:48.061Z",
-    "fetchedAt": "2027-01-01T11:55:48.069Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der Artikel thematisiert die Nutzung nicht zugelassener Geräte in der Physiotherapie. Dies ist relev",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Fortbildung",
       "Praxisgründung"
     ],
     "lang": "de"
   },
   {
-    "id": "f7ed7a659cacad20fbcb42734dcdd0ed6f3c609f3a733f5c745d074c18004fdb",
+    "id": "153b2d71ff83116414e380031ff4337f8d02e09a22b94a171c7b86e4a45211c2",
     "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
-    "title": "Wichtige Informationen zum Rahmenvertrag Physiotherapie 2021 (Bundesrahmenvertrag)",
+    "title": "Kassenzulassung für Fachfremde (Physiotherapie)",
     "summary": null,
-    "url": "https://www.rechtsanwaltalt.de/artikel/wichtige-informationen-zum-rahmenvertrag-physiotherapie-2021-1/",
+    "url": "https://www.rechtsanwaltalt.de/artikel/kassenzulassung-f%C3%BCr-fachfremde/",
     "imageUrl": null,
-    "publishedAt": "2027-01-01T11:55:48.052Z",
-    "fetchedAt": "2027-01-01T11:55:48.069Z",
-    "relevanceScore": 9,
+    "publishedAt": "2027-01-01T19:10:53.153Z",
+    "fetchedAt": "2027-01-01T19:10:53.159Z",
+    "relevanceScore": 7,
     "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der Artikel von RA Benjamin Alt informiert über den Bundesrahmenvertrag für Physiotherapie im Jahr 2",
+    "relevanceReason": "ai: Die Kassenzulassung für Fachfremde in der Physiotherapie ist eine wichtige berufspolitische und rech",
+    "isTopNews": false,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "b75930b3f33b9baa18a30ef2ee16824bc6a5c63c342c8ac38d6043e25f5e8e3d",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/urteil-des-oberlandesgerichts-d%C3%BCsseldorf-zur-osteopathie/",
+    "imageUrl": null,
+    "publishedAt": "2027-01-01T19:10:53.146Z",
+    "fetchedAt": "2027-01-01T19:10:53.159Z",
+    "relevanceScore": 4,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Ein Urteil des Oberlandesgerichts Düsseldorf zur Osteopathie hat nur dann einen Bezug zur Physiother",
+    "isTopNews": false,
+    "topics": [
+      "Manuelle Therapie"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "2f299cbe67ceb73e305682300165d74cdf0b704d52ff0073c3919901359c325d",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Absicherung bei Terminausfall und Behandlungspflicht",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/absicherung-bei-terminausfall-und-behandlungspflicht/",
+    "imageUrl": null,
+    "publishedAt": "2027-01-01T19:10:53.145Z",
+    "fetchedAt": "2027-01-01T19:10:53.159Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die Absicherung bei Terminausfall und Behandlungspflicht betrifft die organisatorischen und rechtlic",
     "isTopNews": false,
     "topics": [
       "Heilmittelversorgung",
-      "Blankoverordnung",
-      "GKV-Vergütung"
+      "Praxisgründung"
+    ],
+    "lang": "de"
+  },
+  {
+    "id": "de0d0a5bae7755fe01e02356d864b2b329ee9f310daddc1a07ae79fb63f4b180",
+    "sourceId": "93b5eb3c-e3a0-45d2-bc48-01515c81894c",
+    "title": "Abrechnungsbetrug wird nun intensiver verfolgt (auch in Bayern)",
+    "summary": null,
+    "url": "https://www.rechtsanwaltalt.de/artikel/abrechnungsbetrug-wird-nun-intensiver-verfolgt-auch-in-bayern-1/",
+    "imageUrl": null,
+    "publishedAt": "2027-01-01T19:10:53.142Z",
+    "fetchedAt": "2027-01-01T19:10:53.159Z",
+    "relevanceScore": 7,
+    "relevanceMethod": "ai",
+    "relevanceReason": "ai: Die verstärkte Verfolgung von Abrechnungsbetrug hat direkte Auswirkungen auf die Abrechnungspraxis u",
+    "isTopNews": false,
+    "topics": [
+      "GKV-Vergütung",
+      "Praxisgründung"
     ],
     "lang": "de"
   },
@@ -111,7 +105,7 @@
     "relevanceScore": 9,
     "relevanceMethod": "ai",
     "relevanceReason": "ai: Die neue S3-Leitlinie zum Lymphödem bietet spezifische Inhalte, die direkt für die tägliche Arbeit v",
-    "isTopNews": false,
+    "isTopNews": true,
     "topics": [
       "Lymphdrainage",
       "Leitlinie",
@@ -1044,140 +1038,6 @@
       "Sportphysiotherapie",
       "Sturzprävention",
       "Bewegungstherapie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "11513874f9cc6d6027ab61ea0bc01a24d66cbd2c90f9897052403e7e99a05414",
-    "sourceId": "080c8549-27aa-4c6f-be77-a748e9dd65c8",
-    "title": "Aktualisiertes Manual zur Literaturrecherche veröffentlicht Das erste von insgesamt drei deutschsprachigen Handbüchern zu den Methoden der Evidenzbasierten Medizin (EbM) ist jetzt in der aktualisierten Version erschienen: Im Manual zur systematischen Literaturrecherche werden neben relevanten Datenbanken auch Grundbegriffe rund um die systematische Recherche und Entwicklung von Recherchestrategien vorgestellt. Das Handbuch greift zudem aktuelle Fragen zur KI-Nutzung in der Literaturrecherche auf. 2 Dec 2026",
-    "summary": null,
-    "url": "https://www.cochrane.de/news/aktualisiertes-manual-zur-literaturrecherche-veroeffentlicht",
-    "imageUrl": "https://www.cochrane.de/sites/cochrane.de/files/styles/grid_image/public/uploads/images/image/deckblatt_manual-recherche-quadrat.png.webp?itok=D7-_EIFj",
-    "publishedAt": "2026-12-02T14:46:00.000Z",
-    "fetchedAt": "2026-12-02T15:38:05.415Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Veröffentlichung eines aktualisierten Manuals zur Literaturrecherche und die Erwähnung von KI-Nu",
-    "isTopNews": false,
-    "topics": [
-      "Meta-Analyse",
-      "Systematic Review",
-      "Studie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "6956efb0fff4c6e7bade05bdd6491b550d15670e748c4eef7a2c5fc2b1d2b09a",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "SHV bringt Vorschläge zum Bürokratieabbau in CSU-Fachgespräch ein",
-    "summary": null,
-    "url": "https://www.ifk.de/artikel/shv-bringt-vorschlaege-zum-buerokratieabbau-csu-fachgespraech-ein",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Zusammenschluss_shutterstock_2465435951.jpg?itok=6d9FyDW6",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-02T15:38:03.452Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der SHV (Zentralverband der Physiotherapie) bringt Vorschläge zum Bürokratieabbau in ein Fachgespräc",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "efbee192c6337ac0dc65fc2ccac6667a9f4964acb66039e7a23f80d91e287073",
-    "sourceId": "fade413f-4fde-4306-b2b5-7de2768351ad",
-    "title": "Mandatsträger*innen-Treffen in Köln: Austausch, Vernetzung und neue Impulse",
-    "summary": null,
-    "url": "https://www.physio-deutschland.de/fachkreise/news-bundesweit/einzelansicht/artikel/mandatstraegerinnen-treffen-in-koeln.html",
-    "imageUrl": "https://www.physio-deutschland.de/fileadmin/_processed_/a/3/csm_261127_-_Mandatstr%C3%A4gertreffen_31c63e163b.png",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-02T15:38:04.309Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Das Mandatsträger*innen-Treffen des ZVK dient dem Austausch und der Vernetzung. Es gibt keine direkt",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Veranstaltung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "423b373324ce7e5db6c6d33b619486eaf26a174228d946fc1934939896b17f02",
-    "sourceId": "256ef8b4-822b-45f7-8f2f-4b2cadc59000",
-    "title": "SHV zur Reform der Physiotherapie: Modernisierung jetzt konsequent weiterdenken",
-    "summary": null,
-    "url": "https://www.vpt.de/aktuelles/news-ansicht/shv-zur-reform-der-physiotherapie-modernisierung-jetzt-konsequent-weiterdenken/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-02T15:38:04.689Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der VPT äußert sich zur Reform der Physiotherapie und fordert eine konsequente Weiterentwicklung. Di",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Berufsausbildung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "281d58200b7fd68fb2fec0a0b5e5207ceb65b5c3e88a1bdf5257516d3c7c0718",
-    "sourceId": "256ef8b4-822b-45f7-8f2f-4b2cadc59000",
-    "title": "SHV bringt Vorschläge zum Bürokratieabbau in CSU-Fachgespräch ein",
-    "summary": null,
-    "url": "https://www.vpt.de/aktuelles/news-ansicht/shv-bringt-vorschlaege-zum-buerokratieabbau-in-csu-fachgespraech-ein/",
-    "imageUrl": null,
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-03T05:44:37.491Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der SHV (Zentralverband der Physiotherapie) bringt Vorschläge zum Bürokratieabbau in ein Fachgespräc",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "2ee51ee9b995916f0cd5e5967658ab6ac20c7e0b4551c3130352a449ad92f5e8",
-    "sourceId": "4553dd52-6dda-4f34-b43f-a0f6f2b1c1e3",
-    "title": "Online-Befragung zu Schulterschmerzen (Hochschule Bremen)",
-    "summary": "Für ihre Bachelorarbeit untersuchen Emma Becher und Charlotte Gronitz von der Hochschule Bremen / Angewandte Therapiewissenschaften, Schwerpunkt…",
-    "url": "https://vpt-nord-west.de/aktuelles/newsarchiv/news-archiv-detail/online-befragung-zu-schulterschmerzen-hochschule-bremen/",
-    "imageUrl": "https://vpt-nrw.de/fileadmin/Landesgruppen/NRW/abbildungen/Logo_Hochschule_Bremen.png",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-08T17:17:59.410Z",
-    "relevanceScore": 4,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Die Meldung ist nur bedingt relevant. Eine Online-Befragung zu Schulterschmerzen durch die Hochschul",
-    "isTopNews": false,
-    "topics": [
-      "Schulter",
-      "Studie"
-    ],
-    "lang": "de"
-  },
-  {
-    "id": "2399b329784aa19610ee563135249d9425df1f9e92605d79cdbe4ca0a06fed83",
-    "sourceId": "3e1a8567-7360-491c-8d70-7d6bba4a0d64",
-    "title": "SHV bringt Vorschläge zum Bürokratieabbau in CSU-Fachgespräch ein",
-    "summary": null,
-    "url": "https://www.ifk.de/index%2Ephp/artikel/shv-bringt-vorschlaege-zum-buerokratieabbau-csu-fachgespraech-ein",
-    "imageUrl": "https://www.ifk.de/sites/default/files/styles/teaser2/public/redaktion/bilder/artikel/2026/Zusammenschluss_shutterstock_2465435951.jpg?itok=6d9FyDW6",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "fetchedAt": "2026-12-20T19:40:18.745Z",
-    "relevanceScore": 7,
-    "relevanceMethod": "ai",
-    "relevanceReason": "ai: Der SHV (Zentralverband der Physiotherapie) bringt Vorschläge zum Bürokratieabbau in ein Fachgespräc",
-    "isTopNews": false,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
     ],
     "lang": "de"
   },

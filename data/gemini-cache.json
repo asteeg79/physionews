@@ -1,87 +1,5 @@
 [
   {
-    "titleHash": "8b5a9c77e2c2ad97451b3743d7e683eb",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Heilmittelversorgung"
-    ],
-    "reason": "Der SHV (Zentralverband der Physiotherapie) bringt Vorschläge zum Bürokratieabbau in ein Fachgespräc",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "b3c18d39bb77e13beb7f51e2195c1330",
-    "score": 4,
-    "topics": [
-      "Berufsverband",
-      "Veranstaltung"
-    ],
-    "reason": "Das Mandatsträger*innen-Treffen des ZVK dient dem Austausch und der Vernetzung. Es gibt keine direkt",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "347fab6ca7de7eeabd3e703506c2e421",
-    "score": 7,
-    "topics": [
-      "Berufsverband",
-      "Berufsausbildung"
-    ],
-    "reason": "Der VPT äußert sich zur Reform der Physiotherapie und fordert eine konsequente Weiterentwicklung. Di",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "edd9754c473947d42cde4a5b604e2a3b",
-    "score": 4,
-    "topics": [
-      "Meta-Analyse",
-      "Systematic Review",
-      "Studie"
-    ],
-    "reason": "Die Veröffentlichung eines aktualisierten Manuals zur Literaturrecherche und die Erwähnung von KI-Nu",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "86cf405f3fdf417fb25e579ae9069712",
-    "score": 0,
-    "topics": [
-      "Fortbildung",
-      "Veranstaltung"
-    ],
-    "reason": "Die Ankündigung eines Fortbildungsprogramms für 2027 ist eine reine Veranstaltungsankündigung und än",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "f8d5ca5ff7e2e442c0779608fbb61699",
-    "score": 0,
-    "topics": [
-      "Meta-Analyse",
-      "Veranstaltung",
-      "Fortbildung"
-    ],
-    "reason": "Die Ankündigung eines Online-Workshops zu Grundlagen der Metaanalysen ist eine reine Veranstaltungsa",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "4b34b27cac74f8a8972ba6a33e2e1a04",
-    "score": 0,
-    "topics": [
-      "Berufsverband",
-      "Veranstaltung"
-    ],
-    "reason": "Der Besuch des VPT NRW auf dem Bildungscampus Bad Lippspringe ist eine reine Verbandsveranstaltung o",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
-    "titleHash": "cb635d5daec7929d83536df0be1ca2db",
-    "score": 4,
-    "topics": [
-      "Studie",
-      "Fortbildung"
-    ],
-    "reason": "Teilnehmer gesucht für eine Studie zu KI in der Physiotherapie. Dies ist eine Ankündigung zur Teilna",
-    "createdAt": "2026-12-02T15:38:20.853Z"
-  },
-  {
     "titleHash": "f45c816a87b73130e1805a364a0e76f3",
     "score": 9,
     "topics": [
@@ -2286,5 +2204,12 @@
     ],
     "reason": "Die Meldung thematisiert die Etablierung der Physiotherapie als wissenschaftliche Disziplin. Dies is",
     "createdAt": "2026-12-31T19:09:12.788Z"
+  },
+  {
+    "titleHash": "87696906b9df394c51411cf476139747",
+    "score": 0,
+    "topics": [],
+    "reason": "Der Titel ist zu vage und gibt keinen Hinweis darauf, ob die Meldung für Physiotherapeuten in der Pr",
+    "createdAt": "2027-01-01T19:11:01.777Z"
   }
 ]
