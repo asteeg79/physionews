@@ -1,23 +1,5 @@
 [
   {
-    "titleHash": "f45c816a87b73130e1805a364a0e76f3",
-    "score": 9,
-    "topics": [
-      "Blankoverordnung",
-      "Heilmittelversorgung",
-      "Berufsverband"
-    ],
-    "reason": "Der IFK hat einen eigenen Bericht zur Blankoverordnung vorgelegt. Dies ist ein wichtiges Thema für d",
-    "createdAt": "2026-12-03T05:44:45.025Z"
-  },
-  {
-    "titleHash": "aa11bf6e57930a476e541d1f4a038f0e",
-    "score": 0,
-    "topics": [],
-    "reason": "Der Titel 'Die Therapie im Großen und Ganzen' ist zu allgemein und lässt keinen direkten Bezug zur A",
-    "createdAt": "2026-12-03T05:44:45.025Z"
-  },
-  {
     "titleHash": "98bdb4f911311dcc9b802e54b7ea9296",
     "score": 7,
     "topics": [
@@ -2211,5 +2193,26 @@
     "topics": [],
     "reason": "Der Titel ist zu vage und gibt keinen Hinweis darauf, ob die Meldung für Physiotherapeuten in der Pr",
     "createdAt": "2027-01-01T19:11:01.777Z"
+  },
+  {
+    "titleHash": "8b5a9c77e2c2ad97451b3743d7e683eb",
+    "score": 7,
+    "topics": [
+      "Berufsverband",
+      "Heilmittelversorgung"
+    ],
+    "reason": "Der Spitzenverband der Heilmittelverbände (SHV) hat Vorschläge zum Bürokratieabbau in die Politik ei",
+    "createdAt": "2027-01-02T10:56:22.784Z"
+  },
+  {
+    "titleHash": "edd9754c473947d42cde4a5b604e2a3b",
+    "score": 4,
+    "topics": [
+      "Systematic Review",
+      "Meta-Analyse",
+      "Studie"
+    ],
+    "reason": "Das aktualisierte Manual zur Literaturrecherche von Cochrane Deutschland ist primär für Forschende u",
+    "createdAt": "2027-01-02T10:56:22.784Z"
   }
 ]
